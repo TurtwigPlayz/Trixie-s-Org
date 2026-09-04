@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A fan-made archive for an MLP Discord ORG: pony abilities, past players, and placements." />
+  <title>Trixie's Great & Powerful ORG</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="The Great and Powerful ORG Archive home">
+        <span class="brand-mark">★</span>
+        <span>
+          <strong>TRIXIE'S GREAT & POWERFUL</strong>
+          <small>Archive</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#database">Pony Database</a>
+        <a href="#leaderboard">Pony Leaderboard</a>
+        <a href="#history">Season History</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-pad">
+        <div class="hero-copy">
+          <p class="eyebrow">TRIXIE'S MLP DISCORD ORG DATABASE</p>
+          <h1>Every pony.<br /><span>Every power.</span></h1>
+          <p class="hero-text">
+            An archive for the ORG's playable ponies, their Active and Passive abilities.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#database">Browse Ponies</a>
+            <a class="button secondary" href="#history">View Placements</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Archive stats">
+            <div><strong id="ponyCount">3</strong><span>Ponies</span></div>
+            <div><strong>2</strong><span>Seasons</span></div>
+            <div><strong id="ponyCount">5</strong><span>Players</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Host branding artwork">
+          <div class="sparkle sparkle-one">✦</div>
+          <div class="sparkle sparkle-two">✧</div>
+          <div class="hero-orb"></div>
+          <img class="trixie" src="assets/Trixie.png"/>
+          <img class="slapshot" src="assets/Slapshot.png" />
+          <div class="host-tag">
+            <span>HOSTED BY</span>
+            <strong>The Great & Powerful Trixie</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="database section-pad" id="database">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PONY DATABASE</p>
+            <h2>Ability Archive</h2>
+          </div>
+          <p>Search the database, compare abilties, and open any card for the full details.</p>
+        </div>
+
+        <div class="toolbar">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Search pony, player, ability..." autocomplete="off" />
+          </label>
+
+          <div class="filter-group" aria-label="Pony status filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="eliminated">Eliminated</button>
+            <button class="filter-btn" data-filter="not in season">Older Seasons</button>
+          </div>
+        </div>
+
+        <div class="pony-grid" id="ponyGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No ponies match that search.</p>
+      </section>
+
+      <section class="leaderboard section-pad" id="leaderboard">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PONY LEADERBOARD</p>
+            <h2>Average Placements</h2>
+          </div>
+        </div>
+
+        <div class="leaderboard-table-wrap">
+          <table class="leaderboard-table">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Pony</th>
+                <th>Total Seasons</th>
+                <th>Average Placement</th>
+                <th>Best Placement</th>
+              </tr>
+            </thead>
+            <tbody id="leaderboardBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="history section-pad" id="history">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SEASON HISTORY</p>
+            <h2>Past Players & Placements</h2>
+          </div>
+        </div>
+
+        <div class="history-controls" role="group" aria-label="Season filter">
+          <button class="season-btn active" data-season="all">All Seasons</button>
+          <button class="season-btn" data-season="1">Season 1</button>
+          <button class="season-btn" data-season="2">Season 2</button>
+        </div>
+
+        <div class="history-table-wrap">
+          <table class="history-table">
+            <thead>
+              <tr>
+                <th>Pony</th>
+                <th>Season</th>
+                <th>Player</th>
+                <th>Placement</th>
+              </tr>
+            </thead>
+            <tbody id="historyBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+    <footer>
+      <span>★ TRIXIE'S GREAT & POWERFUL ORG ARCHIVE</span>
+        </footer>
+  </div>
+
+  <dialog class="pony-modal" id="ponyModal">
+    <button class="modal-close" id="modalClose" aria-label="Close pony details">×</button>
+    <div id="modalContent"></div>
+  </dialog>
+
+  <script src="pony-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
