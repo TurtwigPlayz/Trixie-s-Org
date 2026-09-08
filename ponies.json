@@ -125,33 +125,5 @@
         "placement": "11th"
       }
     ]
-  },
-  {
-    "id": "r",
-    "name": "r",
-    "shortName": "r",
-    "image": "assets/r.jpg",
-    "status": "Active",
-    "glow": "#b894ff",
-    "class": "e",
-    "active": {
-      "name": "e",
-      "description": "e",
-      "activation": "e",
-      "useTiming": "2",
-      "uses": 1,
-      "reload": 1
-    },
-    "passive": {
-      "name": "2",
-      "description": "2"
-    },
-    "seasons": [
-      {
-        "season": 2,
-        "player": "2",
-        "placement": "2"
-      }
-    ]
   }
 ]
