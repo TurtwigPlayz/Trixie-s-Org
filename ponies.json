@@ -153,33 +153,5 @@
         "placement": "2"
       }
     ]
-  },
-  {
-    "id": "d",
-    "name": "d",
-    "shortName": "d",
-    "image": "assets/d.jpg",
-    "status": "Active",
-    "glow": "#b894ff",
-    "class": "d",
-    "active": {
-      "name": "d",
-      "description": "d",
-      "activation": "d",
-      "useTiming": "d",
-      "uses": 1,
-      "reload": 1
-    },
-    "passive": {
-      "name": "2",
-      "description": "2"
-    },
-    "seasons": [
-      {
-        "season": 2,
-        "player": "2",
-        "placement": "2"
-      }
-    ]
   }
 ]
