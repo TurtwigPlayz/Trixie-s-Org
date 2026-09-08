@@ -1345,3 +1345,90 @@ footer {
     width: 100%;
   }
 }
+
+/* Admin: edit/delete pony management */
+.admin-mode-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.mode-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 11px;
+  border: 1px solid rgba(184,148,255,.28);
+  border-radius: 999px;
+  color: var(--gold);
+  background: rgba(184,148,255,.08);
+  font-size: .72rem;
+  letter-spacing: .06em;
+}
+
+.mode-badge.editing {
+  color: #cbb0ff;
+  background: rgba(184,148,255,.13);
+}
+
+.manage-section {
+  background: linear-gradient(135deg, rgba(255,216,105,.045), rgba(184,148,255,.035));
+}
+
+.management-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) auto;
+  gap: 16px;
+  align-items: end;
+}
+
+.management-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.management-actions .small-action {
+  min-height: 47px;
+  padding-inline: 15px;
+}
+
+.small-action:disabled {
+  cursor: not-allowed;
+  opacity: .45;
+}
+
+.danger-action {
+  color: #ff9ab7;
+  border-color: rgba(255,77,128,.25);
+  background: rgba(255,77,128,.08);
+}
+
+.danger-action:hover:not(:disabled) {
+  border-color: rgba(255,77,128,.5);
+  background: rgba(255,77,128,.13);
+}
+
+.management-note {
+  margin: 13px 0 0;
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .management-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .management-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}

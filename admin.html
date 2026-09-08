@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Password-protected pony submission form for Trixie's Great & Powerful ORG Archive." />
-  <title>Add Pony — Trixie's Great & Powerful ORG</title>
+  <meta name="description" content="Password-protected pony management for Trixie's Great & Powerful ORG Archive." />
+  <title>Manage Ponies — Trixie's Great & Powerful ORG</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -26,10 +26,14 @@
     <main class="admin-shell section-pad">
       <section class="admin-intro">
         <p class="eyebrow">PONY DATABASE ADMIN</p>
-        <h1>Add a Pony</h1>
+        <h1 id="adminTitle">Add a Pony</h1>
         <p>
-          Anyone with the shared admin password can submit a pony. The password and GitHub token are checked by the private backend and are never stored in this website's source code.
+          Anyone with the shared admin password can add, edit, or delete ponies. The password and GitHub token are checked by the private backend and are never stored in this website's source code.
         </p>
+        <div class="admin-mode-line">
+          <span>Current mode</span>
+          <strong id="modeBadge" class="mode-badge">ADDING NEW PONY</strong>
+        </div>
       </section>
 
       <form id="ponyForm" class="admin-form" autocomplete="off">
@@ -47,10 +51,36 @@
           </label>
         </section>
 
-        <section class="form-section">
+        <section class="form-section manage-section">
           <div class="form-section-heading">
             <div>
               <span class="form-step">02</span>
+              <h2>Manage Existing Pony</h2>
+            </div>
+            <p>Choose a pony to load it into the editor, or switch back to Add New Pony mode.</p>
+          </div>
+
+          <div class="management-grid">
+            <label class="field management-select">
+              <span>Existing Pony</span>
+              <select id="existingPonySelect">
+                <option value="">Loading pony database…</option>
+              </select>
+            </label>
+
+            <div class="management-actions">
+              <button id="loadPonyButton" class="small-action" type="button" disabled>Edit Selected</button>
+              <button id="newPonyButton" class="small-action" type="button">+ Add New Pony</button>
+              <button id="deletePonyButton" class="small-action danger-action" type="button" disabled>Delete Selected</button>
+            </div>
+          </div>
+          <p class="management-note" id="managementNote">Select a pony above to edit or delete it.</p>
+        </section>
+
+        <section class="form-section">
+          <div class="form-section-heading">
+            <div>
+              <span class="form-step">03</span>
               <h2>Basic Info</h2>
             </div>
           </div>
@@ -67,8 +97,9 @@
             </label>
 
             <label class="field">
-              <span>Generated ID</span>
+              <span>Pony ID</span>
               <input id="ponyIdPreview" type="text" readonly placeholder="pony-name" />
+              <small>IDs stay the same when an existing pony is renamed, so links and images remain stable.</small>
             </label>
 
             <label class="field">
@@ -89,18 +120,18 @@
               <span>Theme / Glow</span>
               <div class="color-field">
                 <input id="ponyGlow" type="color" value="#b894ff" aria-label="Pony glow color" />
-                <input id="ponyGlowText" type="text" value="#b894ff" maxlength="9" pattern="#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?" required />
+                <input id="ponyGlowText" type="text" value="#b894ff" maxlength="48" required placeholder="#b894ff or rgba(...)" />
               </div>
             </label>
 
             <label class="field full-width">
               <span>Pony PNG / Image</span>
-              <input id="ponyImage" type="file" accept="image/png,image/jpeg,image/webp" required />
-              <small>PNG, JPG, or WebP. Maximum 4 MB.</small>
+              <input id="ponyImage" type="file" accept="image/png,image/jpeg,image/webp" />
+              <small id="imageHelp">PNG, JPG, or WebP. Maximum 4 MB.</small>
             </label>
 
             <div class="image-preview-wrap full-width" id="imagePreviewWrap" hidden>
-              <img id="imagePreview" alt="Pony upload preview" />
+              <img id="imagePreview" alt="Pony image preview" />
             </div>
           </div>
         </section>
@@ -108,7 +139,7 @@
         <section class="form-section">
           <div class="form-section-heading">
             <div>
-              <span class="form-step">03</span>
+              <span class="form-step">04</span>
               <h2>Active Ability</h2>
             </div>
           </div>
@@ -154,7 +185,7 @@
         <section class="form-section">
           <div class="form-section-heading">
             <div>
-              <span class="form-step">04</span>
+              <span class="form-step">05</span>
               <h2>Passive Ability</h2>
             </div>
           </div>
@@ -175,7 +206,7 @@
         <section class="form-section">
           <div class="form-section-heading season-heading">
             <div>
-              <span class="form-step">05</span>
+              <span class="form-step">06</span>
               <h2>Season History</h2>
             </div>
             <button id="addSeason" class="small-action" type="button">+ Add Another Season</button>
@@ -186,8 +217,8 @@
 
         <section class="submit-panel">
           <div>
-            <strong>Ready to publish?</strong>
-            <p>The Worker will add the image and pony data directly to the GitHub repository. GitHub Pages will then redeploy.</p>
+            <strong id="submitHeading">Ready to publish?</strong>
+            <p id="submitDescription">The Worker will add the image and pony data directly to the GitHub repository. GitHub Pages will then redeploy.</p>
           </div>
           <button id="submitButton" class="button primary admin-submit" type="submit">Add Pony to Archive</button>
         </section>
@@ -198,7 +229,7 @@
 
     <footer>
       <span>★ TRIXIE'S GREAT & POWERFUL ORG ARCHIVE</span>
-      <span>Password-protected submissions</span>
+      <span>Password-protected pony management</span>
     </footer>
   </div>
 
