@@ -125,5 +125,39 @@
         "placement": "11th"
       }
     ]
+  },
+  {
+    "id": "princess-twilight-sparkle",
+    "name": "Princess Twilight Sparkle",
+    "shortName": "Twilight Sparkle",
+    "image": "assets/princess-twilight-sparkle.png",
+    "status": "Active",
+    "glow": "#b894ff",
+    "class": "Challenger",
+    "active": {
+      "name": "Magical Teleportation Spell",
+      "description": "**Twilight Sparkle** SECRETLY teleports another contestants challenge progress over to herself! (Or someone else) She targets a player before the challenge any score or progress that player earns during the episode is directly redirected to **Twilight Sparkle** the exact mechanic varies depending on the challenge format….. However, if **Twilight’s** victim would have originally placed 1st or is a mvp (winning overall MVP/Immunity) that victim still receives individual Immunity alone as compensation while **Twilight** keeps the teleported score",
+      "activation": "Private Confessional",
+      "useTiming": "Anytime During Challenge",
+      "uses": 4,
+      "reload": 3,
+      "extra": "Cannot be used during Purge episodes."
+    },
+    "passive": {
+      "name": "Dear Princess Celestia",
+      "description": "Every time **Twilight Sparkle** votes correctly (voting for the person who actually gets eliminated), she learns a friendship lesson, gaining a permanent 10% Challenge Boost (Caps at 50%) If she ever votes incorrectly, her boost resets back to 0%"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Del",
+        "placement": "Still in"
+      },
+      {
+        "season": 1,
+        "player": "Teahalo",
+        "placement": "9th"
+      }
+    ]
   }
 ]
