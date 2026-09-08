@@ -22,6 +22,7 @@
         <a href="#database">Pony Database</a>
         <a href="#leaderboard">Pony Leaderboard</a>
         <a href="#history">Season History</a>
+        <a href="admin.html">Add Pony</a>
       </nav>
     </header>
 
@@ -36,12 +37,13 @@
           <div class="hero-actions">
             <a class="button primary" href="#database">Browse Ponies</a>
             <a class="button secondary" href="#history">View Placements</a>
+            <a class="button secondary" href="admin.html">Add Pony</a>
           </div>
 
           <div class="hero-stats" aria-label="Archive stats">
-            <div><strong id="ponyCount">3</strong><span>Ponies</span></div>
-            <div><strong>2</strong><span>Seasons</span></div>
-            <div><strong id="ponyCount">5</strong><span>Players</span></div>
+            <div><strong id="ponyCount">0</strong><span>Ponies</span></div>
+            <div><strong id="seasonCount">0</strong><span>Seasons</span></div>
+            <div><strong id="playerCount">0</strong><span>Players</span></div>
           </div>
         </div>
 
@@ -119,8 +121,6 @@
 
         <div class="history-controls" role="group" aria-label="Season filter">
           <button class="season-btn active" data-season="all">All Seasons</button>
-          <button class="season-btn" data-season="1">Season 1</button>
-          <button class="season-btn" data-season="2">Season 2</button>
         </div>
 
         <div class="history-table-wrap">
@@ -137,6 +137,7 @@
           </table>
         </div>
       </section>
+    </main>
 
     <footer>
       <span>★ TRIXIE'S GREAT & POWERFUL ORG ARCHIVE</span>
@@ -148,7 +149,6 @@
     <div id="modalContent"></div>
   </dialog>
 
-  <script src="pony-data.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

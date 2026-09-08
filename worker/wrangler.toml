@@ -1,0 +1,11 @@
+name = "trixie-org-admin"
+main = "worker.js"
+compatibility_date = "2026-09-08"
+
+[vars]
+GITHUB_OWNER = "TurtwigPlayz"
+GITHUB_REPO = "Trixie-s-Org"
+GITHUB_BRANCH = "main"
+DATA_PATH = "ponies.json"
+ASSET_DIR = "assets"
+ALLOWED_ORIGIN = "https://turtwigplayz.github.io"

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Password-protected pony submission form for Trixie's Great & Powerful ORG Archive." />
+  <title>Add Pony — Trixie's Great & Powerful ORG</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Back to The Great and Powerful ORG Archive">
+        <span class="brand-mark">★</span>
+        <span>
+          <strong>TRIXIE'S GREAT & POWERFUL</strong>
+          <small>Admin</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Admin navigation">
+        <a href="index.html">Back to Archive</a>
+      </nav>
+    </header>
+
+    <main class="admin-shell section-pad">
+      <section class="admin-intro">
+        <p class="eyebrow">PONY DATABASE ADMIN</p>
+        <h1>Add a Pony</h1>
+        <p>
+          Anyone with the shared admin password can submit a pony. The password and GitHub token are checked by the private backend and are never stored in this website's source code.
+        </p>
+      </section>
+
+      <form id="ponyForm" class="admin-form" autocomplete="off">
+        <section class="form-section auth-section">
+          <div class="form-section-heading">
+            <div>
+              <span class="form-step">01</span>
+              <h2>Authorization</h2>
+            </div>
+            <p>The password is sent securely to the Worker over HTTPS and is not committed to GitHub.</p>
+          </div>
+          <label class="field full-width">
+            <span>Admin Password</span>
+            <input id="adminPassword" type="password" required autocomplete="current-password" placeholder="Enter the shared password" />
+          </label>
+        </section>
+
+        <section class="form-section">
+          <div class="form-section-heading">
+            <div>
+              <span class="form-step">02</span>
+              <h2>Basic Info</h2>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <label class="field">
+              <span>Pony Name</span>
+              <input id="ponyName" type="text" maxlength="80" required placeholder="Princess Twilight Sparkle" />
+            </label>
+
+            <label class="field">
+              <span>Short Name</span>
+              <input id="shortName" type="text" maxlength="80" placeholder="Twilight Sparkle" />
+            </label>
+
+            <label class="field">
+              <span>Generated ID</span>
+              <input id="ponyIdPreview" type="text" readonly placeholder="pony-name" />
+            </label>
+
+            <label class="field">
+              <span>Status</span>
+              <select id="ponyStatus" required>
+                <option value="Active">Active</option>
+                <option value="Eliminated">Eliminated</option>
+                <option value="Not In Season">Not In Season</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Class</span>
+              <input id="ponyClass" type="text" maxlength="100" required placeholder="Challenge Attack / Info Seeker" />
+            </label>
+
+            <label class="field">
+              <span>Theme / Glow</span>
+              <div class="color-field">
+                <input id="ponyGlow" type="color" value="#b894ff" aria-label="Pony glow color" />
+                <input id="ponyGlowText" type="text" value="#b894ff" maxlength="9" pattern="#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?" required />
+              </div>
+            </label>
+
+            <label class="field full-width">
+              <span>Pony PNG / Image</span>
+              <input id="ponyImage" type="file" accept="image/png,image/jpeg,image/webp" required />
+              <small>PNG, JPG, or WebP. Maximum 4 MB.</small>
+            </label>
+
+            <div class="image-preview-wrap full-width" id="imagePreviewWrap" hidden>
+              <img id="imagePreview" alt="Pony upload preview" />
+            </div>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <div class="form-section-heading">
+            <div>
+              <span class="form-step">03</span>
+              <h2>Active Ability</h2>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <label class="field full-width">
+              <span>Ability Name</span>
+              <input id="activeName" type="text" maxlength="120" required />
+            </label>
+
+            <label class="field full-width">
+              <span>Description</span>
+              <textarea id="activeDescription" rows="6" maxlength="5000" required></textarea>
+            </label>
+
+            <label class="field">
+              <span>AT / Activation</span>
+              <input id="activeActivation" type="text" maxlength="160" required placeholder="Private Confessional" />
+            </label>
+
+            <label class="field">
+              <span>UT / Use Timing</span>
+              <input id="activeUseTiming" type="text" maxlength="200" required placeholder="Before Challenge Begins" />
+            </label>
+
+            <label class="field">
+              <span>US / Uses</span>
+              <input id="activeUses" type="number" min="0" max="99" step="1" required />
+            </label>
+
+            <label class="field">
+              <span>RL / Reload</span>
+              <input id="activeReload" type="number" min="0" max="99" step="1" required />
+            </label>
+
+            <label class="field full-width">
+              <span>Extra Rule <small>(optional)</small></span>
+              <input id="activeExtra" type="text" maxlength="500" placeholder="Cannot be used during Purge episodes." />
+            </label>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <div class="form-section-heading">
+            <div>
+              <span class="form-step">04</span>
+              <h2>Passive Ability</h2>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <label class="field full-width">
+              <span>Ability Name</span>
+              <input id="passiveName" type="text" maxlength="120" required />
+            </label>
+
+            <label class="field full-width">
+              <span>Description</span>
+              <textarea id="passiveDescription" rows="6" maxlength="5000" required></textarea>
+            </label>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <div class="form-section-heading season-heading">
+            <div>
+              <span class="form-step">05</span>
+              <h2>Season History</h2>
+            </div>
+            <button id="addSeason" class="small-action" type="button">+ Add Another Season</button>
+          </div>
+
+          <div id="seasonRows" class="season-editor"></div>
+        </section>
+
+        <section class="submit-panel">
+          <div>
+            <strong>Ready to publish?</strong>
+            <p>The Worker will add the image and pony data directly to the GitHub repository. GitHub Pages will then redeploy.</p>
+          </div>
+          <button id="submitButton" class="button primary admin-submit" type="submit">Add Pony to Archive</button>
+        </section>
+
+        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+      </form>
+    </main>
+
+    <footer>
+      <span>★ TRIXIE'S GREAT & POWERFUL ORG ARCHIVE</span>
+      <span>Password-protected submissions</span>
+    </footer>
+  </div>
+
+  <template id="seasonRowTemplate">
+    <div class="season-edit-row">
+      <label class="field">
+        <span>Season</span>
+        <input class="season-number" type="number" min="1" max="999" step="1" required />
+      </label>
+      <label class="field">
+        <span>Player</span>
+        <input class="season-player" type="text" maxlength="100" required />
+      </label>
+      <label class="field">
+        <span>Placement</span>
+        <input class="season-placement" type="text" maxlength="50" required placeholder="Still in / 9th / 13th/12th" />
+      </label>
+      <button class="remove-season" type="button" aria-label="Remove this season">×</button>
+    </div>
+  </template>
+
+  <script src="admin-config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

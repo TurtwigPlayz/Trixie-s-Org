@@ -1039,3 +1039,309 @@ footer {
   color: var(--gold);
   font-weight: 900;
 }
+
+/* Status variants */
+.status-chip.eliminated {
+  color: #ffe8ee;
+  background: #7b2843;
+}
+
+.status-chip.not-in-season {
+  color: #f5edff;
+  background: #5e4c78;
+}
+
+/* Admin page */
+.admin-shell {
+  padding-top: 76px;
+  padding-bottom: 80px;
+}
+
+.admin-intro {
+  max-width: 760px;
+  margin-bottom: 34px;
+}
+
+.admin-intro h1 {
+  margin: 0;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  line-height: .95;
+  letter-spacing: -.05em;
+}
+
+.admin-intro > p:last-child {
+  max-width: 680px;
+  margin: 22px 0 0;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.admin-form {
+  display: grid;
+  gap: 18px;
+}
+
+.form-section,
+.submit-panel {
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: rgba(255,255,255,.025);
+  box-shadow: 0 18px 60px rgba(0,0,0,.12);
+}
+
+.auth-section {
+  background: linear-gradient(135deg, rgba(184,148,255,.08), rgba(255,255,255,.02));
+}
+
+.form-section-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 22px;
+}
+
+.form-section-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.form-section-heading h2 {
+  margin: 0;
+  font-size: 1.45rem;
+}
+
+.form-section-heading > p {
+  max-width: 520px;
+  margin: 0;
+  color: var(--muted);
+  font-size: .88rem;
+  line-height: 1.55;
+}
+
+.form-step {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  color: var(--gold);
+  background: rgba(255,255,255,.04);
+  font-size: .75rem;
+  font-weight: 900;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.field > span {
+  color: #e7e0f1;
+  font-size: .78rem;
+  font-weight: 850;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+.field small {
+  color: var(--muted);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  outline: none;
+  color: var(--text);
+  background: rgba(255,255,255,.035);
+  transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+}
+
+.field input,
+.field select {
+  min-height: 47px;
+  padding: 0 13px;
+}
+
+.field textarea {
+  padding: 13px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  border-color: rgba(184,148,255,.7);
+  background: rgba(255,255,255,.05);
+  box-shadow: 0 0 0 4px rgba(184,148,255,.08);
+}
+
+.field input[readonly] {
+  color: var(--muted);
+  background: rgba(255,255,255,.018);
+}
+
+.field select option {
+  color: #1b112b;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.color-field {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 9px;
+}
+
+.color-field input[type="color"] {
+  min-height: 47px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.image-preview-wrap {
+  min-height: 220px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px dashed var(--line);
+  border-radius: 16px;
+  background: radial-gradient(circle, rgba(184,148,255,.08), transparent 65%);
+}
+
+.image-preview-wrap img {
+  max-width: 320px;
+  max-height: 300px;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 25px rgba(0,0,0,.25));
+}
+
+.season-editor {
+  display: grid;
+  gap: 11px;
+}
+
+.season-edit-row {
+  display: grid;
+  grid-template-columns: 130px minmax(180px, 1fr) minmax(190px, 1fr) 42px;
+  gap: 12px;
+  align-items: end;
+  padding: 15px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: rgba(255,255,255,.02);
+}
+
+.small-action,
+.remove-season {
+  border: 1px solid var(--line);
+  cursor: pointer;
+  font-weight: 850;
+}
+
+.small-action {
+  padding: 9px 12px;
+  border-radius: 10px;
+  color: var(--gold);
+  background: rgba(255,216,105,.06);
+}
+
+.remove-season {
+  width: 42px;
+  height: 47px;
+  border-radius: 11px;
+  color: #ffb4c9;
+  background: rgba(255,77,128,.07);
+  font-size: 1.35rem;
+}
+
+.submit-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  background: linear-gradient(135deg, rgba(184,148,255,.09), rgba(255,94,195,.04));
+}
+
+.submit-panel strong {
+  display: block;
+  font-size: 1.15rem;
+}
+
+.submit-panel p {
+  max-width: 650px;
+  margin: 6px 0 0;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.admin-submit {
+  border: 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.admin-submit:disabled {
+  cursor: wait;
+  opacity: .65;
+  transform: none;
+}
+
+.form-message {
+  min-height: 24px;
+  padding: 0 4px;
+  font-weight: 800;
+}
+
+.form-message.success {
+  color: var(--green);
+}
+
+.form-message.error {
+  color: #ff91b0;
+}
+
+@media (max-width: 760px) {
+  .form-grid,
+  .season-edit-row {
+    grid-template-columns: 1fr;
+  }
+
+  .form-section-heading,
+  .submit-panel {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .season-heading .small-action {
+    width: 100%;
+  }
+
+  .remove-season {
+    width: 100%;
+  }
+
+  .admin-submit {
+    width: 100%;
+  }
+}

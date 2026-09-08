@@ -6,39 +6,73 @@ const ponyModal = document.getElementById("ponyModal");
 const modalContent = document.getElementById("modalContent");
 const modalClose = document.getElementById("modalClose");
 const historyBody = document.getElementById("historyBody");
-const seasonButtons = document.querySelectorAll(".season-btn");
+const historyControls = document.querySelector(".history-controls");
 const leaderboardBody = document.getElementById("leaderboardBody");
 
+let ponies = [];
 let currentStatusFilter = "all";
 let currentSeasonFilter = "all";
 
 function normalize(value) {
-  return String(value).toLowerCase().trim();
+  return String(value ?? "").toLowerCase().trim();
+}
+
+function escapeHTML(value) {
+  return String(value ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
+function safeStatusClass(value) {
+  return normalize(value).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
+function safeGlow(value) {
+  const color = String(value ?? "").trim();
+  if (/^#[0-9a-f]{3,8}$/i.test(color)) return color;
+  if (/^rgba?\([0-9.,%\s]+\)$/i.test(color)) return color;
+  return "rgba(184,148,255,.18)";
+}
+
+function safeAssetPath(value) {
+  const path = String(value ?? "").trim();
+  if (/^assets\/[A-Za-z0-9 _().'\-]+\.(png|jpe?g|webp)$/i.test(path)) return path;
+  return "";
 }
 
 function renderStats() {
   const statValues = document.querySelectorAll(".hero-stats strong");
-  const seasonNumbers = ponies.flatMap(pony => pony.seasons.map(run => Number(run.season))).filter(Number.isFinite);
-  const uniquePlayers = new Set(ponies.flatMap(pony => pony.seasons.map(run => run.player))).size;
+  const seasonNumbers = ponies
+    .flatMap(pony => (pony.seasons || []).map(run => Number(run.season)))
+    .filter(Number.isFinite);
+  const uniquePlayers = new Set(
+    ponies.flatMap(pony => (pony.seasons || []).map(run => run.player)).filter(Boolean)
+  ).size;
 
   if (statValues[0]) statValues[0].textContent = ponies.length;
-  if (statValues[1] && seasonNumbers.length) statValues[1].textContent = Math.max(...seasonNumbers);
+  if (statValues[1]) statValues[1].textContent = seasonNumbers.length ? Math.max(...seasonNumbers) : 0;
   if (statValues[2]) statValues[2].textContent = uniquePlayers;
 }
 
 function ponySearchText(pony) {
   return normalize([
     pony.name,
-    pony.active.name,
-    pony.active.description,
-    pony.passive.name,
-    pony.passive.description,
-    ...pony.seasons.flatMap(run => [run.player, run.placement, `season ${run.season}`])
+    pony.shortName,
+    pony.class,
+    pony.status,
+    pony.active?.name,
+    pony.active?.description,
+    pony.passive?.name,
+    pony.passive?.description,
+    ...(pony.seasons || []).flatMap(run => [run.player, run.placement, `season ${run.season}`])
   ].join(" "));
 }
 
 function renderPonies() {
-  const query = normalize(searchInput.value);
+  const query = normalize(searchInput?.value);
 
   const visiblePonies = ponies.filter(pony => {
     const statusMatch = currentStatusFilter === "all" || normalize(pony.status) === currentStatusFilter;
@@ -47,35 +81,39 @@ function renderPonies() {
   });
 
   ponyGrid.innerHTML = visiblePonies.map(pony => {
-    const latestRun = pony.seasons.at(-1);
+    const seasons = pony.seasons || [];
+    const latestRun = seasons.at(-1);
+    const image = safeAssetPath(pony.image);
 
     return `
-      <article class="pony-card" style="--card-glow:${pony.glow}">
+      <article class="pony-card" style="--card-glow:${safeGlow(pony.glow)}">
         <div class="pony-art">
-          <span class="status-chip ${normalize(pony.status)}">${pony.status}</span>
-          <img src="${pony.image}" alt="${pony.name}" loading="lazy" />
+          <span class="status-chip ${safeStatusClass(pony.status)}">${escapeHTML(pony.status)}</span>
+          ${image ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(pony.name)}" loading="lazy" />` : ""}
         </div>
         <div class="pony-card-body">
-          <h3>${pony.name}</h3>
+          <h3>${escapeHTML(pony.name)}</h3>
           <div class="pony-meta">
-            <span class="meta-pill">${pony.class}</span>
-            <span class="meta-pill">${pony.seasons.length} Seasons</span>
+            <span class="meta-pill">${escapeHTML(pony.class)}</span>
+            <span class="meta-pill">${seasons.length} Seasons</span>
           </div>
 
           <div class="mini-ability">
             <span>Active Ability</span>
-            <strong>${pony.active.name}</strong>
+            <strong>${escapeHTML(pony.active?.name)}</strong>
           </div>
           <div class="mini-ability">
             <span>Passive Ability</span>
-            <strong>${pony.passive.name}</strong>
+            <strong>${escapeHTML(pony.passive?.name)}</strong>
           </div>
 
           <div class="card-footer">
             <div class="latest-run">
-              Latest: <strong>S${latestRun.season} · ${latestRun.player}</strong><br />${latestRun.placement}
+              ${latestRun
+                ? `Latest: <strong>S${escapeHTML(latestRun.season)} · ${escapeHTML(latestRun.player)}</strong><br />${escapeHTML(latestRun.placement)}`
+                : "No recorded seasons"}
             </div>
-            <button class="view-btn" data-pony="${pony.id}">Full Details</button>
+            <button class="view-btn" data-pony="${escapeHTML(pony.id)}">Full Details</button>
           </div>
         </div>
       </article>
@@ -93,18 +131,20 @@ function openPonyModal(id) {
   const pony = ponies.find(item => item.id === id);
   if (!pony) return;
 
-  const extra = pony.active.extra
-    ? `<span class="detail-chip">Extra: ${pony.active.extra}</span>`
+  const image = safeAssetPath(pony.image);
+  const seasons = pony.seasons || [];
+  const extra = pony.active?.extra
+    ? `<span class="detail-chip">Extra: ${escapeHTML(pony.active.extra)}</span>`
     : "";
 
   modalContent.innerHTML = `
     <div class="modal-scroll">
-      <section class="modal-hero" style="--modal-glow:${pony.glow}">
-        <img src="${pony.image}" alt="${pony.name}" />
+      <section class="modal-hero" style="--modal-glow:${safeGlow(pony.glow)}">
+        ${image ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(pony.name)}" />` : ""}
         <div>
-          <span class="status-chip ${normalize(pony.status)}" style="position:static;display:inline-flex;">${pony.status}</span>
-          <h2>${pony.name}</h2>
-          <p class="modal-subtitle">${pony.class} - ${pony.seasons.length} Seasons - ${getAveragePlacement(pony.seasons)}  Avg. Placement</p>
+          <span class="status-chip ${safeStatusClass(pony.status)}" style="position:static;display:inline-flex;">${escapeHTML(pony.status)}</span>
+          <h2>${escapeHTML(pony.name)}</h2>
+          <p class="modal-subtitle">${escapeHTML(pony.class)} - ${seasons.length} Seasons - ${getAveragePlacement(seasons)} Avg. Placement</p>
         </div>
       </section>
 
@@ -112,34 +152,34 @@ function openPonyModal(id) {
         <div class="ability-stack">
           <article class="ability-panel active">
             <span class="ability-label">Active Ability</span>
-            <h3>${pony.active.name}</h3>
-            <p>${pony.active.description}</p>
+            <h3>${escapeHTML(pony.active?.name)}</h3>
+            <p>${escapeHTML(pony.active?.description)}</p>
             <div class="ability-detail-row">
-              <span class="detail-chip">AT: ${pony.active.activation}</span>
-              <span class="detail-chip">UT: ${pony.active.useTiming}</span>
-              <span class="detail-chip">US: ${pony.active.uses}</span>
-              <span class="detail-chip">RL: ${pony.active.reload}</span>
+              <span class="detail-chip">AT: ${escapeHTML(pony.active?.activation)}</span>
+              <span class="detail-chip">UT: ${escapeHTML(pony.active?.useTiming)}</span>
+              <span class="detail-chip">US: ${escapeHTML(pony.active?.uses)}</span>
+              <span class="detail-chip">RL: ${escapeHTML(pony.active?.reload)}</span>
               ${extra}
             </div>
           </article>
 
           <article class="ability-panel passive">
             <span class="ability-label">Passive Ability</span>
-            <h3>${pony.passive.name}</h3>
-            <p>${pony.passive.description}</p>
+            <h3>${escapeHTML(pony.passive?.name)}</h3>
+            <p>${escapeHTML(pony.passive?.description)}</p>
           </article>
         </div>
 
         <section class="modal-history">
           <h3>Past Players & Placements</h3>
           <div class="run-list">
-            ${pony.seasons.map(run => `
+            ${seasons.map(run => `
               <div class="run-row">
-                <span>Season ${run.season}</span>
-                <strong>${run.player}</strong>
-                <strong>${run.placement}</strong>
+                <span>Season ${escapeHTML(run.season)}</span>
+                <strong>${escapeHTML(run.player)}</strong>
+                <strong>${escapeHTML(run.placement)}</strong>
               </div>
-            `).join("")}
+            `).join("") || "<p>No recorded seasons.</p>"}
           </div>
         </section>
       </div>
@@ -151,16 +191,14 @@ function openPonyModal(id) {
 }
 
 function closeModal() {
-  ponyModal.close();
+  if (ponyModal.open) ponyModal.close();
   document.body.style.overflow = "";
 }
 
 function placementValue(placement) {
   if (normalize(placement) === "still in") return null;
 
-  // Handles standard placements like "9th" as well as split/tied
-  // placements like "13th/12th" by averaging the listed positions.
-  const values = String(placement)
+  const values = String(placement ?? "")
     .match(/\d+(?:\.\d+)?/g)
     ?.map(Number)
     .filter(Number.isFinite) || [];
@@ -173,22 +211,20 @@ function formatAverage(value) {
   return Number.isInteger(value) ? value.toFixed(1) : value.toFixed(2).replace(/0$/, "");
 }
 
-function ordinal(value) {
-  if (!Number.isInteger(value)) return `${value}`;
-  const mod100 = value % 100;
-  if (mod100 >= 11 && mod100 <= 13) return `${value}th`;
-  switch (value % 10) {
-    case 1: return `${value}st`;
-    case 2: return `${value}nd`;
-    case 3: return `${value}rd`;
-    default: return `${value}th`;
-  }
+function getAveragePlacement(seasons) {
+  const completed = (seasons || [])
+    .map(run => placementValue(run.placement))
+    .filter(value => value !== null);
+
+  if (!completed.length) return "N/A";
+  const average = completed.reduce((sum, value) => sum + value, 0) / completed.length;
+  return formatAverage(average);
 }
 
 function renderLeaderboard() {
   const rankings = ponies
     .map(pony => {
-      const completedRuns = pony.seasons
+      const completedRuns = (pony.seasons || [])
         .map(run => ({ ...run, value: placementValue(run.placement) }))
         .filter(run => run.value !== null);
 
@@ -202,78 +238,96 @@ function renderLeaderboard() {
     .filter(Boolean)
     .sort((a, b) => a.average - b.average || a.best - b.best || a.pony.name.localeCompare(b.pony.name));
 
-  leaderboardBody.innerHTML = rankings.map((entry, index) => `
-    <tr>
-      <td><span class="rank-badge">#${index + 1}</span></td>
-      <td>
-        <div class="pony-table-cell">
-          <img src="${entry.pony.image}" alt="" />
-          <span>${entry.pony.shortName}</span>
-        </div>
-      </td>
-      <td>${entry.completedRuns.length}</td>
-      <td><strong>${formatAverage(entry.average)}</strong></td>
-      <td>${entry.bestPlacement}</td>
-    </tr>
-  `).join("");
+  leaderboardBody.innerHTML = rankings.map((entry, index) => {
+    const image = safeAssetPath(entry.pony.image);
+    return `
+      <tr>
+        <td><span class="rank-badge">#${index + 1}</span></td>
+        <td>
+          <div class="pony-table-cell">
+            ${image ? `<img src="${escapeHTML(image)}" alt="" />` : ""}
+            <span>${escapeHTML(entry.pony.shortName)}</span>
+          </div>
+        </td>
+        <td>${entry.completedRuns.length}</td>
+        <td><strong>${formatAverage(entry.average)}</strong></td>
+        <td>${escapeHTML(entry.bestPlacement)}</td>
+      </tr>
+    `;
+  }).join("");
+}
+
+function buildSeasonFilters() {
+  const seasons = [...new Set(
+    ponies.flatMap(pony => (pony.seasons || []).map(run => Number(run.season))).filter(Number.isFinite)
+  )].sort((a, b) => a - b);
+
+  historyControls.innerHTML = [
+    `<button class="season-btn ${currentSeasonFilter === "all" ? "active" : ""}" data-season="all">All Seasons</button>`,
+    ...seasons.map(season => `
+      <button class="season-btn ${String(season) === currentSeasonFilter ? "active" : ""}" data-season="${season}">Season ${season}</button>
+    `)
+  ].join("");
 }
 
 function renderHistory() {
   const rows = ponies
     .flatMap(pony =>
-      pony.seasons.map(run => ({
+      (pony.seasons || []).map(run => ({
         ...run,
         pony,
         placementNumber: placementValue(run.placement)
       }))
     )
-    .filter(run =>
-      currentSeasonFilter === "all" ||
-      String(run.season) === currentSeasonFilter
-    )
+    .filter(run => currentSeasonFilter === "all" || String(run.season) === currentSeasonFilter)
     .sort((a, b) => {
-      // Keep seasons grouped together
-      if (a.season !== b.season) {
-        return a.season - b.season;
-      }
-
-      // Anyone still in the game goes above eliminated players
-      if (a.placementNumber === null && b.placementNumber !== null) {
-        return -1;
-      }
-
-      if (a.placementNumber !== null && b.placementNumber === null) {
-        return 1;
-      }
-
-      // If both are still in, sort alphabetically
+      if (a.season !== b.season) return a.season - b.season;
+      if (a.placementNumber === null && b.placementNumber !== null) return -1;
+      if (a.placementNumber !== null && b.placementNumber === null) return 1;
       if (a.placementNumber === null && b.placementNumber === null) {
         return a.pony.name.localeCompare(b.pony.name);
       }
-
-      // Better placement goes higher
-      // 1st -> 2nd -> 3rd -> 4th etc.
-      return (
-        a.placementNumber - b.placementNumber ||
-        a.pony.name.localeCompare(b.pony.name)
-      );
+      return a.placementNumber - b.placementNumber || a.pony.name.localeCompare(b.pony.name);
     });
 
-  historyBody.innerHTML = rows.map(run => `
-    <tr>
-      <td>
-        <div class="pony-table-cell">
-          <img src="${run.pony.image}" alt="" />
-          <span>${run.pony.shortName}</span>
-        </div>
-      </td>
-      <td>Season ${run.season}</td>
-      <td>${run.player}</td>
-      <td class="${normalize(run.placement) === "still in" ? "placement-live" : ""}">
-        ${run.placement}
-      </td>
-    </tr>
-  `).join("");
+  historyBody.innerHTML = rows.map(run => {
+    const image = safeAssetPath(run.pony.image);
+    return `
+      <tr>
+        <td>
+          <div class="pony-table-cell">
+            ${image ? `<img src="${escapeHTML(image)}" alt="" />` : ""}
+            <span>${escapeHTML(run.pony.shortName)}</span>
+          </div>
+        </td>
+        <td>Season ${escapeHTML(run.season)}</td>
+        <td>${escapeHTML(run.player)}</td>
+        <td class="${normalize(run.placement) === "still in" ? "placement-live" : ""}">${escapeHTML(run.placement)}</td>
+      </tr>
+    `;
+  }).join("");
+}
+
+async function loadPonies() {
+  try {
+    const response = await fetch(`ponies.json?v=${Date.now()}`, { cache: "no-store" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+    const data = await response.json();
+    if (!Array.isArray(data)) throw new Error("ponies.json must contain an array");
+
+    ponies = data;
+    renderStats();
+    buildSeasonFilters();
+    renderPonies();
+    renderLeaderboard();
+    renderHistory();
+  } catch (error) {
+    console.error("Could not load pony database:", error);
+    ponyGrid.innerHTML = "";
+    emptyState.hidden = false;
+    emptyState.textContent = "The pony database could not be loaded. Please try refreshing the page.";
+  }
 }
 
 searchInput.addEventListener("input", renderPonies);
@@ -282,18 +336,18 @@ filterButtons.forEach(button => {
   button.addEventListener("click", () => {
     filterButtons.forEach(btn => btn.classList.remove("active"));
     button.classList.add("active");
-    currentStatusFilter = button.dataset.filter;
+    currentStatusFilter = normalize(button.dataset.filter);
     renderPonies();
   });
 });
 
-seasonButtons.forEach(button => {
-  button.addEventListener("click", () => {
-    seasonButtons.forEach(btn => btn.classList.remove("active"));
-    button.classList.add("active");
-    currentSeasonFilter = button.dataset.season;
-    renderHistory();
-  });
+historyControls.addEventListener("click", event => {
+  const button = event.target.closest(".season-btn");
+  if (!button) return;
+
+  currentSeasonFilter = button.dataset.season;
+  buildSeasonFilters();
+  renderHistory();
 });
 
 modalClose.addEventListener("click", closeModal);
@@ -306,31 +360,4 @@ document.addEventListener("keydown", event => {
   if (event.key === "Escape" && ponyModal.open) closeModal();
 });
 
-function getAveragePlacement(seasons) {
-  const completedPlacements = seasons
-    .filter(season => season.placement.toLowerCase() !== "still in")
-    .map(season => {
-      const placements = season.placement.match(/\d+/g);
-
-      if (!placements) return null;
-
-      const numbers = placements.map(Number);
-      return numbers.reduce((sum, n) => sum + n, 0) / numbers.length;
-    })
-    .filter(value => value !== null);
-
-  if (completedPlacements.length === 0) {
-    return "N/A";
-  }
-
-  const average =
-    completedPlacements.reduce((sum, placement) => sum + placement, 0) /
-    completedPlacements.length;
-
-  return average.toFixed(1);
-}
-
-renderStats();
-renderPonies();
-renderLeaderboard();
-renderHistory();
+loadPonies();
