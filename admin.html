@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Password-protected pony management for Trixie's Great & Powerful ORG Archive." />
-  <title>Manage Ponies — Trixie's Great & Powerful ORG</title>
+  <meta name="description" content="Pony management for Trixie's Great & Powerful ORG Archive." />
+  <title>Manage Ponies</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -19,7 +19,7 @@
       </a>
 
       <nav class="nav-links" aria-label="Admin navigation">
-        <a href="index.html">Back to Archive</a>
+        <a href="index.html">Back to Main Page</a>
       </nav>
     </header>
 
@@ -28,7 +28,7 @@
         <p class="eyebrow">PONY DATABASE ADMIN</p>
         <h1 id="adminTitle">Add a Pony</h1>
         <p>
-          Anyone with the shared admin password can add, edit, or delete ponies. The password and GitHub token are checked by the private backend and are never stored in this website's source code.
+          Anyone with the shared admin password can add, edit, or delete ponies. The Password is managed by TurtwigPlayz so if changes are needed, reach out to them.
         </p>
         <div class="admin-mode-line">
           <span>Current mode</span>
@@ -43,7 +43,7 @@
               <span class="form-step">01</span>
               <h2>Authorization</h2>
             </div>
-            <p>The password is sent securely to the Worker over HTTPS and is not committed to GitHub.</p>
+            <p></p>
           </div>
           <label class="field full-width">
             <span>Admin Password</span>
@@ -99,7 +99,6 @@
             <label class="field">
               <span>Pony ID</span>
               <input id="ponyIdPreview" type="text" readonly placeholder="pony-name" />
-              <small>IDs stay the same when an existing pony is renamed, so links and images remain stable.</small>
             </label>
 
             <label class="field">
@@ -218,7 +217,7 @@
         <section class="submit-panel">
           <div>
             <strong id="submitHeading">Ready to publish?</strong>
-            <p id="submitDescription">The Worker will add the image and pony data directly to the GitHub repository. GitHub Pages will then redeploy.</p>
+            <p id="submitDescription">This will add the image and pony data directly to the database. GitHub will then redeploy so it will take perhaps a minute or two for your changes to appear.</p>
           </div>
           <button id="submitButton" class="button primary admin-submit" type="submit">Add Pony to Archive</button>
         </section>
@@ -229,7 +228,6 @@
 
     <footer>
       <span>★ TRIXIE'S GREAT & POWERFUL ORG ARCHIVE</span>
-      <span>Password-protected pony management</span>
     </footer>
   </div>
 
