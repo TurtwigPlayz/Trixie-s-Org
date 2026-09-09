@@ -586,9 +586,9 @@
   },
   {
     "id": "little-strongheart",
-    "name": "Little Strongheart",
+    "name": "Little StrongHeart",
     "shortName": "Little Strongheart",
-    "image": "assets/little-strongheart.webp",
+    "image": "assets/little-strongheart.png",
     "status": "Active",
     "glow": "#bf6e12",
     "class": "Curser / Level Booster",
