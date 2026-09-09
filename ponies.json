@@ -304,5 +304,34 @@
       "description": "Flutterbat thrives in the shadows of fruit trees every time she successfully drains EXP using her Active, she permanently gains a 10% Challenge Boost (Caps at 40%). Additionally, if Applejack, Applebloom, Granny Smith, or Big Mac are in the game, any vote cast by an Apple Family member against Flutterbat is automatically nullified"
     },
     "seasons": []
+  },
+  {
+    "id": "shining-armor",
+    "name": "Shining Armor",
+    "shortName": "Shining Armor",
+    "image": "assets/shining-armor.webp",
+    "status": "Active",
+    "glow": "#2b39a6",
+    "class": "Immunity Granter",
+    "active": {
+      "name": "Shield Captain",
+      "description": "Shining Armor converts MVP into total protection! If Shining Armor (or an assigned teammate) finishes as an MVP/top scorer in a challenge, he can activate this ability to grant that player total Immunity for that episodes Elimination Ceremony!",
+      "activation": "Right after challenge",
+      "useTiming": "Private confessional",
+      "uses": 5,
+      "reload": 3,
+      "extra": "Winning Immunity naturally fully resets the cooldown to 0 episodes"
+    },
+    "passive": {
+      "name": "Royal Defender",
+      "description": "Shining Armor thrives when protecting others! Whenever Shining Armor successfully uses his Active ability to grant an ally Immunity he gains a 25% Challenge Boost for the next episodes challenge!"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "PK",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
