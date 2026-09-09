@@ -667,5 +667,38 @@
         "placement": "14th"
       }
     ]
+  },
+  {
+    "id": "rainbow-dash",
+    "name": "Rainbow Dash",
+    "shortName": "Rainbow Dash",
+    "image": "assets/rainbow-dash.webp",
+    "status": "Eliminated",
+    "glow": "#52d6fc",
+    "class": "Challenge Booster/Vote Defense",
+    "active": {
+      "name": "Sonic Rainboom",
+      "description": "Rainbow Dash executes a legendary move, granting herself a massive 100% Challenge Boost for the episode. However, the sheer spectacle draws massive attention to her if she doesn’t win immunity, all votes cast against her at the ceremony are doubled.",
+      "activation": "Anytime",
+      "useTiming": "Before Challenge Begins",
+      "uses": 3,
+      "reload": 6
+    },
+    "passive": {
+      "name": "Loyalty",
+      "description": "Each episode Rainbow Dash has to pledge loyalty to 1 or 2 players, they gain a extra 5% boost to their challenge performance for each episode Rainbow Dash has somepony as their loyalty consecutively however as a downside they cannot vote for whoever pledged loyalty to (and neither can they, they get notified)"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Teahalo",
+        "placement": "17th"
+      },
+      {
+        "season": 1,
+        "player": "William",
+        "placement": "7th"
+      }
+    ]
   }
 ]
