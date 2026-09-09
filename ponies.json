@@ -472,5 +472,33 @@
       "description": "Babs Seed is able to target immune contestants at the Elimination Ceremony If she votes for a player who has active Vote Shields or used a Kindness Necklace, her vote completely shatters through their protection breaking all shields/necklaces and counting as 3 votes against that target! If she votes for the individual Immunity Winner of the episode, she pierces their immunity and counts as 2 votes against them"
     },
     "seasons": []
+  },
+  {
+    "id": "silver-spoon",
+    "name": "Silver Spoon",
+    "shortName": "Silver Spoon",
+    "image": "assets/silver-spoon.webp",
+    "status": "Eliminated",
+    "glow": "#a6f7f5",
+    "class": "Curser",
+    "active": {
+      "name": "Spoiled Tag-Team",
+      "description": "Silver Spoon joins forces with an ally to double down on a target! She targets a contestant for the upcoming challenge the contestant receives a 20% Challenge Debuff, but if her target has been debuffed already that debuff increases into a 30% and If Diamond Tiara is still in the game and active in her alliance the debuff increases to 60%, and Silver Spoon steals 15% of that target’s score to add to her own during the challenge",
+      "activation": "Challenge Area",
+      "useTiming": "During the Challenge or When a debuff has been used",
+      "uses": 4,
+      "reload": 3
+    },
+    "passive": {
+      "name": "Sidekick Loyalty",
+      "description": "At the start of the season Silver Spoon has to pick her primary partner, she wont be able to vote them until F4 BUT she gains a 15% Challenge Boost as long as she votes for the exact same target as her primary alliance leader/partner… Additionally, if Diamond Tiara is targeted by an Active ability, Silver Spoon automatically absorbs the negative effect instead"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Dawny",
+        "placement": "15th"
+      }
+    ]
   }
 ]
