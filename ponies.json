@@ -389,5 +389,33 @@
         "placement": "Still In"
       }
     ]
+  },
+  {
+    "id": "filthy-rich",
+    "name": "Filthy Rich",
+    "shortName": "Filthy Rich",
+    "image": "assets/filthy-rich.webp",
+    "status": "Active",
+    "glow": "#c2a675",
+    "class": "Level Booster",
+    "active": {
+      "name": "Buyout Strategy",
+      "description": "Filthy Rich uses his massive wealth to sponsor a players safety! He targets a contestant before voting begins that contestant receives 2 Vote Shields for the upcoming ceremony In return, Filthy Rich claims 50% of any XP or ingredient gains that the target earns for the next 2 episodes!",
+      "activation": "Private Confessional",
+      "useTiming": "Before Voting Begins",
+      "uses": 3,
+      "reload": 4
+    },
+    "passive": {
+      "name": "Business Empire",
+      "description": "Money talks! Every time Filthy Rich survives an Elimination Ceremony without receiving any votes, he earns 1 Rich Investment Stack (Max 3) Each stack permanently grants him a 5% Challenge Boost! Whenever his investments stack he will also start gaining double amounts of EXP!"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Turt",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
