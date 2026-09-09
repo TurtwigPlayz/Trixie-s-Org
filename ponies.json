@@ -583,5 +583,33 @@
       "description": "Whenever Cheese Sandwich activates his active he will gain a special effect that will be spun by a wheel that can determine what he gets! :\n\n1) 2 Vote Shields for the Ceremony\n2) Cast an extra 2 votes instead of 2 (in total 4)\n3) Team swap 2 contestants of choice\nIf its Pre-Merge\n4) Gain a 100% Challenge boost\n\nIf Pinkie Pie is in the game and on his team/alliance both Cheese Sandwich and Pinkie Pie receive Ability Immunity for as long as their alliance remains unbroken"
     },
     "seasons": []
+  },
+  {
+    "id": "little-strongheart",
+    "name": "Little Strongheart",
+    "shortName": "Little Strongheart",
+    "image": "assets/little-strongheart.webp",
+    "status": "Active",
+    "glow": "#bf6e12",
+    "class": "Curser / Level Booster",
+    "active": {
+      "name": "Swiftly Quick!",
+      "description": "Little Strongheart swiftly taunts two contestants of her choice and leads them into a dead end! Before the challenge begins, Little Strongheart can block both targeted players, removing their permission to participate in the challenge and preventing them from using any advantages for that round!",
+      "activation": "Anytime Before Challenge Starts",
+      "useTiming": "Before Challenge",
+      "uses": 3,
+      "reload": 5
+    },
+    "passive": {
+      "name": "Sharing Land Together",
+      "description": "Little Strongheart believes in teamwork and unity! Once per episode, Little Strongheart can unite teamwork with a contestant of her choice, granting both herself and the chosen player extra 25 XP each!"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Celeste",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
