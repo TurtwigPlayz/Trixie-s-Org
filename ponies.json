@@ -533,5 +533,33 @@
         "placement": "20th"
       }
     ]
+  },
+  {
+    "id": "princess-cadance",
+    "name": "Princess Cadance",
+    "shortName": "Cadance",
+    "image": "assets/princess-cadance.webp",
+    "status": "Active",
+    "glow": "#c42cd8",
+    "class": "Vote Defense",
+    "active": {
+      "name": "Crystal Love Spell",
+      "description": "Cadance uses her magic to weave an unbreakable bond between two competitors! She picks two ponies before the elimination ceremony and those two ponies fall in love with each other so they are completely unable to cast a vote against one another for that ceremony!",
+      "activation": "None",
+      "useTiming": "Before Voting Begins",
+      "uses": 4,
+      "reload": 3
+    },
+    "passive": {
+      "name": "Hearts Reflection",
+      "description": "Cadance reflects hostility right back where it came from! During the season, if Cadance receives votes at an Elimination Ceremony, the very first vote cast against her is reflected directly back onto the person who cast it!"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "McKenna",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
