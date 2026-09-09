@@ -417,5 +417,38 @@
         "placement": "Still In"
       }
     ]
+  },
+  {
+    "id": "spike",
+    "name": "Spike",
+    "shortName": "Spike",
+    "image": "assets/spike.png",
+    "status": "Active",
+    "glow": "#329a1d",
+    "class": "Info Seeker",
+    "active": {
+      "name": "Dragon Fire Mail",
+      "description": "Spike uses his green fire to send a secret message to Princess Celestia, Spike can ask the hosts a Yes or No” question regarding the game (ex, “Is there an alliance of 4 or more players currently active?” or “Does Player Name have an active idol?”) The hosts must answer honestly",
+      "activation": "Private Confessional",
+      "useTiming": "Any",
+      "uses": 5,
+      "reload": 3
+    },
+    "passive": {
+      "name": "Greed Growth",
+      "description": "Every time Spike receives a challenge debuff or a negative active ability is used against him, he “grows” in size. He gains a permanent, stackable 5% Challenge Boost for the rest of the season"
+    },
+    "seasons": [
+      {
+        "season": 1,
+        "player": "Web",
+        "placement": "15th"
+      },
+      {
+        "season": 2,
+        "player": "Fish Guy",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
