@@ -192,5 +192,38 @@
         "placement": "17th"
       }
     ]
+  },
+  {
+    "id": "apple-bloom",
+    "name": "Apple Bloom",
+    "shortName": "Apple Bloom",
+    "image": "assets/apple-bloom.webp",
+    "status": "Eliminated",
+    "glow": "#db1446",
+    "class": "Challenge Attack, Vote Defense",
+    "active": {
+      "name": "Cutie Mark Crusader!",
+      "description": "Apple Bloom rallies the Crusaders for a massive combined effort! She gains a 20% Challenge Boost for the episode… If Apple Bloom is currently in an active alliance with both Sweetie Belle AND Scootaloo the boost upgrades to 35% for all three Crusaders and all three receive 1 Vote Shield for the upcoming ceremony",
+      "activation": "Challenge Area",
+      "useTiming": "Anytime in Challenge",
+      "uses": 4,
+      "reload": 0
+    },
+    "passive": {
+      "name": "Crusader Spirit",
+      "description": "As long as Apple Bloom maintains an active alliance with both Sweetie Belle AND Scootaloo the entire trio gains complete immunity to all negative challenge debuffs. Additionally, every time any member of the trio is targeted with an Active ability by an opposing player Apple Bloom permanently gains a 5% Challenge Boost (Caps at 40%)"
+    },
+    "seasons": [
+      {
+        "season": 1,
+        "player": "Gabby",
+        "placement": "16th"
+      },
+      {
+        "season": 2,
+        "player": "Hyeju",
+        "placement": "21st"
+      }
+    ]
   }
 ]
