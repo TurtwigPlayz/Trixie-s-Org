@@ -131,7 +131,7 @@
     "name": "Princess Twilight Sparkle",
     "shortName": "Twilight Sparkle",
     "image": "assets/princess-twilight-sparkle.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#b894ff",
     "class": "Challenger",
     "active": {
@@ -149,14 +149,14 @@
     },
     "seasons": [
       {
-        "season": 2,
-        "player": "Del",
-        "placement": "Still in"
-      },
-      {
         "season": 1,
         "player": "Teahalo",
         "placement": "9th"
+      },
+      {
+        "season": 2,
+        "player": "Del",
+        "placement": "13th"
       }
     ]
   },
