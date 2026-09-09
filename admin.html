@@ -43,7 +43,6 @@
               <span class="form-step">01</span>
               <h2>Authorization</h2>
             </div>
-            <p></p>
           </div>
           <label class="field full-width">
             <span>Admin Password</span>
@@ -106,7 +105,7 @@
               <select id="ponyStatus" required>
                 <option value="Active">Active</option>
                 <option value="Eliminated">Eliminated</option>
-                  <option value="Not In Season">Future Season</option>
+                <option value="Future Season">Future Season</option>
                 <option value="Not In Season">Not In Season</option>
               </select>
             </label>
@@ -209,7 +208,7 @@
               <span class="form-step">06</span>
               <h2>Season History</h2>
             </div>
-            <button id="addSeason" class="small-action" type="button">+ Add Another Season</button>
+            <button id="addSeason" class="small-action" type="button">+ Add Season</button>
           </div>
 
           <div id="seasonRows" class="season-editor"></div>
@@ -218,7 +217,7 @@
         <section class="submit-panel">
           <div>
             <strong id="submitHeading">Ready to publish?</strong>
-            <p id="submitDescription">This will add the image and pony data directly to the database. GitHub will then redeploy so it will take perhaps a minute or two for your changes to appear.</p>
+            <p id="submitDescription">his will add the image and pony data directly to the database. GitHub will then redeploy so it will take perhaps a minute or two for your changes to appear.</p>
           </div>
           <button id="submitButton" class="button primary admin-submit" type="submit">Add Pony to Archive</button>
         </section>

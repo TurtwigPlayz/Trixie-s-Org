@@ -67,10 +67,6 @@ function addSeasonRow(values = {}) {
   row.querySelector(".season-placement").value = values.placement ?? "";
 
   row.querySelector(".remove-season").addEventListener("click", () => {
-    if (seasonRows.children.length === 1) {
-      setMessage("A pony needs at least one season record.", "error");
-      return;
-    }
     row.remove();
   });
 
@@ -204,7 +200,6 @@ function resetPonyFields() {
   glowInput.value = "#b894ff";
   glowTextInput.value = "#b894ff";
   seasonRows.innerHTML = "";
-  addSeasonRow({ season: defaultSeason });
   clearImagePreview();
 }
 
@@ -255,7 +250,7 @@ function populateFormFromPony(pony) {
   document.getElementById("passiveDescription").value = pony.passive?.description || "";
 
   seasonRows.innerHTML = "";
-  const runs = Array.isArray(pony.seasons) && pony.seasons.length ? pony.seasons : [{ season: defaultSeason }];
+  const runs = Array.isArray(pony.seasons) ? pony.seasons : [];
   runs.forEach(run => addSeasonRow(run));
 
   imageInput.value = "";
@@ -475,6 +470,5 @@ form.addEventListener("submit", async event => {
 
 (async function init() {
   await loadPonyDatabase();
-  addSeasonRow({ season: defaultSeason });
   setMode("add");
 })();

@@ -273,11 +273,12 @@ function validateAndNormalizePony(input) {
   if (!Number.isInteger(uses) || uses < 0 || uses > 99) throw new PublicError("US / Uses must be a whole number from 0 to 99.");
   if (!Number.isInteger(reload) || reload < 0 || reload > 99) throw new PublicError("RL / Reload must be a whole number from 0 to 99.");
 
-  if (!Array.isArray(input.seasons) || input.seasons.length < 1 || input.seasons.length > 50) {
-    throw new PublicError("Add at least one season record.");
+  const seasonRecords = input.seasons ?? [];
+  if (!Array.isArray(seasonRecords) || seasonRecords.length > 50) {
+    throw new PublicError("Season history must contain no more than 50 records.");
   }
 
-  const seasons = input.seasons.map((run, index) => {
+  const seasons = seasonRecords.map((run, index) => {
     const season = Number(run?.season);
     if (!Number.isInteger(season) || season < 1 || season > 999) {
       throw new PublicError(`Season row ${index + 1} has an invalid season number.`);
