@@ -794,5 +794,33 @@
         "placement": "6th"
       }
     ]
+  },
+  {
+    "id": "princess-luna",
+    "name": "Princess Luna",
+    "shortName": "Princess Luna",
+    "image": "assets/princess-luna.webp",
+    "status": "Not In Season",
+    "glow": "#001047",
+    "class": "Info Seeker / Sub-Immunity",
+    "active": {
+      "name": "Dream Scrying",
+      "description": "Princess Luna slips into the dreamscape to spy on her subjects she permanently gains spectator access to the private confessional channel of 1 contestant of her choice for the entire duration of the season (or until Luna is eliminated)",
+      "activation": "Private Confessional",
+      "useTiming": "At The Start Of The Season",
+      "uses": 1,
+      "reload": 0
+    },
+    "passive": {
+      "name": "Nightmare Moon Will Last Forever!",
+      "description": "Princess Luna commands the darkness once per season, if Luna has the highest vote count at a ceremony and is about to be eliminated, she plunges the server into an eternal night the elimination is completely canceled, no one goes home, and the next episode is locked in as a Double Elimination (Does not work on Purges) the people who voted for her this ceremony will receive a 10% debuff next challenge. This passive can happen twice, once in pre merge and once in merge"
+    },
+    "seasons": [
+      {
+        "season": 1,
+        "player": "Justin",
+        "placement": "5th"
+      }
+    ]
   }
 ]
