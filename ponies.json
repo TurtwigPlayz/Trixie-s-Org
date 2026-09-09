@@ -850,5 +850,34 @@
         "placement": "3rd"
       }
     ]
+  },
+  {
+    "id": "big-macintosh",
+    "name": "Big Macintosh",
+    "shortName": "Big Mac",
+    "image": "assets/big-macintosh.webp",
+    "status": "Not In Season",
+    "glow": "#df2059",
+    "class": "Challenge Attack / Vote Defense",
+    "active": {
+      "name": "Eeyup",
+      "description": "Big Mac shuts down the chatter by putting his hoof down he targets a contestant of his choice and times them out for 5 minutes, completely locking them out of public and private chats for that duration",
+      "activation": "Any",
+      "useTiming": "Any",
+      "uses": 4,
+      "reload": 4,
+      "extra": "This ability CANNOT be used during Purge episodes"
+    },
+    "passive": {
+      "name": "Heavy Hauler",
+      "description": "Big Mac's sheer strength makes him tough to move he starts every ceremony with 2 permanent Vote Shields. However, he cannot receive any challenge boosts from other players's abilities"
+    },
+    "seasons": [
+      {
+        "season": 1,
+        "player": "Turt",
+        "placement": "1st"
+      }
+    ]
   }
 ]
