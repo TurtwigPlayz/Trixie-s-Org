@@ -225,5 +225,34 @@
         "placement": "21st"
       }
     ]
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "shortName": "Discord",
+    "image": "assets/discord.webp",
+    "status": "Eliminated",
+    "glow": "#714114",
+    "class": "Curser",
+    "active": {
+      "name": "Chaos Magic",
+      "description": "Discord swaps EVERYONE'S abilities with a different ability from their original across the game! The swapped abilities last for 2 episodes",
+      "activation": "None",
+      "useTiming": "Anytime (Except Finale)",
+      "uses": 2,
+      "reload": 0,
+      "extra": "Reloads At Merge"
+    },
+    "passive": {
+      "name": "Spread of Disharmony",
+      "description": "Discord infects those who fall behind with pure chaos! Whenever Discord performs at least 3 slots higher than another player in a challenge, that player gains +1 Chaos Meter for every player currently affected by the Chaos Meter, Discord gains a 50% Challenge Boost!"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Web",
+        "placement": "22nd"
+      }
+    ]
   }
 ]
