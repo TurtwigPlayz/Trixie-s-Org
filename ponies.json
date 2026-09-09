@@ -723,14 +723,14 @@
     },
     "seasons": [
       {
-        "season": 2,
-        "player": "Raven",
-        "placement": "Still in"
-      },
-      {
         "season": 1,
         "player": "Devy",
         "placement": "12th"
+      },
+      {
+        "season": 2,
+        "player": "Raven",
+        "placement": "Still in"
       }
     ]
   },
