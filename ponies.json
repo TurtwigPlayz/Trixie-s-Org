@@ -756,14 +756,14 @@
     },
     "seasons": [
       {
-        "season": 2,
-        "player": "Classify",
-        "placement": "Still in"
+        "season": 1,
+        "player": "Ava",
+        "placement": "17th"
       },
       {
         "season": 2,
-        "player": "Ava",
-        "placement": "17th"
+        "player": "Classify",
+        "placement": "Still In"
       }
     ]
   },
