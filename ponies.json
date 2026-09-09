@@ -639,5 +639,33 @@
         "placement": "16th"
       }
     ]
+  },
+  {
+    "id": "princess-celestia",
+    "name": "Princess Celestia",
+    "shortName": "Princess Celestia",
+    "image": "assets/princess-celestia.webp",
+    "status": "Not In Season",
+    "glow": "#8de2a2",
+    "class": "Challenge Attack/Defense",
+    "active": {
+      "name": "Solar Flare",
+      "description": "Celestia targets a contestant and forces them into the scorching heat for the next challenge, that contestant receives a 40% Challenge Debuff, and any passive abilities they have that give them a challenge boost are disabled",
+      "activation": "Season Announcements",
+      "useTiming": "Before Challenge Begins",
+      "uses": 4,
+      "reload": 4
+    },
+    "passive": {
+      "name": "Daybreaker's Wrath",
+      "description": "If Celestia receives 5 or more votes at a ceremony but is not eliminated… she snaps. The next episode she gains an automatic 50% Challenge Boost and her vote counts as 2 votes"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Depot",
+        "placement": "14th"
+      }
+    ]
   }
 ]
