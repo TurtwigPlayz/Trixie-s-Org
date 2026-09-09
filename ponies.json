@@ -159,5 +159,38 @@
         "placement": "9th"
       }
     ]
+  },
+  {
+    "id": "rarity",
+    "name": "Rarity",
+    "shortName": "Rarity",
+    "image": "assets/rarity.webp",
+    "status": "Active",
+    "glow": "#3c0391",
+    "class": "Challenge Attack / Vote Defence",
+    "active": {
+      "name": "Generous Donation",
+      "description": "Rarity can choose to donate one of her own remaining Active “Uses” (US) or a 30% Challenge Boost to another player in exchange for her generosity, Rarity is rewarded with 2 Vote Shields for the current episode's ceremony.",
+      "activation": "None",
+      "useTiming": "Before Ceremony",
+      "uses": 5,
+      "reload": 2
+    },
+    "passive": {
+      "name": "Fabulous Drama Gown",
+      "description": "If Rarity is in the Bottom 2 at a ceremony but survives, she turns her despair into motivation, gaining a permanent 15% Challenge Boost (Stacks per survival)"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Minty",
+        "placement": "18th"
+      },
+      {
+        "season": 2,
+        "player": "Rex",
+        "placement": "17th"
+      }
+    ]
   }
 ]
