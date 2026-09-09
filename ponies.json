@@ -37,7 +37,7 @@
     "name": "Pinkie Pie",
     "shortName": "Pinkie Pie",
     "image": "assets/Pinkie.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "rgba(255, 81, 182, .25)",
     "class": "Challenge Attack/Info Seeker",
     "active": {
