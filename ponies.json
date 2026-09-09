@@ -733,5 +733,38 @@
         "placement": "12th"
       }
     ]
+  },
+  {
+    "id": "granny-smith",
+    "name": "Granny Smith",
+    "shortName": "Granny Smith",
+    "image": "assets/granny-smith.png",
+    "status": "Active",
+    "glow": "#b1dd8b",
+    "class": "Support / Vote Defense",
+    "active": {
+      "name": "Story Time",
+      "description": "Granny Smith sits the cast down for a long tale about the founding of Ponyville she targets 2 contestants because they are SOOO distracted listening to her story they cannot join or create any new alliances for the next 2 episodes",
+      "activation": "Private Confessional",
+      "useTiming": "At The Start Of The Episode",
+      "uses": 4,
+      "reload": 5
+    },
+    "passive": {
+      "name": "Zap Apple Jam",
+      "description": "Granny Smith brings treats to the crew every time she wins MVP or places in the top 3 of a challenge, she gains a Zap Apple. She can spend 1 Zap Apple at any ceremony to remove 2 votes cast against herself or an ally"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Classify",
+        "placement": "Still in"
+      },
+      {
+        "season": 2,
+        "player": "Ava",
+        "placement": "17th"
+      }
+    ]
   }
 ]
