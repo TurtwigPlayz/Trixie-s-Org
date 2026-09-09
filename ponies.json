@@ -254,5 +254,33 @@
         "placement": "22nd"
       }
     ]
+  },
+  {
+    "id": "queen-chrysalis",
+    "name": "Queen Chrysalis",
+    "shortName": "Queen Chrysalis",
+    "image": "assets/queen-chrysalis.webp",
+    "status": "Active",
+    "glow": "#137081",
+    "class": "Challenge Attack / Curser",
+    "active": {
+      "name": "Changeling Disguise",
+      "description": "Queen Chrysalis steals the identity of another pony! Once per round, Chrysalis can target a player before the elimination ceremony for that round only, Chrysalis secretly steals that player’s passive ability and uses it as her own!",
+      "activation": "Anytime",
+      "useTiming": "Before Voting Begins",
+      "uses": 4,
+      "reload": 0
+    },
+    "passive": {
+      "name": "Love Drain",
+      "description": "Queen Chrysalis feeds off the bonds of others! Whenever two or more players cast their votes for the same target Chrysalis absorbs their energy, gaining a 15% Challenge Boost for the next episodes challenge!"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Vincent",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
