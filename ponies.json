@@ -690,14 +690,14 @@
     },
     "seasons": [
       {
-        "season": 2,
-        "player": "Teahalo",
-        "placement": "17th"
-      },
-      {
         "season": 1,
         "player": "William",
         "placement": "7th"
+      },
+      {
+        "season": 2,
+        "player": "Teahalo",
+        "placement": "17th"
       }
     ]
   },
