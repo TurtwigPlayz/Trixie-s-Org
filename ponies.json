@@ -361,5 +361,33 @@
         "placement": "4th"
       }
     ]
+  },
+  {
+    "id": "gilda",
+    "name": "Gilda",
+    "shortName": "Gilda",
+    "image": "assets/gilda.webp",
+    "status": "Active",
+    "glow": "#b47318",
+    "class": "Info Seeker",
+    "active": {
+      "name": "Griffon Intimidation",
+      "description": "Gilda scares off potential threats with her aggressive attitude! Before voting begins, Gilda can intimidate one pony, forcing them to have their vote publicly shown to everyone in the ceremony channel for before anyone else casts their vote! That pony wont be able to change their vote afterwards!",
+      "activation": "None",
+      "useTiming": "Before Voting Begins",
+      "uses": 5,
+      "reload": 2
+    },
+    "passive": {
+      "name": "Short Fuse",
+      "description": "Gilda works best when pushed to the limit! If Gilda receives 2 or more votes at an Elimination Ceremony and survives, her anger grants her a 30% Challenge Boost for the next challenge!"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Shifty",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
