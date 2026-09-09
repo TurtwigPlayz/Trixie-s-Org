@@ -618,7 +618,7 @@
     "shortName": "Cherry Jubilee",
     "image": "assets/cherry-jubilee.png",
     "status": "Eliminated",
-    "glow": "#ca1631",
+    "glow": "#B3004E",
     "class": "Challenge Attack",
     "active": {
       "name": "Perfect Cherry Picking",
