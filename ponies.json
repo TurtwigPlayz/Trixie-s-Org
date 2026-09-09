@@ -136,7 +136,7 @@
     "class": "Challenger",
     "active": {
       "name": "Magical Teleportation Spell",
-      "description": "**Twilight Sparkle** SECRETLY teleports another contestants challenge progress over to herself! (Or someone else) She targets a player before the challenge any score or progress that player earns during the episode is directly redirected to **Twilight Sparkle** the exact mechanic varies depending on the challenge format….. However, if **Twilight’s** victim would have originally placed 1st or is a mvp (winning overall MVP/Immunity) that victim still receives individual Immunity alone as compensation while **Twilight** keeps the teleported score",
+      "description": "Twilight Sparkle SECRETLY teleports another contestants challenge progress over to herself! (Or someone else) She targets a player before the challenge any score or progress that player earns during the episode is directly redirected to Twilight Sparkle the exact mechanic varies depending on the challenge format….. However, if Twilight’s victim would have originally placed 1st or is a mvp (winning overall MVP/Immunity) that victim still receives individual Immunity alone as compensation while Twilight keeps the teleported score",
       "activation": "Private Confessional",
       "useTiming": "Anytime During Challenge",
       "uses": 4,
