@@ -879,5 +879,33 @@
         "placement": "1st"
       }
     ]
+  },
+  {
+    "id": "fleur-de-les",
+    "name": "Fleur De Les",
+    "shortName": "Fleur De Les",
+    "image": "assets/fleur-de-les.png",
+    "status": "Active",
+    "glow": "#fec7ff",
+    "class": "Challenge Attack/Vote Defense",
+    "active": {
+      "name": "High Fashion Spotlight",
+      "description": "Fleur Dis Lee shines her signature spotlight onto an ally! She targets a contestant of her choice to grant them a 35% Challenge Boost and full immunity from all negative active abilities for the entire episode If the target is Fancy Pants the boost increases to 45%, and Fleur Dis Lee gains 1 Vote Shield for herself as a reward for her charm",
+      "activation": "Private Confessional",
+      "useTiming": "Before Challenge Begins",
+      "uses": 4,
+      "reload": 3
+    },
+    "passive": {
+      "name": "Entourage Protection",
+      "description": "Fleur Dis Lee uses her high class elegance to shield her closest allies every time an ally in her primary alliance receives 3 or more votes at an Elimination Ceremony Fleur Dis Lee automatically redirects 1 of those votes onto the highest vote getter of the ceremony instead (does not trigger if Fleur herself is the target)"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Colette",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
