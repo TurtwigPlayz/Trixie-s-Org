@@ -561,5 +561,27 @@
         "placement": "Still In"
       }
     ]
+  },
+  {
+    "id": "cheese-sandwich",
+    "name": "Cheese Sandwich",
+    "shortName": "Cheese Sandwich",
+    "image": "assets/cheese-sandwich.webp",
+    "status": "Future Season",
+    "glow": "#faad42",
+    "class": "All-Rounder",
+    "active": {
+      "name": "Super Duper Party Pony!",
+      "description": "Cheese Sandwich throws a party that completely derails the episode! Before voting begins, he chooses 1 contestant to host a “Party Off” against! Both Cheese Sandwich and his target have their votes at the upcoming ceremony converted into 2 Extra Votes (total of 2 votes each) However, both players are forced to cast their extra votes publicly in the main chat room instead of privately in the confessional.",
+      "activation": "Private Confessional",
+      "useTiming": "Before Voting Begins",
+      "uses": 4,
+      "reload": 5
+    },
+    "passive": {
+      "name": "Cheese Sense",
+      "description": "Whenever Cheese Sandwich activates his active he will gain a special effect that will be spun by a wheel that can determine what he gets! :\n\n1) 2 Vote Shields for the Ceremony\n2) Cast an extra 2 votes instead of 2 (in total 4)\n3) Team swap 2 contestants of choice\nIf its Pre-Merge\n4) Gain a 100% Challenge boost\n\nIf Pinkie Pie is in the game and on his team/alliance both Cheese Sandwich and Pinkie Pie receive Ability Immunity for as long as their alliance remains unbroken"
+    },
+    "seasons": []
   }
 ]
