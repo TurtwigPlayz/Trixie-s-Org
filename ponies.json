@@ -907,5 +907,33 @@
         "placement": "Still In"
       }
     ]
+  },
+  {
+    "id": "fancy-pants",
+    "name": "Fancy Pants",
+    "shortName": "Fancy Pants",
+    "image": "assets/fancy-pants.webp",
+    "status": "Active",
+    "glow": "#509dce",
+    "class": "Challenge Attack/Defense",
+    "active": {
+      "name": "High Society Endorsement",
+      "description": "Fancy Pants uses his elite Canterlot influence to elevate or break a players reputation! Before a challenge begins, he can endorse a player :\nUpper Crust Option : Grants an ally a 30% Challenge Boost, but their vote at the upcoming ceremony will be publicly revealed to the server\nSnub Option : Applies a 30% Challenge Debuff to an opponent, but gives them a 1 Vote Shield as compensation to keep up proper appearances",
+      "activation": "Private Confessional",
+      "useTiming": "Before Challenge Begins",
+      "uses": 4,
+      "reload": 3
+    },
+    "passive": {
+      "name": "Diplomatic Immunity",
+      "description": "Fancy Pants maintains strict decorum he is completely immune to vote doubling abilities, forced public votes, and vote redirection effects If anyone attempts to manipulate his vote, the perpetrator suffers an immediate 15% Challenge Debuff on the next episode!"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Justin",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
