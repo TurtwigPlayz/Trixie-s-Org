@@ -500,5 +500,38 @@
         "placement": "15th"
       }
     ]
+  },
+  {
+    "id": "applejack",
+    "name": "Applejack",
+    "shortName": "Applejack",
+    "image": "assets/applejack.webp",
+    "status": "Eliminated",
+    "glow": "#f7a659",
+    "class": "Curser / Vote Defense",
+    "active": {
+      "name": "Applebucking",
+      "description": "Applejack kicks a tree, dropping a heavy apple on a contestant of her choice the target receives a 30% Challenge Debuff and has their Active ability locked out for the rest of the episode.",
+      "activation": "Challenge Area",
+      "useTiming": "Before Challenge Begins",
+      "uses": 5,
+      "reload": 3
+    },
+    "passive": {
+      "name": "Honesty",
+      "description": "In exchange for this pure honesty, Applejack is completely immune to negative passive abilities and gains 1 permanent Vote Shield every ceremony."
+    },
+    "seasons": [
+      {
+        "season": 1,
+        "player": "Del",
+        "placement": "13th"
+      },
+      {
+        "season": 2,
+        "player": "Logan",
+        "placement": "20th"
+      }
+    ]
   }
 ]
