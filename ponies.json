@@ -450,5 +450,27 @@
         "placement": "Still In"
       }
     ]
+  },
+  {
+    "id": "babs-seed",
+    "name": "Babs Seed",
+    "shortName": "Babs",
+    "image": "assets/babs-seed.png",
+    "status": "Future Season",
+    "glow": "#e53e57",
+    "class": "All-Rounder",
+    "active": {
+      "name": "One Bad Apple",
+      "description": "• Mode A (A True Crusader) :\nBabs Seed gains a 20% Challenge Boost if Apple Bloom, Sweetie Belle, or Scootaloo are in the game she can choose to share it with them as well! She also grants 1 Vote Shield to herself and one Crusader of her choice for the upcoming ceremony\n• Mode B (Bad Seed) :\nBabs Seed joins forces with the bullies! She gains a 20% Challenge Boost! If Diamond Tiara or Silver Spoon are in the game she can share this with them! Babs Seed can inflict a 50% Challenge Debuff on a target of her choice",
+      "activation": "Private Confessional",
+      "useTiming": "Before Challenge Begins",
+      "uses": 4,
+      "reload": 3
+    },
+    "passive": {
+      "name": "Manehattan Bully",
+      "description": "Babs Seed is able to target immune contestants at the Elimination Ceremony If she votes for a player who has active Vote Shields or used a Kindness Necklace, her vote completely shatters through their protection breaking all shields/necklaces and counting as 3 votes against that target! If she votes for the individual Immunity Winner of the episode, she pierces their immunity and counts as 2 votes against them"
+    },
+    "seasons": []
   }
 ]
