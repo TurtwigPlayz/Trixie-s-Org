@@ -822,5 +822,33 @@
         "placement": "5th"
       }
     ]
+  },
+  {
+    "id": "zecora",
+    "name": "Zecora",
+    "shortName": "Zecora",
+    "image": "assets/zecora.webp",
+    "status": "Not In Season",
+    "glow": "#e4c70c",
+    "class": "All-Rounder",
+    "active": {
+      "name": "Cauldron Brew",
+      "description": "Zecora tracks the environment to harvest ingredients for her mystical cauldron she builds up a personal ingredient bank (Max capacity : 75 ingredients) by performing specific actions :\n\n Voting Correctly: +1 Ingredient\n Placing in the Top 50% of a Challenge: +2 Ingredients\n Earning MVP: +4 Ingredients\n\nZecora can cash in her ingredients at any time to brew one of three special potions :\n\n🧪 Sweet Apple Elixir (15 Cost) :\nGrants a +10% Challenge Boost\n🧪 Heart's Desire Potion (Cost: 75) :\nGrants full ability immunity to Zecora or an ally of her choice for the current episode\n🧪 Poison Joke Tincture (Cost: 30) :\nTargets a contestant at the upcoming ceremony, giving them +1 extra vote against them",
+      "activation": "Private Confessional",
+      "useTiming": "Variable",
+      "uses": 99,
+      "reload": 0
+    },
+    "passive": {
+      "name": "Rhyme and Reason",
+      "description": "Because Zecora speaks in rhymes, she is highly analytical she is completely immune to abilities/advantages that control or alter her vote"
+    },
+    "seasons": [
+      {
+        "season": 1,
+        "player": "Pk",
+        "placement": "3rd"
+      }
+    ]
   }
 ]
