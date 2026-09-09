@@ -611,5 +611,33 @@
         "placement": "Still In"
       }
     ]
+  },
+  {
+    "id": "cherry-jubilee",
+    "name": "Cherry Jubilee",
+    "shortName": "Cherry Jubilee",
+    "image": "assets/cherry-jubilee.png",
+    "status": "Eliminated",
+    "glow": "#ca1631",
+    "class": "Challenge Attack",
+    "active": {
+      "name": "Perfect Cherry Picking",
+      "description": "Before the challenge ends Cherry Jubilee can place a wager on one other pony If that pony finishes in the MVPS of the challenge Cherry Jubilee gains a 20% score boost on her own submission/score! If they finish in the bottom 3 she gains a 10% debuff in the challenge",
+      "activation": "None",
+      "useTiming": "Before Challenge Ends",
+      "uses": 4,
+      "reload": 2
+    },
+    "passive": {
+      "name": "Southern Hospitality",
+      "description": "Cherry Jubilee’s charm makes her hard to target early! She receives a permanent 25% boost on all challenge scores as long as there are 8 or more players remaining in the game"
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Lee",
+        "placement": "16th"
+      }
+    ]
   }
 ]
