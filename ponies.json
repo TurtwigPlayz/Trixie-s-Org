@@ -333,5 +333,33 @@
         "placement": "Still In"
       }
     ]
+  },
+  {
+    "id": "trixie-lulamoon",
+    "name": "Trixie Lulamoon",
+    "shortName": "Trixie",
+    "image": "assets/trixie-lulamoon.webp",
+    "status": "Not In Season",
+    "glow": "#5b8bd2",
+    "class": "All-Rounder",
+    "active": {
+      "name": "The Great and Powerful Smoke Bomb!",
+      "description": "Trixie stages a massive distraction! She creates a grand illusion that hides her true standing! For the upcoming ceremony, the hosts will publicly announce that Trixie has received double the votes she actually got, tricking the cast into thinking a blindside happened while her actual vote count is halved",
+      "activation": "None",
+      "useTiming": "Before Ceremony Reveal",
+      "uses": 5,
+      "reload": 3
+    },
+    "passive": {
+      "name": "Showmanship",
+      "description": "Trixie thrives on attention whenever she uses her active ability, she gains a 35% Challenge Boost for the next episode's challenge because the crowd is cheering her on!!!"
+    },
+    "seasons": [
+      {
+        "season": 1,
+        "player": "Simon",
+        "placement": "4th"
+      }
+    ]
   }
 ]
