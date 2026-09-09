@@ -165,7 +165,7 @@
     "name": "Rarity",
     "shortName": "Rarity",
     "image": "assets/rarity.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#3c0391",
     "class": "Challenge Attack / Vote Defence",
     "active": {
