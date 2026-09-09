@@ -700,5 +700,38 @@
         "placement": "7th"
       }
     ]
+  },
+  {
+    "id": "scootaloo",
+    "name": "Scootaloo",
+    "shortName": "Scootaloo",
+    "image": "assets/scootaloo.png",
+    "status": "Active",
+    "glow": "#ff8648",
+    "class": "Challenge Booster/Vote Defense",
+    "active": {
+      "name": "Scooter Dash",
+      "description": "Scootaloo speeds past the competition she can completely immune herself from any Challenge Debuffs thrown at her for the episode, converting those debuffs into a 10% Challenge Boost for herself instead",
+      "activation": "Challenge Area",
+      "useTiming": "Before Challenge Begins",
+      "uses": 5,
+      "reload": 3
+    },
+    "passive": {
+      "name": "Wing Flutter",
+      "description": "Every vote cast against Scootaloo has a 20% chance of blowing away and disappearing at the ceremony."
+    },
+    "seasons": [
+      {
+        "season": 2,
+        "player": "Raven",
+        "placement": "Still in"
+      },
+      {
+        "season": 1,
+        "player": "Devy",
+        "placement": "12th"
+      }
+    ]
   }
 ]
