@@ -766,5 +766,33 @@
         "placement": "17th"
       }
     ]
+  },
+  {
+    "id": "diamond-tiara",
+    "name": "Diamond Tiara",
+    "shortName": "Diamond Tiara",
+    "image": "assets/diamond-tiara.png",
+    "status": "Not In Season",
+    "glow": "#e6a7ff",
+    "class": "Curser / Advantage Seeker",
+    "active": {
+      "name": "Blank Flank Mockery",
+      "description": "Diamond Tiara exposes another player's insecurities she targets a contestant for the rest of the episode, that player's Passive ability is completely disabled additionally, if that target votes for Diamond Tiara at the upcoming ceremony, their vote is nullified",
+      "activation": "Private Confessional",
+      "useTiming": "Anytime",
+      "uses": 4,
+      "reload": 4
+    },
+    "passive": {
+      "name": "Rich Brat",
+      "description": "Diamond Tiara thrives on the misfortune of others every time a contestant receives a Challenge Debuff from any source (an Active ability, the Chaos Meter, etc) Diamond Tiara gains a 5% Challenge Boost (Caps at 30%)"
+    },
+    "seasons": [
+      {
+        "season": 1,
+        "player": "Vincent",
+        "placement": "6th"
+      }
+    ]
   }
 ]
