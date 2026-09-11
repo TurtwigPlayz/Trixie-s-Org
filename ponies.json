@@ -957,5 +957,28 @@
       "description": "Every time Rarity uses her Active ability, Apple Parton absorbs the spotlight gaining 1 Vote Shield for that episodes ceremony and If any player attempts to use a vote manipulation or alliance blocking ability on Apple Parton, Trenderhoof! steps in to defend her reducing the negative effect by 50% and giving Apple Parton a 10% Challenge Boost in the next episode (non-stackable)"
     },
     "seasons": []
+  },
+  {
+    "id": "apple-rose",
+    "name": "Apple Rose",
+    "shortName": "Apple Rose",
+    "image": "assets/apple-rose.webp",
+    "status": "Future Season",
+    "glow": "#F9E6F6",
+    "class": "Anti-Elimination / Curser",
+    "active": {
+      "name": "Golden Years Savior",
+      "description": "Apple Rose steps in with veteran wisdom to rewrite a tragic elimination! Immediately after an Elimination Ceremony ends, she can nullify the elimination of the voted out contestant forcing the player with the 2nd most votes to be eliminated instead but in return both Apple Rose and the saved contestant are placed on strict bench duty they are completely disqualified from participating in the very next challenge",
+      "activation": "Celestias Banishment Ceremony",
+      "useTiming": "Within 5 minutes after Elimination Ceremony Reveal",
+      "uses": 4,
+      "reload": 5,
+      "extra": "Does not apply during Purges."
+    },
+    "passive": {
+      "name": "Sour Apple Revenge",
+      "description": "Crossing a sweet elderly pony comes with severe consequences! Anyone who casts a vote against Apple Rose at an Elimination Ceremony suffers an immediate 33% Challenge Debuff in the following episode If a player votes for Apple Rose on the exact ceremony she gets eliminated, their penalty increases by an extra 17% (Totaling a 50% Challenge Debuff)\n Extra : Voting for Apple Rose across two consecutive ceremonies increases the base debuff strength by 50%"
+    },
+    "seasons": []
   }
 ]
