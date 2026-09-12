@@ -423,7 +423,7 @@
     "name": "Spike",
     "shortName": "Spike",
     "image": "assets/spike.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#329a1d",
     "class": "Info Seeker",
     "active": {
