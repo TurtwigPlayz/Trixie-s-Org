@@ -478,7 +478,7 @@
     "name": "Silver Spoon",
     "shortName": "Silver Spoon",
     "image": "assets/silver-spoon.webp",
-    "status": "Eliminated",
+    "status": "Active",
     "glow": "#a6f7f5",
     "class": "Curser",
     "active": {
@@ -497,7 +497,7 @@
       {
         "season": 2,
         "player": "Dawny",
-        "placement": "15th"
+        "placement": "Still in"
       }
     ]
   },
