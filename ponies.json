@@ -706,7 +706,7 @@
     "name": "Scootaloo",
     "shortName": "Scootaloo",
     "image": "assets/scootaloo.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#ff8648",
     "class": "Challenge Booster/Vote Defense",
     "active": {
@@ -730,7 +730,7 @@
       {
         "season": 2,
         "player": "Raven",
-        "placement": "Still in"
+        "placement": "11th"
       }
     ]
   },
