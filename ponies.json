@@ -980,5 +980,28 @@
       "description": "Crossing a sweet elderly pony comes with severe consequences! Anyone who casts a vote against Apple Rose at an Elimination Ceremony suffers an immediate 33% Challenge Debuff in the following episode If a player votes for Apple Rose on the exact ceremony she gets eliminated, their penalty increases by an extra 17% (Totaling a 50% Challenge Debuff)\n Extra : Voting for Apple Rose across two consecutive ceremonies increases the base debuff strength by 50%"
     },
     "seasons": []
+  },
+  {
+    "id": "braeburn",
+    "name": "Braeburn",
+    "shortName": "Braeburn",
+    "image": "assets/braeburn.png",
+    "status": "Future Season",
+    "glow": "#8a630f",
+    "class": "Challenge Attack",
+    "active": {
+      "name": "Town Pride",
+      "description": "Braeburn’s energetic pitch changes depending on how well his team or personal performance goes! If Braeburn is immune (pre-merge) or places in the mvp of a challenge (merge), he gains 1 Vote Shield for himself If he doesn’t he gains a 1 minute Timeout Token to freeze an opponents chat!",
+      "activation": "Private Confessional",
+      "useTiming": "Variable",
+      "uses": 2,
+      "reload": 0,
+      "extra": "Can hold a maximum capacity of 2 Shields and 2 Timeout Tokens at once. Cannot be used during Purges."
+    },
+    "passive": {
+      "name": "Appleloosa Spirit",
+      "description": "Braeburn thrives on clean team loyalty! Whenever Braeburn attends an Elimination Ceremony and receives 0 votes cast against him, his entire team gains a 30% Challenge Boost for the next challenge!\n\nExtra : If its merge only he will gain the challenge boost"
+    },
+    "seasons": []
   }
 ]
