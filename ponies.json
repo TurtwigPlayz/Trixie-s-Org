@@ -589,7 +589,7 @@
     "name": "Little StrongHeart",
     "shortName": "Little Strongheart",
     "image": "assets/little-strongheart.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#bf6e12",
     "class": "Curser / Level Booster",
     "active": {
@@ -608,7 +608,7 @@
       {
         "season": 2,
         "player": "Celeste",
-        "placement": "Still In"
+        "placement": "10th"
       }
     ]
   },
