@@ -885,7 +885,7 @@
     "name": "Fleur Dis Lee",
     "shortName": "Fleur Dis Lee",
     "image": "assets/fleur-de-les.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#fec7ff",
     "class": "Challenge Attack/Vote Defense",
     "active": {
@@ -904,7 +904,7 @@
       {
         "season": 2,
         "player": "Colette",
-        "placement": "Still In"
+        "placement": "9th"
       }
     ]
   },
