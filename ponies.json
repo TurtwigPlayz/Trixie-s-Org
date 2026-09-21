@@ -739,7 +739,7 @@
     "name": "Granny Smith",
     "shortName": "Granny Smith",
     "image": "assets/granny-smith.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#b1dd8b",
     "class": "Support / Vote Defense",
     "active": {
@@ -763,7 +763,7 @@
       {
         "season": 2,
         "player": "Classify",
-        "placement": "Still In"
+        "placement": "7th"
       }
     ]
   },
