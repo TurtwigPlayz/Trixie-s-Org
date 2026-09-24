@@ -260,7 +260,7 @@
     "name": "Queen Chrysalis",
     "shortName": "Queen Chrysalis",
     "image": "assets/queen-chrysalis.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#137081",
     "class": "Challenge Attack / Curser",
     "active": {
@@ -279,7 +279,7 @@
       {
         "season": 2,
         "player": "Vincent",
-        "placement": "Still In"
+        "placement": "5th"
       }
     ]
   },
