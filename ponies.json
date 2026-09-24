@@ -913,7 +913,7 @@
     "name": "Fancy Pants",
     "shortName": "Fancy Pants",
     "image": "assets/fancy-pants.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#509dce",
     "class": "Challenge Attack/Defense",
     "active": {
@@ -932,7 +932,7 @@
       {
         "season": 2,
         "player": "Justin",
-        "placement": "Still In"
+        "placement": "4th"
       }
     ]
   },
