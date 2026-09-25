@@ -539,7 +539,7 @@
     "name": "Princess Cadance",
     "shortName": "Cadance",
     "image": "assets/princess-cadance.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#c42cd8",
     "class": "Vote Defense",
     "active": {
@@ -558,7 +558,7 @@
       {
         "season": 2,
         "player": "McKenna",
-        "placement": "Still In"
+        "placement": "3rd"
       }
     ]
   },
