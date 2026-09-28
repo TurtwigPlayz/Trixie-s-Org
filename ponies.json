@@ -310,7 +310,7 @@
     "name": "Shining Armor",
     "shortName": "Shining Armor",
     "image": "assets/shining-armor.webp",
-    "status": "Active",
+    "status": "Not In Season",
     "glow": "#2b39a6",
     "class": "Immunity Granter",
     "active": {
