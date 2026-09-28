@@ -37,7 +37,7 @@
     "name": "Pinkie Pie",
     "shortName": "Pinkie Pie",
     "image": "assets/pinkie-pie.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "rgba(255, 81, 182, .25)",
     "class": "Challenge Attack/Info Seeker",
     "active": {
