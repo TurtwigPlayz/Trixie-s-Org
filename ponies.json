@@ -617,7 +617,7 @@
     "name": "Cherry Jubilee",
     "shortName": "Cherry Jubilee",
     "image": "assets/cherry-jubilee.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#B3004E",
     "class": "Challenge Attack",
     "active": {
