@@ -913,7 +913,7 @@
     "name": "Fancy Pants",
     "shortName": "Fancy Pants",
     "image": "assets/fancy-pants.webp",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#509dce",
     "class": "Challenge Attack/Defense",
     "active": {
