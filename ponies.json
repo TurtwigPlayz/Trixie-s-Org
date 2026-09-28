@@ -103,14 +103,14 @@
     "name": "Cheerilee",
     "shortName": "Cheerilee",
     "image": "assets/Cheerilee.png",
-    "status": "Not In Season",
+    "status": "Future Season",
     "glow": "rgba(128, 31, 105, 0.82)",
     "class": "Curser",
     "active": {
       "name": "Star Pupils",
       "description": "At the start of the season (Episode 1 or 2), Cheerilee must select 3 contestants to be her “Star Pupils” If she does not choose, they will be randomized by the hosts. During the season, Cheerilee can activate one of two lesson plans : Plan A (The Challenge) :Cheerilee and her 3 Star Pupils all receive a 25% Challenge Boost and full ability immunity during the challenge Plan B (The Ceremony) : Cheerilee and her 3 Star Pupils all receive 1 Vote Shield and full ability immunity during the ceremony.",
       "activation": "Any",
-      "useTiming": " Start Of The Season - Start Of Episode (Plan A) / Before Ceremony (Plan B)",
+      "useTiming": "Start Of The Season - Start Of Episode (Plan A) / Before Ceremony (Plan B)",
       "uses": 5,
       "reload": 4
     },
