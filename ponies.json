@@ -395,7 +395,7 @@
     "name": "Filthy Rich",
     "shortName": "Filthy Rich",
     "image": "assets/filthy-rich.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#c2a675",
     "class": "Level Booster",
     "active": {
@@ -414,7 +414,7 @@
       {
         "season": 2,
         "player": "Turt",
-        "placement": "Still In"
+        "placement": "2nd"
       }
     ]
   },
