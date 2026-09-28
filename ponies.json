@@ -478,7 +478,7 @@
     "name": "Silver Spoon",
     "shortName": "Silver Spoon",
     "image": "assets/silver-spoon.webp",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#a6f7f5",
     "class": "Curser",
     "active": {
