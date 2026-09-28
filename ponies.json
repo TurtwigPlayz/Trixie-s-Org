@@ -4,7 +4,7 @@
     "name": "Fluttershy",
     "shortName": "Fluttershy",
     "image": "assets/Fluttershy.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "rgba(237, 221, 47, .47)",
     "class": "Vote Defense",
     "active": {
