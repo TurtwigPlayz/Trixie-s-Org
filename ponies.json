@@ -706,7 +706,7 @@
     "name": "Scootaloo",
     "shortName": "Scootaloo",
     "image": "assets/scootaloo.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#ff8648",
     "class": "Challenge Booster/Vote Defense",
     "active": {
