@@ -645,7 +645,7 @@
     "name": "Princess Celestia",
     "shortName": "Princess Celestia",
     "image": "assets/princess-celestia.webp",
-    "status": "Not In Season",
+    "status": "Future Season",
     "glow": "#8de2a2",
     "class": "Challenge Attack/Defense",
     "active": {
