@@ -673,7 +673,7 @@
     "name": "Rainbow Dash",
     "shortName": "Rainbow Dash",
     "image": "assets/rainbow-dash.webp",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#52d6fc",
     "class": "Challenge Booster/Vote Defense",
     "active": {
