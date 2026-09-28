@@ -70,7 +70,7 @@
     "name": "Sweetie Belle",
     "shortName": "Sweetie Belle",
     "image": "assets/Sweetie Belle.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "rgba(207, 137, 240, 0.82)",
     "class": "Curser",
     "active": {
