@@ -539,7 +539,7 @@
     "name": "Princess Cadance",
     "shortName": "Cadance",
     "image": "assets/princess-cadance.webp",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#c42cd8",
     "class": "Vote Defense",
     "active": {
