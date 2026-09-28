@@ -885,7 +885,7 @@
     "name": "Fleur Dis Lee",
     "shortName": "Fleur Dis Lee",
     "image": "assets/fleur-de-les.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#fec7ff",
     "class": "Challenge Attack/Vote Defense",
     "active": {
