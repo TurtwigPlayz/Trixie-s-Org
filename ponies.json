@@ -241,7 +241,7 @@
     "name": "Discord",
     "shortName": "Discord",
     "image": "assets/discord.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#714114",
     "class": "Curser",
     "active": {
@@ -262,6 +262,11 @@
         "season": 2,
         "player": "Web",
         "placement": "22nd"
+      },
+      {
+        "season": 3,
+        "player": "YBK",
+        "placement": "Still In"
       }
     ]
   },
