@@ -103,7 +103,7 @@
     "name": "Cheerilee",
     "shortName": "Cheerilee",
     "image": "assets/Cheerilee.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "rgba(128, 31, 105, 0.82)",
     "class": "Curser",
     "active": {
@@ -123,6 +123,11 @@
         "season": 1,
         "player": "Dawny",
         "placement": "11th"
+      },
+      {
+        "season": 3,
+        "player": "Dawny",
+        "placement": "Still In"
       }
     ]
   },
