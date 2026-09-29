@@ -834,7 +834,7 @@
     "name": "Zecora",
     "shortName": "Zecora",
     "image": "assets/zecora.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#e4c70c",
     "class": "All-Rounder",
     "active": {
@@ -854,6 +854,11 @@
         "season": 1,
         "player": "Pk",
         "placement": "3rd"
+      },
+      {
+        "season": 3,
+        "player": "Pk",
+        "placement": "Still In"
       }
     ]
   },
