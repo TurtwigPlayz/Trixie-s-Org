@@ -462,7 +462,7 @@
     "name": "Babs Seed",
     "shortName": "Babs",
     "image": "assets/babs-seed.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#e53e57",
     "class": "All-Rounder",
     "active": {
@@ -477,7 +477,13 @@
       "name": "Manehattan Bully",
       "description": "Babs Seed is able to target immune contestants at the Elimination Ceremony If she votes for a player who has active Vote Shields or used a Kindness Necklace, her vote completely shatters through their protection breaking all shields/necklaces and counting as 3 votes against that target! If she votes for the individual Immunity Winner of the episode, she pierces their immunity and counts as 2 votes against them"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Celeste",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "silver-spoon",
