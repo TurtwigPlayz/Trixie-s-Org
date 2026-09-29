@@ -288,7 +288,7 @@
     "name": "Flutterbat",
     "shortName": "Flutterbat",
     "image": "assets/flutterbat.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#ebf0a8",
     "class": "Curser",
     "active": {
@@ -303,7 +303,13 @@
       "name": "Vampiric Instincts",
       "description": "Flutterbat thrives in the shadows of fruit trees every time she successfully drains EXP using her Active, she permanently gains a 10% Challenge Boost (Caps at 40%). Additionally, if Applejack, Applebloom, Granny Smith, or Big Mac are in the game, any vote cast by an Apple Family member against Flutterbat is automatically nullified"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Badger",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "shining-armor",
