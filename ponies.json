@@ -980,7 +980,7 @@
     "name": "Apple Rose",
     "shortName": "Apple Rose",
     "image": "assets/apple-rose.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#F9E6F6",
     "class": "Anti-Elimination / Curser",
     "active": {
@@ -996,7 +996,13 @@
       "name": "Sour Apple Revenge",
       "description": "Crossing a sweet elderly pony comes with severe consequences! Anyone who casts a vote against Apple Rose at an Elimination Ceremony suffers an immediate 33% Challenge Debuff in the following episode If a player votes for Apple Rose on the exact ceremony she gets eliminated, their penalty increases by an extra 17% (Totaling a 50% Challenge Debuff)\n Extra : Voting for Apple Rose across two consecutive ceremonies increases the base debuff strength by 50%"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Classify",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "braeburn",
