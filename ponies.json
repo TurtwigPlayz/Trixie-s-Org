@@ -208,7 +208,7 @@
     "name": "Apple Bloom",
     "shortName": "Apple Bloom",
     "image": "assets/apple-bloom.webp",
-    "status": "Not In Season",
+    "status": "Active",
     "glow": "#db1446",
     "class": "Challenge Attack, Vote Defense",
     "active": {
@@ -233,6 +233,11 @@
         "season": 2,
         "player": "Hyeju",
         "placement": "21st"
+      },
+      {
+        "season": 3,
+        "player": "Iceni",
+        "placement": "Still In"
       }
     ]
   },
