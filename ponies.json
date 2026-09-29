@@ -567,7 +567,7 @@
     "name": "Cheese Sandwich",
     "shortName": "Cheese Sandwich",
     "image": "assets/cheese-sandwich.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#faad42",
     "class": "All-Rounder",
     "active": {
@@ -582,7 +582,13 @@
       "name": "Cheese Sense",
       "description": "Whenever Cheese Sandwich activates his active he will gain a special effect that will be spun by a wheel that can determine what he gets! :\n\n1) 2 Vote Shields for the Ceremony\n2) Cast an extra 2 votes instead of 2 (in total 4)\n3) Team swap 2 contestants of choice\nIf its Pre-Merge\n4) Gain a 100% Challenge boost\n\nIf Pinkie Pie is in the game and on his team/alliance both Cheese Sandwich and Pinkie Pie receive Ability Immunity for as long as their alliance remains unbroken"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Shifty",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "little-strongheart",
