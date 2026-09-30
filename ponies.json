@@ -1373,7 +1373,13 @@
       "name": "Gentle Giant",
       "description": "Despite his intimidating size, Bulk Biceps is too lovable to target early! For the first 3 Elimination Ceremonies he attends, any votes cast against him require 2 votes to count as 1 actual vote against his total.\n\nExtra : Odd single votes cast against him are rounded down"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Petra",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "the-mane-iac",
