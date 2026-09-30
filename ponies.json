@@ -989,7 +989,7 @@
     "name": "Apple Parton",
     "shortName": "Apple Parton",
     "image": "assets/apple-parton.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#2ed1be",
     "class": "Vote Control",
     "active": {
@@ -1004,7 +1004,13 @@
       "name": "The Unwanted Crush",
       "description": "Every time Rarity uses her Active ability, Apple Parton absorbs the spotlight gaining 1 Vote Shield for that episodes ceremony and If any player attempts to use a vote manipulation or alliance blocking ability on Apple Parton, Trenderhoof! steps in to defend her reducing the negative effect by 50% and giving Apple Parton a 10% Challenge Boost in the next episode (non-stackable)"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Sofia",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "apple-rose",
