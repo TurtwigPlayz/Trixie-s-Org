@@ -1081,7 +1081,7 @@
     "name": "Flam",
     "shortName": "Flam",
     "image": "assets/flam.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#e92539",
     "class": "Challenge Attack / Level Booster",
     "active": {
@@ -1096,7 +1096,13 @@
       "name": "The Super Speedy Squeezy Syphon",
       "description": "Flam aggressively drains resources from everyone around him! At the start of every episode, Flam must syphon a Challenge Boost from any contestant according to their current Level adding it directly to his own score for that round! :\nLevel 1-3 : 10% Boost\nLevel 4-7 : 30% Boost\nLevel 8-10 : 50% Boost\nLevel 11+ : 70% Boost\n\nExtra : Partnership Perk If Flim is alive, the syphon strength doubles by 5% and is split evenly between both brothers (5% each)"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Space",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "tenderhoof",
