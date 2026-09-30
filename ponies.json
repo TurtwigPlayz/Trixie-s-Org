@@ -1132,7 +1132,7 @@
     "name": "Spitfire",
     "shortName": "Spitfire",
     "image": "assets/spitfire.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#fbff1f",
     "class": "Challenge Attack",
     "active": {
@@ -1148,7 +1148,13 @@
       "name": "Captain’s Command",
       "description": "Spitfire’s elite leadership ensures the unit always succeeds together! Whenever any Wonderbolt (Spitfire, Rainbow Dash, Soarin, or Fleetfoot) wins MVP in a challenge, all other active Wonderbolts receive a 20% Challenge Boost for the next challenge if Spitfire herself is the one who wins MVP, her boost increases to 40% instead!"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Teahalo",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "soarin",
