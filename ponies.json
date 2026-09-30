@@ -1149,5 +1149,34 @@
       "description": "Spitfire’s elite leadership ensures the unit always succeeds together! Whenever any Wonderbolt (Spitfire, Rainbow Dash, Soarin, or Fleetfoot) wins MVP in a challenge, all other active Wonderbolts receive a 20% Challenge Boost for the next challenge if Spitfire herself is the one who wins MVP, her boost increases to 40% instead!"
     },
     "seasons": []
+  },
+  {
+    "id": "soarin",
+    "name": "Soarin",
+    "shortName": "Soarin",
+    "image": "assets/soarin.png",
+    "status": "Active",
+    "glow": "#2f69ee",
+    "class": "Comebacker / Challenge Attack",
+    "active": {
+      "name": "Apple Pie Encore",
+      "description": "Soarin gets a second serving and repeats last episode’s challenge! He can choose to reuse his exact score from the previous challenge for the current round (if he won immunity in merge and he uses this then he’ll still get the immunity but someone else would have to win- so double winners!)",
+      "activation": "Private Confessional",
+      "useTiming": "Before Results",
+      "uses": 2,
+      "reload": 7,
+      "extra": "Cannot be used if he did not submit or was absent in the previous challenge"
+    },
+    "passive": {
+      "name": "High-Flying Rebound",
+      "description": "Soarin receives a 30% Challenge Boost during any rejoin or comeback challenge and if Soarin successfully makes it to the Merge (either normally or by returning to the game), he gains a permanent 15% Challenge Boost for all remaining challenges!"
+    },
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Turt",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
