@@ -872,7 +872,7 @@
     "shortName": "Zecora",
     "image": "assets/zecora.webp",
     "status": "Active",
-    "glow": "#e4c70c",
+    "glow": "#454c63",
     "class": "All-Rounder",
     "active": {
       "name": "Cauldron Brew",
