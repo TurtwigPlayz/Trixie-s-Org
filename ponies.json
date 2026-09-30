@@ -1361,5 +1361,28 @@
       "description": "The Mane-iac thrives on when ANY player uses an Active ability during an episode, The Mane-iac automatically gains a +10% Challenge Boost for that round (stacking up to +50%)! And if at least 3 Active abilities are triggered in a single episode, The Mane-iac gains Ability Immunity and forces 1 Penalty Vote onto the player with the highest overall challenge performance at the next ceremony!"
     },
     "seasons": []
+  },
+  {
+    "id": "king-sombra",
+    "name": "King Sombra",
+    "shortName": "King Sombra",
+    "image": "assets/king-sombra.webp",
+    "status": "Future Season",
+    "glow": "#ab070f",
+    "class": "Curser",
+    "active": {
+      "name": "Mind Control Helm",
+      "description": "King Sombra corrupts a rival contestant with shadowy dark magic! He selects 1 player during the voting phase to enslave their mind the target’s vote is forcibly cast for whichever player King Sombra chooses",
+      "activation": "Private Confessional",
+      "useTiming": "During Voting Phase",
+      "uses": 3,
+      "reload": 4,
+      "extra": "The targeted player is notified that their vote was mind controlled, but not who controlled them"
+    },
+    "passive": {
+      "name": "Shadow Enslavement",
+      "description": "King Sombra expands his dark empire by stripping the free will of those who fall under his influence!\n• Enslaved Legion :\nAny player who is currently or previously mind-controlled by King Sombra becomes one of his Slaves… Slaves cannot cast votes against King Sombra at any Elimination Ceremony\n• Dark Monopoly :\nWhenever an enslaved player earns or holds an advantage/item, King Sombra gains a 10% Challenge Boost for as long as they hold it... If a Slave is eliminated, King Sombra inherits 1 random advantage from their inventory!\n\nExtra : Enslavement status lasts until King Sombra himself is eliminated or the target uses an advantage/ability that explicitly clears status effects"
+    },
+    "seasons": []
   }
 ]
