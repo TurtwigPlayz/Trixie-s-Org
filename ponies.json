@@ -1316,5 +1316,27 @@
       "description": "Ms. Harshwhinny tolerates zero chaos during important events! IF There is a tie during the voting ceremony Ms. Harshwinny will decide on who gets eliminated that ceremony"
     },
     "seasons": []
+  },
+  {
+    "id": "bulk-biceps",
+    "name": "Bulk Biceps",
+    "shortName": "Bulk Biceps",
+    "image": "assets/bulk-biceps.webp",
+    "status": "Future Season",
+    "glow": "#ffffff",
+    "class": "Defense",
+    "active": {
+      "name": "MAXIMUM EFFORT!",
+      "description": "Bulk Biceps flexes through pure willpower to overwhelm the competition! He activates this during a challenge to gain a 100% Challenge Boost, but the exhaustion forces him to absorb ALL negative abilities next episode",
+      "activation": "Challenge Area",
+      "useTiming": "During Challenge",
+      "uses": 5,
+      "reload": 5
+    },
+    "passive": {
+      "name": "Gentle Giant",
+      "description": "Despite his intimidating size, Bulk Biceps is too lovable to target early! For the first 3 Elimination Ceremonies he attends, any votes cast against him require 2 votes to count as 1 actual vote against his total.\n\nExtra : Odd single votes cast against him are rounded down"
+    },
+    "seasons": []
   }
 ]
