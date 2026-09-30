@@ -1224,5 +1224,28 @@
       "description": "Daring Do’s years of dodging traps and escaping sticky situations make her nearly impossible to pin down! Whenever Daring Do holds all the main 5 common-rare advantages she gains a permanent 10% Challenge Boost that stacks up to 50%!\n\nExtra : Stacks reset if she uses or loses all held advantages"
     },
     "seasons": []
+  },
+  {
+    "id": "dr-caballeron",
+    "name": "Dr. Caballeron",
+    "shortName": "Dr. Caballeron",
+    "image": "assets/dr-caballeron.webp",
+    "status": "Future Season",
+    "glow": "#756e5c",
+    "class": "Curser/Advantage Collector",
+    "active": {
+      "name": "Black Market Heist",
+      "description": "Dr. Caballeron sends his henchmen to steal valuable artifacts from his rivals! He targets 1 contestant during the challenge or voting period to execute a raid : \n • Item Theft :\nSteals 1 random advantage, token, or item currently held in the target’s inventory for himself.\n • Extortion Ransom :\nIf the target holds no advantages or items, Dr. Caballeron steals their vote for the next ceremony they are up in! (The person cannot use Laughter Necklaces as well)",
+      "activation": "Private Confessional",
+      "useTiming": "Any Time",
+      "uses": 3,
+      "reload": 4,
+      "extra": "I will say what item got stolen in the targets confessional"
+    },
+    "passive": {
+      "name": "Rivalry Extortion",
+      "description": "Dr. Caballeron thrives on sabotaging high value targets and exploiting his bitter rivalry with Daring Do! Whenever Dr. Caballeron holds at least 1 stolen or unused advantage, he gains a passive 15% Challenge Boost, andd if Daring Do is in the game, Dr. Caballeron automatically gains a +10% Challenge Boost and receives a notification whenever Daring Do acquires a new advantage!\n\nExtra : The notification reveals that Daring Do gained an advantage, but does not reveal which specific advantage it is"
+    },
+    "seasons": []
   }
 ]
