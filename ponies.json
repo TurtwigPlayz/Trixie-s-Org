@@ -1362,7 +1362,7 @@
     "name": "The Mane-iac",
     "shortName": "The Mane-iac",
     "image": "assets/the-mane-iac.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#6e16c5",
     "class": "Curser / Challenge Attack",
     "active": {
@@ -1378,7 +1378,13 @@
       "name": "Supervillain Mayhem",
       "description": "The Mane-iac thrives on when ANY player uses an Active ability during an episode, The Mane-iac automatically gains a +10% Challenge Boost for that round (stacking up to +50%)! And if at least 3 Active abilities are triggered in a single episode, The Mane-iac gains Ability Immunity and forces 1 Penalty Vote onto the player with the highest overall challenge performance at the next ceremony!"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Hyeju",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "king-sombra",
