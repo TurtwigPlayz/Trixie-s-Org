@@ -1062,7 +1062,13 @@
       "name": "Appleloosa Spirit",
       "description": "Braeburn thrives on clean team loyalty! Whenever Braeburn attends an Elimination Ceremony and receives 0 votes cast against him, his entire team gains a 30% Challenge Boost for the next challenge!\n\nExtra : If its merge only he will gain the challenge boost"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Monty",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "flim",
