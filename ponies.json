@@ -1419,6 +1419,12 @@
       "name": "Shadow Enslavement",
       "description": "King Sombra expands his dark empire by stripping the free will of those who fall under his influence!\n• Enslaved Legion :\nAny player who is currently or previously mind-controlled by King Sombra becomes one of his Slaves… Slaves cannot cast votes against King Sombra at any Elimination Ceremony\n• Dark Monopoly :\nWhenever an enslaved player earns or holds an advantage/item, King Sombra gains a 10% Challenge Boost for as long as they hold it... If a Slave is eliminated, King Sombra inherits 1 random advantage from their inventory!\n\nExtra : Enslavement status lasts until King Sombra himself is eliminated or the target uses an advantage/ability that explicitly clears status effects"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Cheese",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
