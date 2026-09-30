@@ -1178,5 +1178,28 @@
         "placement": "Still In"
       }
     ]
+  },
+  {
+    "id": "fleetfoot",
+    "name": "Fleetfoot",
+    "shortName": "Fleetfoot",
+    "image": "assets/fleetfoot.png",
+    "status": "Future Season",
+    "glow": "#94f8ff",
+    "class": "Challenge Attack",
+    "active": {
+      "name": "Mach Speed Sprint",
+      "description": "Whenever Fleetfoot is currently winning a challenge, a 15 minute timer will start and EVERYONE will be warned about it! If she is still winning by the time the timer ends, the challenge will END IMMEDIATELY!",
+      "activation": "Challenge Area",
+      "useTiming": "During Challenge",
+      "uses": 4,
+      "reload": 2,
+      "extra": "Being tied for first place will pause/reset the timer as if Fleetfoot wasn't winning. Does not affect rate based challenges if hosts cannot verify activation status, nothing happens."
+    },
+    "passive": {
+      "name": "Speedster’s Momentum",
+      "description": "Fleetfoot converts ceremony heat directly into raw speed for the next round! For every vote cast against her at an Elimination Ceremony she survives, her vote count is multiplied by 5 and converted into a direct % Challenge Boost for the next challenge!\n\nExtra : Boost calculation: (Votes Received × 5) = % Boost (ex, 3 votes survived = +15% boost next round)"
+    },
+    "seasons": []
   }
 ]
