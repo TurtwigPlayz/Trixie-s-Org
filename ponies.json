@@ -1052,5 +1052,28 @@
       "description": "Braeburn thrives on clean team loyalty! Whenever Braeburn attends an Elimination Ceremony and receives 0 votes cast against him, his entire team gains a 30% Challenge Boost for the next challenge!\n\nExtra : If its merge only he will gain the challenge boost"
     },
     "seasons": []
+  },
+  {
+    "id": "flim",
+    "name": "Flim",
+    "shortName": "Flim",
+    "image": "assets/flim.png",
+    "status": "Future Season",
+    "glow": "#e92539",
+    "class": "Challenge Attack / Level Booster",
+    "active": {
+      "name": "Snake Oil Salesman",
+      "description": "Flim dazzles a rival contestant with a high pressure business proposal! He targets 1 contestant before voting begins to force a mandatory trade the target’s next vote is forcibly redirected to a player of Flim’s choice in exchange, the target receives a 30% Challenge Boost for the next episode!",
+      "activation": "Private Confessional",
+      "useTiming": "Before Voting Begins",
+      "uses": 4,
+      "reload": 3,
+      "extra": "The targeted player cannot decline the trade unless they burn an Active ability use to break the contract"
+    },
+    "passive": {
+      "name": "Fine Print Trap",
+      "description": "Flim hides devastating clauses in every agreement! Any contestant who votes for Flim at an Elimination Ceremony has their own Active ability cooldown doubled for their next usage, and Flim steals 10% of their earned EXP for the following round!\n\nExtra : Partnership Perk If Flam is alive, Flim receives 1 permanent Vote Shield as long as both brothers remain in the game together"
+    },
+    "seasons": []
   }
 ]
