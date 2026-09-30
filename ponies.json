@@ -1058,7 +1058,7 @@
     "name": "Flim",
     "shortName": "Flim",
     "image": "assets/flim.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#e92539",
     "class": "Challenge Attack / Level Booster",
     "active": {
@@ -1074,7 +1074,13 @@
       "name": "Fine Print Trap",
       "description": "Flim hides devastating clauses in every agreement! Any contestant who votes for Flim at an Elimination Ceremony has their own Active ability cooldown doubled for their next usage, and Flim steals 10% of their earned EXP for the following round!\n\nExtra : Partnership Perk If Flam is alive, Flim receives 1 permanent Vote Shield as long as both brothers remain in the game together"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Ryan",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "flam",
