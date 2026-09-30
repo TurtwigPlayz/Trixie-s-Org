@@ -1259,7 +1259,7 @@
     "name": "Coco Pommel",
     "shortName": "Coco Pommel",
     "image": "assets/coco-pommel.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#56f0e6",
     "class": "All-Rounder",
     "active": {
@@ -1275,7 +1275,13 @@
       "name": "Designer’s Muses",
       "description": "At the start of the season (Episode 1 or 2), Coco Pommel must select 2 contestants to “design for” (randomized by hosts if unchosen) Neither muse can cast a vote against Coco, and Coco cannot vote against them either. If Coco Pommel votes for the same player as either of her muses at an Elimination Ceremony, she immediately earns 2 Vote Shields! If either of her chosen muses is Suri Polomare or Rarity, Coco Pommel also gains complete Ability Immunity for the following challenge!"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Colette",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "lightning-dust",
