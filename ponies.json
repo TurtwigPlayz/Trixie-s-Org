@@ -1338,5 +1338,28 @@
       "description": "Despite his intimidating size, Bulk Biceps is too lovable to target early! For the first 3 Elimination Ceremonies he attends, any votes cast against him require 2 votes to count as 1 actual vote against his total.\n\nExtra : Odd single votes cast against him are rounded down"
     },
     "seasons": []
+  },
+  {
+    "id": "the-mane-iac",
+    "name": "The Mane-iac",
+    "shortName": "The Mane-iac",
+    "image": "assets/the-mane-iac.webp",
+    "status": "Active",
+    "glow": "#6e16c5",
+    "class": "Curser / Challenge Attack",
+    "active": {
+      "name": "Shampoo Super-Weapon",
+      "description": "The Mane-iac lashes out with her prehensile hair to trap her opponents! She targets up to 2 contestants during the challenge both targets are ensnared, suffering a 25% Challenge Debuff and having their Active ability cooldowns paused for 2 episodes If her targets ability hasn’t used yet then that contestant will suffer a 40% debuff instead",
+      "activation": "Challenge Area",
+      "useTiming": "During Challenge",
+      "uses": 4,
+      "reload": 4,
+      "extra": "Cannot target the same player twice in a single activation"
+    },
+    "passive": {
+      "name": "Supervillain Mayhem",
+      "description": "The Mane-iac thrives on when ANY player uses an Active ability during an episode, The Mane-iac automatically gains a +10% Challenge Boost for that round (stacking up to +50%)! And if at least 3 Active abilities are triggered in a single episode, The Mane-iac gains Ability Immunity and forces 1 Penalty Vote onto the player with the highest overall challenge performance at the next ceremony!"
+    },
+    "seasons": []
   }
 ]
