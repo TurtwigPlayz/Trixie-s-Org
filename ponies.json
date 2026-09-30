@@ -1270,5 +1270,28 @@
       "description": "At the start of the season (Episode 1 or 2), Coco Pommel must select 2 contestants to “design for” (randomized by hosts if unchosen) Neither muse can cast a vote against Coco, and Coco cannot vote against them either. If Coco Pommel votes for the same player as either of her muses at an Elimination Ceremony, she immediately earns 2 Vote Shields! If either of her chosen muses is Suri Polomare or Rarity, Coco Pommel also gains complete Ability Immunity for the following challenge!"
     },
     "seasons": []
+  },
+  {
+    "id": "lightning-dust",
+    "name": "Lightning Dust",
+    "shortName": "Lightning Dust",
+    "image": "assets/lightning-dust.webp",
+    "status": "Future Season",
+    "glow": "#11e819",
+    "class": "Challenge Attack/Curser",
+    "active": {
+      "name": "Reckless Velocity",
+      "description": "Lightning Dust pushes herself to dangerous extremes to win at all costs! She activates this before challenge results are finalized to gain a massive 50% Challenge Boost, but her reckless path creates collateral damage! 1 random teammate suffers a 20% Challenge Debuff",
+      "activation": "Challenge Area",
+      "useTiming": "Before Results",
+      "uses": 4,
+      "reload": 4,
+      "extra": "If she is playing in a merge/solo setting, the debuff hits a random opponent instead"
+    },
+    "passive": {
+      "name": "Washout Revenge",
+      "description": "Lightning Dust’s intense bitterness toward the elite fliers creates a hazardous environment for them! If Lightning Dust places higher than ALL active Wonderbolts (Spitfire, Soarin, Fleetfoot and Rainbow Dash) in a challenge, every Wonderbolt automatically receives 2 penalty votes cast against them at the next Elimination Ceremony! Also if she gets first place she gains a small 5% challenge boost\n\nExtra : Penalty votes from Washout Revenge bypass Vote Shields and cannot be redirected"
+    },
+    "seasons": []
   }
 ]
