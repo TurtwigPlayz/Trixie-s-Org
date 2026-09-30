@@ -683,7 +683,7 @@
     "name": "Princess Celestia",
     "shortName": "Princess Celestia",
     "image": "assets/princess-celestia.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#8de2a2",
     "class": "Challenge Attack/Defense",
     "active": {
@@ -703,6 +703,11 @@
         "season": 1,
         "player": "Depot",
         "placement": "14th"
+      },
+      {
+        "season": 3,
+        "player": "Jynx",
+        "placement": "Still In"
       }
     ]
   },
