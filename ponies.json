@@ -1201,5 +1201,28 @@
       "description": "Fleetfoot converts ceremony heat directly into raw speed for the next round! For every vote cast against her at an Elimination Ceremony she survives, her vote count is multiplied by 5 and converted into a direct % Challenge Boost for the next challenge!\n\nExtra : Boost calculation: (Votes Received × 5) = % Boost (ex, 3 votes survived = +15% boost next round)"
     },
     "seasons": []
+  },
+  {
+    "id": "daring-do",
+    "name": "Daring Do",
+    "shortName": "Daring Do",
+    "image": "assets/daring-do.png",
+    "status": "Future Season",
+    "glow": "#69b72a",
+    "class": "Advantage Collector",
+    "active": {
+      "name": "Relic Hunter’s Gamble",
+      "description": "Daring Do ventures into dangerous territory in search of high value artifacts! Before challenge results are finalized, she chooses to roll the dice on a expedition :\n• Ancient Relic :\n50% chance to uncover a Hidden Advantage or the idol (Gain an advantage that she hasn’t reached yet by Level) AND gain a 20% Challenge Boost!\n•  Booby Trap :\n50% chance to trigger a trap, making her lose her vote at the next ceremony! (She wont be able to use laughters as well)",
+      "activation": "Private Confessional",
+      "useTiming": "Before Results",
+      "uses": 5,
+      "reload": 3,
+      "extra": "Must be declared before final challenge scores are calculated/ended"
+    },
+    "passive": {
+      "name": "Unstoppable Archaeologist",
+      "description": "Daring Do’s years of dodging traps and escaping sticky situations make her nearly impossible to pin down! Whenever Daring Do holds all the main 5 common-rare advantages she gains a permanent 10% Challenge Boost that stacks up to 50%!\n\nExtra : Stacks reset if she uses or loses all held advantages"
+    },
+    "seasons": []
   }
 ]
