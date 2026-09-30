@@ -1335,7 +1335,7 @@
     "name": "Lightning Dust",
     "shortName": "Lightning Dust",
     "image": "assets/lightning-dust.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#11e819",
     "class": "Challenge Attack/Curser",
     "active": {
@@ -1351,7 +1351,13 @@
       "name": "Washout Revenge",
       "description": "Lightning Dust’s intense bitterness toward the elite fliers creates a hazardous environment for them! If Lightning Dust places higher than ALL active Wonderbolts (Spitfire, Soarin, Fleetfoot and Rainbow Dash) in a challenge, every Wonderbolt automatically receives 2 penalty votes cast against them at the next Elimination Ceremony! Also if she gets first place she gains a small 5% challenge boost\n\nExtra : Penalty votes from Washout Revenge bypass Vote Shields and cannot be redirected"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Hannah",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "ms-harshwhinny",
