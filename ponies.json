@@ -1242,7 +1242,7 @@
     "name": "Dr. Caballeron",
     "shortName": "Dr. Caballeron",
     "image": "assets/dr-caballeron.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#756e5c",
     "class": "Curser/Advantage Collector",
     "active": {
@@ -1258,7 +1258,13 @@
       "name": "Rivalry Extortion",
       "description": "Dr. Caballeron thrives on sabotaging high value targets and exploiting his bitter rivalry with Daring Do! Whenever Dr. Caballeron holds at least 1 stolen or unused advantage, he gains a passive 15% Challenge Boost, andd if Daring Do is in the game, Dr. Caballeron automatically gains a +10% Challenge Boost and receives a notification whenever Daring Do acquires a new advantage!\n\nExtra : The notification reveals that Daring Do gained an advantage, but does not reveal which specific advantage it is"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Goldenz",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "coco-pommel",
