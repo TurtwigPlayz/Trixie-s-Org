@@ -1247,5 +1247,28 @@
       "description": "Dr. Caballeron thrives on sabotaging high value targets and exploiting his bitter rivalry with Daring Do! Whenever Dr. Caballeron holds at least 1 stolen or unused advantage, he gains a passive 15% Challenge Boost, andd if Daring Do is in the game, Dr. Caballeron automatically gains a +10% Challenge Boost and receives a notification whenever Daring Do acquires a new advantage!\n\nExtra : The notification reveals that Daring Do gained an advantage, but does not reveal which specific advantage it is"
     },
     "seasons": []
+  },
+  {
+    "id": "coco-pommel",
+    "name": "Coco Pommel",
+    "shortName": "Coco Pommel",
+    "image": "assets/coco-pommel.webp",
+    "status": "Future Season",
+    "glow": "#56f0e6",
+    "class": "All-Rounder",
+    "active": {
+      "name": "Fabric Absorb",
+      "description": "Coco Pommel gathers all the creative energy around her to weave a massive defensive safety net! She absorbs ALL active challenge buffs currently in play for herself or grant them to an ally of her choice!",
+      "activation": "Challenge Area",
+      "useTiming": "Before Challenge Results",
+      "uses": 2,
+      "reload": 5,
+      "extra": "Does not work during Purge episodes"
+    },
+    "passive": {
+      "name": "Designer’s Muses",
+      "description": "At the start of the season (Episode 1 or 2), Coco Pommel must select 2 contestants to “design for” (randomized by hosts if unchosen) Neither muse can cast a vote against Coco, and Coco cannot vote against them either. If Coco Pommel votes for the same player as either of her muses at an Elimination Ceremony, she immediately earns 2 Vote Shields! If either of her chosen muses is Suri Polomare or Rarity, Coco Pommel also gains complete Ability Immunity for the following challenge!"
+    },
+    "seasons": []
   }
 ]
