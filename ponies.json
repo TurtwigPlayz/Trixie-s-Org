@@ -1120,7 +1120,7 @@
     "name": "Tenderhoof",
     "shortName": "Tenderhoof",
     "image": "assets/tenderhoof.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#c18606",
     "class": "Vote Modifier",
     "active": {
@@ -1136,7 +1136,13 @@
       "name": "Cultured Inspiration",
       "description": "Trenderhoof’s endless obsession with rustic culture fuels his creative genius! Whenever Apple Parton is on his team or in the game, Trenderhoof gains an extra 15% Challenge Boost. Additionally, any time Apple Parton uses an Active ability, Trenderhoof grants her 1 bonus Vote Shield and boosts her next challenge score by 50%!\n\nExtra : If Apple Parton is eliminated, Trenderhoof permanently loses 10% of his exp earnings out of pure heartbreak"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 3,
+        "player": "Venus",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "spitfire",
