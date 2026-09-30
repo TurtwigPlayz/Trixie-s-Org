@@ -1126,5 +1126,28 @@
       "description": "Trenderhoof’s endless obsession with rustic culture fuels his creative genius! Whenever Apple Parton is on his team or in the game, Trenderhoof gains an extra 15% Challenge Boost. Additionally, any time Apple Parton uses an Active ability, Trenderhoof grants her 1 bonus Vote Shield and boosts her next challenge score by 50%!\n\nExtra : If Apple Parton is eliminated, Trenderhoof permanently loses 10% of his exp earnings out of pure heartbreak"
     },
     "seasons": []
+  },
+  {
+    "id": "spitfire",
+    "name": "Spitfire",
+    "shortName": "Spitfire",
+    "image": "assets/spitfire.png",
+    "status": "Future Season",
+    "glow": "#fbff1f",
+    "class": "Challenge Attack",
+    "active": {
+      "name": "Drill Sergeant Boot Camp",
+      "description": "Spitfire pushes her squad past their limits with discipline! She targets 1 teammate before the challenge the target receives a 100% Challenge Boost, but The Target and Spitfire will not be able to cast any votes at the upcoming ceremony (including Laughter Necklaces)!",
+      "activation": "Private Confessional",
+      "useTiming": "Before Challenge Begins",
+      "uses": 4,
+      "reload": 3,
+      "extra": "Cannot target the same contestant in consecutive episodes"
+    },
+    "passive": {
+      "name": "Captain’s Command",
+      "description": "Spitfire’s elite leadership ensures the unit always succeeds together! Whenever any Wonderbolt (Spitfire, Rainbow Dash, Soarin, or Fleetfoot) wins MVP in a challenge, all other active Wonderbolts receive a 20% Challenge Boost for the next challenge if Spitfire herself is the one who wins MVP, her boost increases to 40% instead!"
+    },
+    "seasons": []
   }
 ]
