@@ -1335,7 +1335,7 @@
     "name": "Lightning Dust",
     "shortName": "Lightning Dust",
     "image": "assets/lightning-dust.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#11e819",
     "class": "Challenge Attack/Curser",
     "active": {
@@ -1355,7 +1355,7 @@
       {
         "season": 3,
         "player": "Hannah",
-        "placement": "Still In"
+        "placement": "26th"
       }
     ]
   },
