@@ -1306,7 +1306,7 @@
     "name": "Coco Pommel",
     "shortName": "Coco Pommel",
     "image": "assets/coco-pommel.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#56f0e6",
     "class": "All-Rounder",
     "active": {
@@ -1326,7 +1326,7 @@
       {
         "season": 3,
         "player": "Colette",
-        "placement": "Still In"
+        "placement": "25th"
       }
     ]
   },
