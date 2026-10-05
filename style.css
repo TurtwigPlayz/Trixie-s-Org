@@ -2097,6 +2097,16 @@ footer {
 
 /* Rarity colors */
 
+.rarity-common .necklace-rarity {
+  color: #f4f6f8;
+  background: #66717f;
+}
+
+.rarity-uncommon .necklace-rarity {
+  color: #eaffef;
+  background: #3f8f5a;
+}
+
 .rarity-rare .necklace-rarity {
   color: #dff7ff;
   background: #27698e;
