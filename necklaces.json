@@ -7,10 +7,61 @@
     "description": "Exit a ceremony, meaning you will not vote or be voted."
   },
   {
+    "id": "honesty-necklace",
+    "name": "Honesty Necklace",
+    "rarity": "Common",
+    "image": "assets/HonestyNecklace.png",
+    "description": "Pick one player before an Elimination Ceremony to show who they voted for"
+  },
+  {
+  "id": "laughter-necklace",
+  "name": "Laughter Necklace",
+  "rarity": "Common",
+  "image": "assets/LaughterNecklace.png",
+  "description": "Cast an extra vote at a single Elimination Ceremony instead of one."
+},
+{
+  "id": "loyalty-necklace",
+  "name": "Loyalty Necklace",
+  "rarity": "Uncommon",
+  "image": "assets/LoyaltyNecklace.png",
+  "description": "Block a vote from a player of your choice."
+},
+  {
     "id": "equality-necklace",
     "name": "Equality Necklace",
     "rarity": "Epic",
     "image": "assets/EqualityNecklace.png",
     "description": "Allows you to change your vote AFTER the ceremony ends, but it must be used within 2 minutes. If 2 minutes pass, it can no longer be used."
-  }
+  },
+  {
+  "id": "generosity-necklace",
+  "name": "Generosity Necklace",
+  "rarity": "Uncommon",
+  "image": "assets/GenerosityNecklace.png",
+  "description": "Gain 50 extra EXP if used before the challenge starts."
+},
+{
+  "id": "empathy-necklace",
+  "name": "Empathy Necklace",
+  "rarity": "Epic",
+  "image": "assets/EmpathyNecklace.png",
+  "description": "Gain a 300% Challenge Boost for the challenge. It can be used at any time during the challenge.",
+  "extra": "Does not work in Purges."
+},
+{
+  "id": "humility-necklace",
+  "name": "Humility Necklace",
+  "rarity": "Epic",
+  "image": "assets/HumilityNecklace.png",
+  "description": "Duplicates your ability when you use this necklace. For example, if Rainbow Dash would gain a 100% boost, she instead gains a 200% boost."
+},
+{
+  "id": "magic-crown",
+  "name": "Magic Crown",
+  "rarity": "Legendary",
+  "image": "assets/MagicCrown.png",
+  "description": "Basically an Idol! Use this before an Elimination Ceremony to nullify every vote you receive.",
+  "extra": "You can't receive this Advantage from leveling up."
+}
 ]
