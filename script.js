@@ -120,6 +120,8 @@ function renderPonies() {
     `;
   }).join("");
 
+  updatePonyGridScroll();
+
   emptyState.hidden = visiblePonies.length !== 0;
 
   document.querySelectorAll(".view-btn").forEach(button => {
@@ -359,5 +361,26 @@ ponyModal.addEventListener("click", event => {
 document.addEventListener("keydown", event => {
   if (event.key === "Escape" && ponyModal.open) closeModal();
 });
+
+function updatePonyGridScroll() {
+  const grid = document.getElementById("ponyGrid");
+  const cards = [...grid.querySelectorAll(".pony-card")];
+
+  // 12 or fewer ponies: no scrollbar needed
+  if (cards.length <= 9) {
+    grid.classList.remove("scrollable");
+    grid.style.maxHeight = "";
+    return;
+  }
+
+  // Find where the 9th visible card ends
+  const gridTop = grid.getBoundingClientRect().top;
+  const ninthCardBottom = cards[8].getBoundingClientRect().bottom;
+
+  const visibleHeight = ninthCardBottom - gridTop;
+
+  grid.style.maxHeight = `${visibleHeight}px`;
+  grid.classList.add("scrollable");
+}
 
 loadPonies();

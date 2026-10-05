@@ -1132,7 +1132,7 @@
     "name": "Tenderhoof",
     "shortName": "Tenderhoof",
     "image": "assets/tenderhoof.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#c18606",
     "class": "Vote Modifier",
     "active": {
@@ -1152,7 +1152,7 @@
       {
         "season": 3,
         "player": "Venus",
-        "placement": "Still In"
+        "placement": "24th"
       }
     ]
   },
