@@ -367,17 +367,17 @@ function updatePonyGridScroll() {
   const cards = [...grid.querySelectorAll(".pony-card")];
 
   // 12 or fewer ponies: no scrollbar needed
-  if (cards.length <= 12) {
+  if (cards.length <= 9) {
     grid.classList.remove("scrollable");
     grid.style.maxHeight = "";
     return;
   }
 
-  // Find where the 12th visible card ends
+  // Find where the 9th visible card ends
   const gridTop = grid.getBoundingClientRect().top;
-  const twelfthCardBottom = cards[11].getBoundingClientRect().bottom;
+  const ninthCardBottom = cards[11].getBoundingClientRect().bottom;
 
-  const visibleHeight = twelfthCardBottom - gridTop;
+  const visibleHeight = ninthCardBottom - gridTop;
 
   grid.style.maxHeight = `${visibleHeight}px`;
   grid.classList.add("scrollable");
