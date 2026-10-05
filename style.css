@@ -2118,12 +2118,25 @@ footer {
 }
 
 .rarity-legendary .necklace-rarity {
-  color: #2b2105;
-  background: linear-gradient(
-    135deg,
-    var(--gold),
-    var(--gold-soft)
-  );
+  background:
+    linear-gradient(
+      135deg,
+      #3b245f 0%,
+      #25143f 55%,
+      #160b2b 100%
+    );
+
+  border: 1px solid #e8bd3d;
+
+  box-shadow:
+    0 0 0 1px rgba(255, 230, 125, 0.08),
+    0 0 14px rgba(247, 217, 95, 0.22),
+    inset 0 0 10px rgba(247, 217, 95, 0.06);
+
+  text-shadow:
+    0 0 8px rgba(255, 225, 105, 0.35);
+
+  font-weight: 950;
 }
 
 .necklace-card-body {
