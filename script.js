@@ -375,7 +375,7 @@ function updatePonyGridScroll() {
 
   // Find where the 9th visible card ends
   const gridTop = grid.getBoundingClientRect().top;
-  const ninthCardBottom = cards[11].getBoundingClientRect().bottom;
+  const ninthCardBottom = cards[8].getBoundingClientRect().bottom;
 
   const visibleHeight = ninthCardBottom - gridTop;
 
