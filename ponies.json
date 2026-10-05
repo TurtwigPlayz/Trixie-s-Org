@@ -1128,9 +1128,9 @@
     ]
   },
   {
-    "id": "tenderhoof",
-    "name": "Tenderhoof",
-    "shortName": "Tenderhoof",
+    "id": "trenderhoof",
+    "name": "Trenderhoof",
+    "shortName": "Trenderhoof",
     "image": "assets/tenderhoof.webp",
     "status": "Eliminated",
     "glow": "#c18606",
