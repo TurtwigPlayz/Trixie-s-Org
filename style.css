@@ -1779,13 +1779,7 @@ footer {
 }
 
 .pony-art::after {
-  content: "✦";
-  position: absolute;
-  right: 18px;
-  bottom: 16px;
-  color: rgba(247,217,95,.18);
-  font-size: 1.35rem;
-  text-shadow: 0 0 16px rgba(247,217,95,.20);
+  display: none;
 }
 
 .pony-card-body {
