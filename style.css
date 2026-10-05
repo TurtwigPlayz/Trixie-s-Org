@@ -1468,8 +1468,6 @@ footer {
     grid-template-columns: 1fr;
   }
 }
-<<<<<<< Updated upstream
-=======
 
 .pony-grid.scrollable {
   overflow-y: auto;
@@ -1991,4 +1989,3 @@ footer {
     transition-duration: .01ms !important;
   }
 }
->>>>>>> Stashed changes
