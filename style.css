@@ -1,18 +1,31 @@
 :root {
-  --bg: #0b0b17;
-  --bg-soft: #121126;
-  --panel: rgba(26, 23, 48, 0.84);
-  --panel-solid: #18162d;
-  --line: rgba(255, 255, 255, 0.09);
-  --text: #f8f4ff;
-  --muted: #b7afc9;
-  --lavender: #b894ff;
-  --pink: #ff75ca;
-  --gold: #ffd869;
-  --cyan: #73e0e6;
-  --green: #75e39d;
-  --danger: #ff8a9f;
-  --shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+  /* TRIXIE 2.0 — magical showmare palette */
+  --bg: #080315;
+  --bg-soft: #110725;
+  --panel: rgba(26, 14, 58, 0.82);
+  --panel-solid: #170d35;
+  --line: rgba(199, 181, 255, 0.16);
+  --text: #f8f5ff;
+  --muted: #bbb2d5;
+
+  /* Existing variable names are kept so the current HTML/JS needs no changes. */
+  --lavender: #bca6ff;
+  --pink: #60c9f6;
+  --gold: #f7d95f;
+  --cyan: #8de2ff;
+  --green: #74e9a7;
+  --danger: #ff8da9;
+
+  --trixie-purple: #7354d8;
+  --trixie-purple-bright: #9a7cff;
+  --trixie-blue: #43b6ee;
+  --trixie-cyan: #8de2ff;
+  --trixie-ice: #d9f5ff;
+  --star-gold: #f7d95f;
+
+  --shadow: 0 26px 78px rgba(0, 0, 0, 0.42);
+  --magic-glow: 0 0 42px rgba(115, 84, 216, 0.18);
+  --blue-glow: 0 0 34px rgba(67, 182, 238, 0.12);
 }
 
 * {
@@ -26,11 +39,16 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
+  position: relative;
+  isolation: isolate;
+  overflow-x: hidden;
   color: var(--text);
   background:
-    radial-gradient(circle at 12% 10%, rgba(151, 93, 255, 0.18), transparent 28rem),
-    radial-gradient(circle at 92% 26%, rgba(255, 77, 184, 0.12), transparent 30rem),
-    linear-gradient(180deg, #090812 0%, #0f0d1e 52%, #0a0912 100%);
+    radial-gradient(circle at 12% 8%, rgba(115, 84, 216, 0.28), transparent 30rem),
+    radial-gradient(circle at 88% 18%, rgba(67, 182, 238, 0.18), transparent 29rem),
+    radial-gradient(circle at 68% 72%, rgba(154, 124, 255, 0.13), transparent 31rem),
+    radial-gradient(circle at 20% 86%, rgba(67, 182, 238, 0.08), transparent 25rem),
+    linear-gradient(180deg, #070211 0%, #0c051d 38%, #13092b 72%, #080315 100%);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
@@ -38,14 +56,32 @@ body::before {
   content: "";
   position: fixed;
   inset: 0;
+  z-index: -2;
   pointer-events: none;
-  opacity: 0.18;
+  opacity: 0.64;
   background-image:
-    radial-gradient(circle, rgba(255,255,255,.7) 0 1px, transparent 1px),
-    radial-gradient(circle, rgba(255,255,255,.45) 0 1px, transparent 1px);
-  background-position: 0 0, 35px 27px;
-  background-size: 70px 70px, 90px 90px;
-  mask-image: linear-gradient(to bottom, black, transparent 70%);
+    radial-gradient(circle, rgba(255,255,255,.94) 0 1px, transparent 1.45px),
+    radial-gradient(circle, rgba(247,217,95,.9) 0 1px, transparent 1.7px),
+    radial-gradient(circle, rgba(141,226,255,.74) 0 1px, transparent 1.6px),
+    radial-gradient(circle, rgba(188,166,255,.7) 0 1px, transparent 1.55px);
+  background-position: 0 0, 42px 61px, 91px 24px, 118px 104px;
+  background-size: 112px 112px, 193px 193px, 157px 157px, 233px 233px;
+  mask-image: linear-gradient(to bottom, black 0%, black 76%, transparent 100%);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .8;
+  background:
+    radial-gradient(circle at 10% 28%, rgba(247,217,95,.10), transparent 8rem),
+    radial-gradient(circle at 84% 16%, rgba(141,226,255,.10), transparent 10rem),
+    radial-gradient(circle at 68% 68%, rgba(154,124,255,.11), transparent 13rem),
+    radial-gradient(circle at 24% 82%, rgba(67,182,238,.07), transparent 11rem);
+  filter: blur(18px);
 }
 
 img {
@@ -84,9 +120,9 @@ button {
   z-index: 50;
   border: 1px solid var(--line);
   border-radius: 18px;
-  background: rgba(11, 10, 24, 0.78);
+  background: linear-gradient(90deg, rgba(31,17,70,.92), rgba(11,6,29,.86));
   backdrop-filter: blur(18px);
-  box-shadow: 0 12px 34px rgba(0,0,0,.18);
+  box-shadow: 0 14px 42px rgba(0,0,0,.30), var(--magic-glow);
 }
 
 .brand {
@@ -120,7 +156,7 @@ button {
 
 .brand small {
   margin-top: 2px;
-  color: var(--lavender);
+  color: var(--trixie-cyan);
   font-size: .68rem;
   font-weight: 800;
   letter-spacing: .18em;
@@ -184,7 +220,7 @@ button {
 
 .hero h1 span {
   color: transparent;
-  background: linear-gradient(90deg, var(--lavender), var(--pink));
+  background: linear-gradient(90deg, var(--trixie-cyan), var(--lavender) 52%, var(--gold));
   background-clip: text;
   -webkit-background-clip: text;
 }
@@ -223,7 +259,7 @@ button {
 
 .button.primary {
   color: #1b112b;
-  background: linear-gradient(135deg, var(--lavender), #d5c0ff 55%, var(--pink));
+  background: linear-gradient(135deg, var(--trixie-cyan), var(--lavender) 55%, var(--trixie-purple-bright));
   box-shadow: 0 15px 32px rgba(175, 130, 255, .2);
 }
 
@@ -456,7 +492,7 @@ button {
 .season-btn.active {
   color: #1b112b;
   border-color: transparent;
-  background: var(--lavender);
+  background: linear-gradient(135deg, var(--trixie-cyan), var(--lavender));
 }
 
 .pony-grid {
@@ -566,7 +602,7 @@ button {
 }
 
 .mini-ability span {
-  color: var(--pink);
+  color: var(--trixie-cyan);
   font-size: .72rem;
   font-weight: 900;
   letter-spacing: .12em;
@@ -705,7 +741,7 @@ footer {
   border: 1px solid rgba(255,255,255,.14);
   border-radius: 24px;
   color: var(--text);
-  background: #121022;
+  background: linear-gradient(180deg, rgba(38,21,83,.98), rgba(13,8,31,.99));
   box-shadow: 0 30px 100px rgba(0,0,0,.55);
 }
 
@@ -785,7 +821,7 @@ footer {
 }
 
 .ability-label {
-  color: var(--pink);
+  color: var(--gold);
   font-size: .7rem;
   font-weight: 900;
   letter-spacing: .13em;
@@ -1432,3 +1468,527 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+<<<<<<< Updated upstream
+=======
+
+.pony-grid.scrollable {
+  overflow-y: auto;
+  padding-right: 10px;
+  overscroll-behavior: contain;
+}
+
+/* Scrollbar */
+.pony-grid.scrollable::-webkit-scrollbar {
+  width: 10px;
+}
+
+.pony-grid.scrollable::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 999px;
+}
+
+.pony-grid.scrollable::-webkit-scrollbar-thumb {
+  background: rgba(184, 148, 255, 0.55);
+  border-radius: 999px;
+}
+
+.pony-grid.scrollable::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 148, 255, 0.8);
+}
+
+/* ========================================================================
+   TRIXIE 2.0 VISUAL ENHANCEMENT LAYER
+   These rules intentionally come last so the 2.0 art direction wins over
+   older component defaults without requiring HTML or JavaScript changes.
+   ======================================================================== */
+
+::selection {
+  color: #190d34;
+  background: var(--gold);
+}
+
+.page-shell {
+  position: relative;
+  z-index: 1;
+}
+
+/* Glass surfaces */
+.site-header,
+.pony-card,
+.history-table-wrap,
+.leaderboard-table-wrap,
+.pony-modal,
+.form-section,
+.submit-panel,
+.about-card {
+  border-color: rgba(199,181,255,.16);
+  box-shadow: var(--shadow), var(--magic-glow);
+  backdrop-filter: blur(16px);
+}
+
+/* Tiny ambient showmare stars around major sections */
+.database,
+.leaderboard,
+.history,
+.about,
+.admin-shell {
+  position: relative;
+}
+
+.database::before,
+.leaderboard::before,
+.history::before,
+.about::before,
+.admin-shell::before {
+  content: "✦";
+  position: absolute;
+  top: 38px;
+  right: 1.2%;
+  color: rgba(247,217,95,.24);
+  font-size: 1.5rem;
+  text-shadow: 0 0 18px rgba(247,217,95,.35);
+  pointer-events: none;
+}
+
+/* Header */
+.site-header {
+  border-color: rgba(199,181,255,.22);
+  background:
+    linear-gradient(90deg, rgba(34,18,78,.90), rgba(12,7,31,.86)),
+    rgba(8,3,21,.82);
+  box-shadow:
+    0 14px 42px rgba(0,0,0,.30),
+    0 0 34px rgba(115,84,216,.13);
+}
+
+.brand-mark {
+  border: 1px solid rgba(255,236,166,.45);
+  background:
+    radial-gradient(circle at 35% 30%, #fff5bd 0 17%, transparent 18%),
+    linear-gradient(135deg, var(--gold), #fff0a1 60%, #d8aa35);
+  box-shadow:
+    0 0 24px rgba(247,217,95,.38),
+    0 0 48px rgba(247,217,95,.10);
+}
+
+.brand small {
+  color: var(--trixie-cyan);
+}
+
+.nav-links a {
+  border: 1px solid transparent;
+}
+
+.nav-links a:hover {
+  color: white;
+  border-color: rgba(141,226,255,.16);
+  background: rgba(67,182,238,.07);
+}
+
+/* Hero */
+.hero h1 {
+  text-shadow: 0 9px 36px rgba(0,0,0,.24);
+}
+
+.hero h1 span {
+  background: linear-gradient(
+    92deg,
+    var(--trixie-cyan) 0%,
+    var(--lavender) 47%,
+    var(--gold) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.button.primary {
+  border: 1px solid rgba(255,255,255,.13);
+  background: linear-gradient(
+    135deg,
+    var(--trixie-cyan) 0%,
+    var(--lavender) 54%,
+    var(--trixie-purple-bright) 100%
+  );
+  box-shadow:
+    0 16px 34px rgba(115,84,216,.25),
+    0 0 30px rgba(67,182,238,.11);
+}
+
+.button.primary:hover {
+  box-shadow:
+    0 21px 46px rgba(115,84,216,.34),
+    0 0 40px rgba(67,182,238,.16);
+}
+
+.button.secondary {
+  border-color: rgba(199,181,255,.24);
+  background: linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.025));
+}
+
+.button.secondary:hover {
+  border-color: rgba(141,226,255,.36);
+  box-shadow: var(--blue-glow);
+}
+
+.hero-stats {
+  border-color: rgba(199,181,255,.14);
+  background:
+    linear-gradient(135deg, rgba(115,84,216,.09), rgba(67,182,238,.035)),
+    rgba(255,255,255,.018);
+}
+
+.hero-stats strong {
+  color: var(--trixie-ice);
+}
+
+.hero-art::before {
+  content: "";
+  width: 88%;
+  aspect-ratio: 1;
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: .44;
+  background:
+    repeating-conic-gradient(
+      from 0deg,
+      rgba(247,217,95,.08) 0 1deg,
+      transparent 1deg 30deg
+    );
+  mask-image: radial-gradient(circle, transparent 0 42%, black 43% 50%, transparent 51%);
+}
+
+.hero-orb {
+  border-color: rgba(199,181,255,.18);
+  background:
+    radial-gradient(circle at 38% 28%, rgba(141,226,255,.14), transparent 18%),
+    radial-gradient(circle at 50% 50%, rgba(115,84,216,.25), rgba(67,182,238,.07) 55%, transparent 70%);
+  box-shadow:
+    inset 0 0 90px rgba(154,124,255,.07),
+    0 0 82px rgba(115,84,216,.12),
+    0 0 120px rgba(67,182,238,.05);
+}
+
+.trixie {
+  filter:
+    drop-shadow(0 22px 24px rgba(0,0,0,.28))
+    drop-shadow(0 0 18px rgba(141,226,255,.08));
+}
+
+.slapshot {
+  filter:
+    drop-shadow(0 22px 24px rgba(0,0,0,.28))
+    drop-shadow(0 0 16px rgba(247,217,95,.05));
+}
+
+.host-tag {
+  border-color: rgba(199,181,255,.22);
+  background:
+    linear-gradient(135deg, rgba(115,84,216,.15), rgba(67,182,238,.04)),
+    rgba(12,7,31,.84);
+}
+
+.host-tag::after {
+  content: "✦";
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  color: rgba(247,217,95,.44);
+}
+
+.sparkle {
+  text-shadow:
+    0 0 12px rgba(247,217,95,.86),
+    0 0 30px rgba(247,217,95,.40);
+}
+
+/* Search and controls */
+.search-box {
+  border-color: rgba(199,181,255,.15);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.016)),
+    rgba(14,7,34,.74);
+  box-shadow: inset 0 1px rgba(255,255,255,.03);
+  transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.search-box:focus-within {
+  border-color: rgba(141,226,255,.45);
+  background: rgba(31,17,70,.82);
+  box-shadow:
+    0 0 0 4px rgba(67,182,238,.08),
+    0 0 24px rgba(67,182,238,.10);
+}
+
+.search-box span {
+  color: var(--trixie-cyan);
+}
+
+.filter-btn,
+.season-btn {
+  background: linear-gradient(180deg, rgba(255,255,255,.032), rgba(255,255,255,.014));
+}
+
+.filter-btn:hover,
+.season-btn:hover {
+  color: var(--trixie-ice);
+  border-color: rgba(141,226,255,.27);
+  background: rgba(67,182,238,.07);
+}
+
+.filter-btn.active,
+.season-btn.active {
+  color: #190d34;
+  border-color: rgba(255,255,255,.13);
+  background: linear-gradient(135deg, var(--trixie-cyan), var(--lavender));
+  box-shadow: 0 10px 26px rgba(115,84,216,.18);
+}
+
+/* Pony cards */
+.pony-card {
+  border-color: rgba(199,181,255,.15);
+  background:
+    linear-gradient(180deg, rgba(49,27,101,.44), rgba(13,7,33,.84)),
+    rgba(15,8,36,.86);
+}
+
+.pony-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(135deg, rgba(141,226,255,.055), transparent 38%, rgba(247,217,95,.035)),
+    radial-gradient(circle at 88% 10%, rgba(255,255,255,.055), transparent 18%);
+}
+
+.pony-card:hover {
+  border-color: rgba(141,226,255,.31);
+  box-shadow:
+    0 28px 76px rgba(0,0,0,.30),
+    0 0 34px rgba(115,84,216,.15);
+}
+
+.pony-art {
+  z-index: 2;
+  background:
+    radial-gradient(circle at 50% 84%, rgba(141,226,255,.055), transparent 34%),
+    linear-gradient(180deg, rgba(255,255,255,.024), transparent);
+}
+
+.pony-art::after {
+  content: "✦";
+  position: absolute;
+  right: 18px;
+  bottom: 16px;
+  color: rgba(247,217,95,.18);
+  font-size: 1.35rem;
+  text-shadow: 0 0 16px rgba(247,217,95,.20);
+}
+
+.pony-card-body {
+  z-index: 3;
+}
+
+.mini-ability span {
+  color: var(--trixie-cyan);
+}
+
+.meta-pill {
+  background: rgba(255,255,255,.026);
+}
+
+.view-btn {
+  border: 1px solid rgba(255,255,255,.11);
+  background: linear-gradient(135deg, var(--gold), #ffeca6);
+  box-shadow: 0 8px 20px rgba(247,217,95,.12);
+  transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+
+.view-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+  box-shadow: 0 11px 26px rgba(247,217,95,.19);
+}
+
+.status-chip.future-season {
+  color: #102a39;
+  background: var(--trixie-cyan);
+}
+
+/* Tables */
+.history-table-wrap,
+.leaderboard-table-wrap {
+  border-color: rgba(199,181,255,.15);
+  background:
+    linear-gradient(180deg, rgba(34,18,75,.48), rgba(12,7,31,.72));
+}
+
+.history-table th,
+.leaderboard-table th {
+  color: var(--trixie-cyan);
+  background: rgba(67,182,238,.025);
+}
+
+.history-table tbody tr:hover td,
+.leaderboard-table tbody tr:hover td {
+  background: rgba(115,84,216,.07);
+}
+
+.rank-badge {
+  border-color: rgba(247,217,95,.20);
+  background: linear-gradient(135deg, rgba(247,217,95,.08), rgba(115,84,216,.07));
+  box-shadow: 0 0 18px rgba(247,217,95,.05);
+}
+
+/* Modal */
+.pony-modal {
+  border-color: rgba(199,181,255,.23);
+  background:
+    linear-gradient(180deg, rgba(39,21,85,.98), rgba(12,7,30,.99));
+  box-shadow:
+    0 34px 110px rgba(0,0,0,.62),
+    0 0 60px rgba(115,84,216,.18);
+}
+
+.pony-modal::backdrop {
+  background:
+    radial-gradient(circle at 50% 40%, rgba(115,84,216,.08), transparent 38%),
+    rgba(4,2,12,.84);
+}
+
+.modal-hero {
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 18% 40%, var(--modal-glow, rgba(115,84,216,.20)), transparent 20rem),
+    radial-gradient(circle at 84% 18%, rgba(141,226,255,.07), transparent 15rem),
+    linear-gradient(180deg, rgba(255,255,255,.028), transparent);
+}
+
+.modal-hero::after {
+  content: "✦";
+  position: absolute;
+  right: 72px;
+  bottom: 28px;
+  color: rgba(247,217,95,.22);
+  font-size: 2rem;
+}
+
+.ability-panel {
+  background:
+    linear-gradient(135deg, rgba(115,84,216,.05), rgba(67,182,238,.025)),
+    rgba(255,255,255,.016);
+}
+
+.ability-label {
+  color: var(--gold);
+}
+
+.ability-panel.passive .ability-label {
+  color: var(--trixie-cyan);
+}
+
+/* Admin */
+.form-section,
+.submit-panel {
+  border-color: rgba(199,181,255,.16);
+  background:
+    linear-gradient(180deg, rgba(42,23,91,.45), rgba(13,7,33,.74));
+}
+
+.auth-section {
+  background:
+    linear-gradient(135deg, rgba(67,182,238,.08), rgba(115,84,216,.08)),
+    rgba(18,9,42,.80);
+}
+
+.manage-section {
+  background:
+    linear-gradient(135deg, rgba(247,217,95,.055), rgba(115,84,216,.055)),
+    rgba(18,9,42,.80);
+}
+
+.form-step {
+  border-color: rgba(247,217,95,.18);
+  background: linear-gradient(135deg, rgba(247,217,95,.07), rgba(115,84,216,.07));
+  box-shadow: 0 0 18px rgba(247,217,95,.04);
+}
+
+.field input,
+.field textarea,
+.field select {
+  background: linear-gradient(180deg, rgba(255,255,255,.031), rgba(255,255,255,.015));
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  border-color: rgba(141,226,255,.55);
+  background: rgba(67,182,238,.035);
+  box-shadow:
+    0 0 0 4px rgba(67,182,238,.08),
+    0 0 24px rgba(67,182,238,.07);
+}
+
+.image-preview-wrap {
+  border-color: rgba(141,226,255,.24);
+  background:
+    radial-gradient(circle, rgba(67,182,238,.07), rgba(115,84,216,.035) 48%, transparent 72%);
+}
+
+.season-edit-row {
+  background: linear-gradient(135deg, rgba(115,84,216,.035), rgba(67,182,238,.02));
+}
+
+.submit-panel {
+  background:
+    linear-gradient(135deg, rgba(67,182,238,.07), rgba(115,84,216,.10) 55%, rgba(247,217,95,.035)),
+    rgba(18,9,42,.80);
+}
+
+.mode-badge {
+  border-color: rgba(141,226,255,.24);
+  background: linear-gradient(135deg, rgba(67,182,238,.07), rgba(115,84,216,.09));
+}
+
+.mode-badge.editing {
+  color: var(--trixie-cyan);
+  border-color: rgba(141,226,255,.31);
+  background: rgba(67,182,238,.08);
+}
+
+/* Trixie-themed database scrollbar */
+.pony-grid.scrollable {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(141,226,255,.56) rgba(255,255,255,.035);
+}
+
+.pony-grid.scrollable::-webkit-scrollbar-track {
+  background: rgba(255,255,255,.035);
+}
+
+.pony-grid.scrollable::-webkit-scrollbar-thumb {
+  border: 2px solid rgba(8,3,21,.72);
+  background: linear-gradient(var(--trixie-cyan), var(--trixie-purple-bright));
+}
+
+.pony-grid.scrollable::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(var(--trixie-ice), var(--lavender));
+}
+
+/* Respect users who prefer less animation. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+>>>>>>> Stashed changes
