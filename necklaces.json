@@ -1,0 +1,16 @@
+[
+  {
+    "id": "kindness-necklace",
+    "name": "Kindness Necklace",
+    "rarity": "Rare",
+    "image": "assets/KindnessNecklace.png",
+    "description": "Exit a ceremony, meaning you will not vote or be voted."
+  },
+  {
+    "id": "equality-necklace",
+    "name": "Equality Necklace",
+    "rarity": "Epic",
+    "image": "assets/EqualityNecklace.png",
+    "description": "Allows you to change your vote AFTER the ceremony ends, but it must be used within 2 minutes. If 2 minutes pass, it can no longer be used."
+  }
+]

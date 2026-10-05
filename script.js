@@ -10,6 +10,7 @@ const historyControls = document.querySelector(".history-controls");
 const leaderboardBody = document.getElementById("leaderboardBody");
 
 let ponies = [];
+let necklaces = [];
 let currentStatusFilter = "all";
 let currentSeasonFilter = "all";
 
@@ -257,6 +258,8 @@ function renderLeaderboard() {
       </tr>
     `;
   }).join("");
+
+  updateLeaderboardScroll();
 }
 
 function buildSeasonFilters() {
@@ -383,4 +386,91 @@ function updatePonyGridScroll() {
   grid.classList.add("scrollable");
 }
 
+async function loadNecklaces() {
+  const necklaceGrid = document.getElementById("necklaceGrid");
+
+  try {
+    const response = await fetch(`necklaces.json?v=${Date.now()}`, {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error(`Necklace database request failed (${response.status})`);
+    }
+
+    necklaces = await response.json();
+
+    renderNecklaces();
+  } catch (error) {
+    console.error(error);
+
+    necklaceGrid.innerHTML = `
+      <p class="empty-state">
+        The necklace archive could not be loaded.
+      </p>
+    `;
+  }
+}
+
+function renderNecklaces() {
+  const necklaceGrid = document.getElementById("necklaceGrid");
+
+  necklaceGrid.innerHTML = necklaces.map(necklace => `
+    <article class="necklace-card rarity-${necklace.rarity.toLowerCase()}">
+
+      <div class="necklace-art">
+        <span class="necklace-rarity">
+          ${necklace.rarity}
+        </span>
+
+        <img
+          src="${necklace.image}"
+          alt="${necklace.name}"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="necklace-card-body">
+        <p class="necklace-type">MAGICAL NECKLACE</p>
+
+        <h3>${necklace.name}</h3>
+
+        <p class="necklace-description">
+          ${necklace.description}
+        </p>
+      </div>
+
+    </article>
+  `).join("");
+}
+
+function updateLeaderboardScroll() {
+  const wrapper = document.querySelector(".leaderboard-table-wrap");
+  const table = document.querySelector(".leaderboard-table");
+
+  if (!wrapper || !table) return;
+
+  const rows = [...table.querySelectorAll("tbody tr")];
+
+  // 20 or fewer = show the whole leaderboard
+  if (rows.length <= 20) {
+    wrapper.classList.remove("scrollable");
+    wrapper.style.maxHeight = "";
+    return;
+  }
+
+  const header = table.querySelector("thead");
+
+  const wrapperTop = wrapper.getBoundingClientRect().top;
+  const twentiethRowBottom = rows[19].getBoundingClientRect().bottom;
+
+  const visibleHeight = twentiethRowBottom - wrapperTop;
+
+  wrapper.style.maxHeight = `${visibleHeight}px`;
+  wrapper.classList.add("scrollable");
+}
+
+window.addEventListener("resize", updateLeaderboardScroll);
+
 loadPonies();
+loadNecklaces();
