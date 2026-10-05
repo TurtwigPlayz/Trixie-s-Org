@@ -1432,3 +1432,28 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+.pony-grid.scrollable {
+  overflow-y: auto;
+  padding-right: 10px;
+  overscroll-behavior: contain;
+}
+
+/* Scrollbar */
+.pony-grid.scrollable::-webkit-scrollbar {
+  width: 10px;
+}
+
+.pony-grid.scrollable::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 999px;
+}
+
+.pony-grid.scrollable::-webkit-scrollbar-thumb {
+  background: rgba(184, 148, 255, 0.55);
+  border-radius: 999px;
+}
+
+.pony-grid.scrollable::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 148, 255, 0.8);
+}
