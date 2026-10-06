@@ -499,13 +499,9 @@ button {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
-
-  /*
-    Reserve scrollbar space so adding the scrollbar doesn't
-    suddenly make every card narrower.
-  */
-  scrollbar-gutter: stable;
+  position: relative;
 }
+
 
 .pony-card {
   min-width: 0;
@@ -1478,22 +1474,11 @@ footer {
 .pony-grid.scrollable {
   overflow-y: auto;
   overflow-x: hidden;
-
   padding-right: 10px;
-
   overscroll-behavior: contain;
-
-  /*
-    Prevent browser scroll anchoring from randomly repositioning
-    this container when something elsewhere changes size.
-  */
-  overflow-anchor: none;
-
-  scrollbar-width: thin;
-  scrollbar-color:
-    rgba(130, 220, 255, .55)
-    rgba(255, 255, 255, .035);
+  scrollbar-gutter: stable;
 }
+
 /* Scrollbar */
 .pony-grid.scrollable::-webkit-scrollbar {
   width: 10px;

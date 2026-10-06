@@ -371,47 +371,30 @@ function updatePonyGridScroll() {
 
   const cards = [...grid.querySelectorAll(".pony-card")];
 
-  // 12 or fewer: don't use an internal scrollbar.
   if (cards.length <= 12) {
     grid.classList.remove("scrollable");
-    grid.style.height = "";
     grid.style.maxHeight = "";
-    grid.scrollTop = 0;
     return;
   }
 
-  // Remember where the user currently is.
   const previousScrollTop = grid.scrollTop;
 
-  // Put the grid into its scrolling layout BEFORE measuring it.
-  grid.classList.add("scrollable");
+  // Make sure measurements aren't affected by an old max-height
   grid.style.maxHeight = "";
-  grid.style.height = "";
+  grid.classList.remove("scrollable");
 
   const twelfthCard = cards[11];
 
-  /*
-    getBoundingClientRect changes as the grid scrolls.
-    Adding grid.scrollTop converts the measurement back into a
-    stable position inside the grid's content.
-  */
-  const gridRect = grid.getBoundingClientRect();
-  const cardRect = twelfthCard.getBoundingClientRect();
-
+  // offsetTop is stable even while the grid is scrolled
   const visibleHeight =
-    cardRect.bottom - gridRect.top + grid.scrollTop;
+    twelfthCard.offsetTop +
+    twelfthCard.offsetHeight;
 
-  grid.style.height = `${Math.ceil(visibleHeight)}px`;
+  grid.style.maxHeight = `${Math.ceil(visibleHeight)}px`;
+  grid.classList.add("scrollable");
 
-  // Preserve the user's current position when recalculating.
-  requestAnimationFrame(() => {
-    const maxScroll = Math.max(
-      0,
-      grid.scrollHeight - grid.clientHeight
-    );
-
-    grid.scrollTop = Math.min(previousScrollTop, maxScroll);
-  });
+  // Preserve current scroll position
+  grid.scrollTop = previousScrollTop;
 }
 
 async function loadNecklaces() {
