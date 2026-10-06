@@ -498,7 +498,15 @@ function updateLeaderboardScroll() {
   wrapper.classList.add("scrollable");
 }
 
-window.addEventListener("resize", updateLeaderboardScroll);
+let ponyGridResizeTimer;
+
+window.addEventListener("resize", () => {
+  clearTimeout(ponyGridResizeTimer);
+
+  ponyGridResizeTimer = setTimeout(() => {
+    updatePonyGridScroll();
+  }, 150);
+});
 
 loadPonies();
 loadNecklaces();
