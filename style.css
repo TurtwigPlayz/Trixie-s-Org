@@ -1023,6 +1023,14 @@ footer {
   footer {
     flex-direction: column;
   }
+
+  .pony-grid,
+  .pony-grid.scrollable {
+    max-height: none !important;
+    overflow: visible;
+    padding-right: 0;
+    scrollbar-gutter: auto;
+  }
 }
 
 /* Pony leaderboard */

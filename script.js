@@ -371,21 +371,26 @@ function updatePonyGridScroll() {
 
   const cards = [...grid.querySelectorAll(".pony-card")];
 
-  if (cards.length <= 12) {
+  // On phones, use normal page scrolling instead.
+  const isMobile = window.matchMedia("(max-width: 620px)").matches;
+
+  if (isMobile || cards.length <= 12) {
     grid.classList.remove("scrollable");
     grid.style.maxHeight = "";
+    grid.scrollTop = 0;
     return;
   }
 
   const previousScrollTop = grid.scrollTop;
 
-  // Make sure measurements aren't affected by an old max-height
-  grid.style.maxHeight = "";
+  // Clear old sizing before measuring.
   grid.classList.remove("scrollable");
+  grid.style.maxHeight = "";
 
   const twelfthCard = cards[11];
 
-  // offsetTop is stable even while the grid is scrolled
+  // Because the grid is position: relative,
+  // offsetTop is stable and relative to the grid.
   const visibleHeight =
     twelfthCard.offsetTop +
     twelfthCard.offsetHeight;
@@ -393,8 +398,9 @@ function updatePonyGridScroll() {
   grid.style.maxHeight = `${Math.ceil(visibleHeight)}px`;
   grid.classList.add("scrollable");
 
-  // Preserve current scroll position
-  grid.scrollTop = previousScrollTop;
+  requestAnimationFrame(() => {
+    grid.scrollTop = previousScrollTop;
+  });
 }
 
 async function loadNecklaces() {
