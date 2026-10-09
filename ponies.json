@@ -632,11 +632,12 @@
     "class": "Curser / Level Booster",
     "active": {
       "name": "Swiftly Quick!",
-      "description": "Little Strongheart swiftly taunts two contestants of her choice and leads them into a dead end! Before the challenge begins, Little Strongheart can block both targeted players, removing their permission to participate in the challenge and preventing them from using any advantages for that round!",
+      "description": "Little Strongheart swiftly taunts a rival contestant and leads them into a dead end! Before the challenge begins, she blocks 1 targeted player, debuffing their challenge score performance by 75% and preventing them from using any type of abilities (passive or active) for that round and they’re unable to use any necklace as well",
       "activation": "Anytime Before Challenge Starts",
       "useTiming": "Before Challenge",
       "uses": 3,
-      "reload": 5
+      "reload": 5,
+      "extra": "Cannot be used in purges"
     },
     "passive": {
       "name": "Sharing Land Together",
