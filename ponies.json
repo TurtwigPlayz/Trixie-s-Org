@@ -989,7 +989,7 @@
     "name": "Apple Parton",
     "shortName": "Apple Parton",
     "image": "assets/apple-parton.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#2ed1be",
     "class": "Vote Control",
     "active": {
@@ -1008,7 +1008,7 @@
       {
         "season": 3,
         "player": "Sofia",
-        "placement": "Still In"
+        "placement": "23rd"
       }
     ]
   },
