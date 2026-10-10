@@ -1394,7 +1394,7 @@
     "name": "Bulk Biceps",
     "shortName": "Bulk Biceps",
     "image": "assets/bulk-biceps.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#ffffff",
     "class": "Defense",
     "active": {
@@ -1413,7 +1413,7 @@
       {
         "season": 3,
         "player": "Petra",
-        "placement": "Still In"
+        "placement": "22nd"
       }
     ]
   },
