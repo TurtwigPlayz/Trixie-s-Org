@@ -338,7 +338,7 @@ button {
   filter: drop-shadow(0 22px 24px rgba(0,0,0,.28));
 }
 
-.slapshot {
+.hero-sidekick {
   width: min(255px, 45vw);
   position: absolute;
   z-index: 3;
@@ -972,7 +972,7 @@ footer {
     top: 24px;
   }
 
-  .slapshot {
+  .hero-sidekick  {
     right: -20px;
     bottom: 20px;
   }
@@ -1688,7 +1688,7 @@ footer {
     drop-shadow(0 0 18px rgba(141,226,255,.08));
 }
 
-.slapshot {
+.hero-sidekick {
   filter:
     drop-shadow(0 22px 24px rgba(0,0,0,.28))
     drop-shadow(0 0 16px rgba(247,217,95,.05));
@@ -2232,4 +2232,13 @@ footer {
       var(--trixie-ice),
       var(--trixie-lavender)
     );
+}
+
+.hero-sidekick {
+  position: absolute;
+  z-index: 3;
+
+  filter:
+    drop-shadow(0 22px 24px rgba(0,0,0,.28))
+    drop-shadow(0 0 18px rgba(247,217,95,.06));
 }

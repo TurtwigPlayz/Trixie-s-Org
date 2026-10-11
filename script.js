@@ -497,5 +497,53 @@ window.addEventListener("resize", () => {
   }, 150);
 });
 
+const heroSidekicks = [
+  {
+    name: "Slapshot",
+    image: "assets/Slapshot.png",
+    weight: 60,
+    className: "slapshot"
+  },
+  {
+    name: "Root Repair",
+    image: "assets/RootRepair.png",
+    weight: 40,
+    className: "Root-Repair"
+  }
+];
+
+function pickWeightedRandom(options) {
+  const totalWeight = options.reduce(
+    (total, option) => total + option.weight,
+    0
+  );
+
+  let random = Math.random() * totalWeight;
+
+  for (const option of options) {
+    random -= option.weight;
+
+    if (random < 0) {
+      return option;
+    }
+  }
+
+  return options[options.length - 1];
+}
+
+function setRandomHeroSidekick() {
+  const image = document.getElementById("heroSidekick");
+  if (!image) return;
+
+  const chosen = pickWeightedRandom(heroSidekicks);
+
+  image.src = chosen.image;
+  image.alt = chosen.name;
+  image.className = `hero-sidekick ${chosen.className}`;
+}
+
+
+setRandomHeroSidekick();
+
 loadPonies();
 loadNecklaces();
