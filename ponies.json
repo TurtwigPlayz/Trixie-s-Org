@@ -632,11 +632,12 @@
     "class": "Curser / Level Booster",
     "active": {
       "name": "Swiftly Quick!",
-      "description": "Little Strongheart swiftly taunts two contestants of her choice and leads them into a dead end! Before the challenge begins, Little Strongheart can block both targeted players, removing their permission to participate in the challenge and preventing them from using any advantages for that round!",
+      "description": "Little Strongheart swiftly taunts a rival contestant and leads them into a dead end! Before the challenge begins, she blocks 1 targeted player, debuffing their challenge score performance by 75% and preventing them from using any type of abilities (passive or active) for that round and they’re unable to use any necklace as well",
       "activation": "Anytime Before Challenge Starts",
       "useTiming": "Before Challenge",
       "uses": 3,
-      "reload": 5
+      "reload": 5,
+      "extra": "Cannot be used in purges"
     },
     "passive": {
       "name": "Sharing Land Together",
@@ -754,7 +755,7 @@
     "class": "Challenge Booster/Vote Defense",
     "active": {
       "name": "Scooter Dash",
-      "description": "Scootaloo speeds past the competition she can completely immune herself from any Challenge Debuffs thrown at her for the episode, converting those debuffs into a 10% Challenge Boost for herself instead",
+      "description": "Scootaloo speeds past the competition! She grants herself complete immunity from all Challenge Debuffs for the episode. She absorbs all blocked debuffs, converting each into a 20% Challenge Boost for herself AND reflecting a 10% Debuff back onto the original attacker(s)!",
       "activation": "Challenge Area",
       "useTiming": "Before Challenge Begins",
       "uses": 5,
@@ -762,7 +763,7 @@
     },
     "passive": {
       "name": "Wing Flutter",
-      "description": "Every vote cast against Scootaloo has a 20% chance of blowing away and disappearing at the ceremony."
+      "description": "Scootaloo flutters her wings frantically to blow away incoming danger! Every vote cast against Scootaloo at an Elimination Ceremony has a 35% chance to blow away and disappear! If any vote blows away, Scootaloo gains a permanent 10% Challenge Boost for the next round"
     },
     "seasons": [
       {
@@ -989,7 +990,7 @@
     "name": "Apple Parton",
     "shortName": "Apple Parton",
     "image": "assets/apple-parton.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#2ed1be",
     "class": "Vote Control",
     "active": {
@@ -1008,7 +1009,7 @@
       {
         "season": 3,
         "player": "Sofia",
-        "placement": "Still In"
+        "placement": "23rd"
       }
     ]
   },
@@ -1393,7 +1394,7 @@
     "name": "Bulk Biceps",
     "shortName": "Bulk Biceps",
     "image": "assets/bulk-biceps.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#ffffff",
     "class": "Defense",
     "active": {
@@ -1412,7 +1413,7 @@
       {
         "season": 3,
         "player": "Petra",
-        "placement": "Still In"
+        "placement": "22nd"
       }
     ]
   },
