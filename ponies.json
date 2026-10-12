@@ -1047,7 +1047,7 @@
     "name": "Braeburn",
     "shortName": "Braeburn",
     "image": "assets/braeburn.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#8a630f",
     "class": "Challenge Attack",
     "active": {
@@ -1067,7 +1067,7 @@
       {
         "season": 3,
         "player": "Monty",
-        "placement": "Still In"
+        "placement": "21st"
       }
     ]
   },
