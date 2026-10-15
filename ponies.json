@@ -308,7 +308,7 @@
     "name": "Flutterbat",
     "shortName": "Flutterbat",
     "image": "assets/flutterbat.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#ebf0a8",
     "class": "Curser",
     "active": {
@@ -327,7 +327,7 @@
       {
         "season": 3,
         "player": "Badger",
-        "placement": "Still In"
+        "placement": "19th"
       }
     ]
   },
