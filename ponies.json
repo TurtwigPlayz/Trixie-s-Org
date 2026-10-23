@@ -1474,5 +1474,28 @@
         "placement": "Still In"
       }
     ]
+  },
+  {
+    "id": "alicorn-big-macintosh",
+    "name": "Alicorn Big Macintosh",
+    "shortName": "Alicorn Big Mac",
+    "image": "assets/alicorn-big-macintosh.png",
+    "status": "Future Season",
+    "glow": "#a81f41",
+    "class": "Advantage Collector/ Curser",
+    "active": {
+      "name": "Explosive Apple Drop",
+      "description": "Alicorn Big Mac launches an oversized, magically charged apple at a targeted contestant! The apple remains attached to the player for 3 episodes before detonating at that episodes Elimination Ceremony (ex thrown in Ep 4, explodes in Ep 7), automatically inflicting 3 Penalty Votes against them!",
+      "activation": "Private Confessional",
+      "useTiming": "Before Voting Begins",
+      "uses": 3,
+      "reload": 4,
+      "extra": "The targeted player is notified when the apple is attached multiple apples can detonate in the same ceremony if placed on different rounds"
+    },
+    "passive": {
+      "name": "Royal Decoy & Intuition",
+      "description": "Alicorn Big Mac’s royal magic grants him total awareness of hidden treasures around the island! Alicorn Big Mac receives a private notification the moment the Immunity Idol reaction is hidden in the game (reveals that it was hidden, but not its exact location) Whenever an Idol is hidden, Alicorn Big Mac can hide 3 Fake Idols across the board if another contestant finds one of his Fake Idols, they are hit with a massive 70% Challenge Debuff on the very next challenge!"
+    },
+    "seasons": []
   }
 ]
