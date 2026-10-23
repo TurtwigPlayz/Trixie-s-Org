@@ -1497,5 +1497,27 @@
       "description": "Alicorn Big Mac’s royal magic grants him total awareness of hidden treasures around the island! Alicorn Big Mac receives a private notification the moment the Immunity Idol reaction is hidden in the game (reveals that it was hidden, but not its exact location) Whenever an Idol is hidden, Alicorn Big Mac can hide 3 Fake Idols across the board if another contestant finds one of his Fake Idols, they are hit with a massive 70% Challenge Debuff on the very next challenge!"
     },
     "seasons": []
+  },
+  {
+    "id": "sunset-shimmer",
+    "name": "Sunset Shimmer",
+    "shortName": "Sunset Shimmer",
+    "image": "assets/sunset-shimmer.png",
+    "status": "Future Season",
+    "glow": "#ad052f",
+    "class": "Info Seeker / Vote Defense",
+    "active": {
+      "name": "Mind-Touch Sight",
+      "description": "Sunset Shimmer expands her magic across the entire cast! She gains total private vision of who every single contestant is casting their vote for at the Elimination Ceremony!",
+      "activation": "Private Confessional",
+      "useTiming": "Before Elimination Ceremony",
+      "uses": 3,
+      "reload": 4
+    },
+    "passive": {
+      "name": "Empathetical Second Chance",
+      "description": "Sunset Shimmer’s past mistakes have forged an unbreakable resolve! The first time Sunset Shimmer is voted out or receives majority votes at an Elimination Ceremony, her magic flares automatically reducing her total received votes by 2!\n\nExtra : Triggers automatically once per season."
+    },
+    "seasons": []
   }
 ]
