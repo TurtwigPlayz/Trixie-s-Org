@@ -398,7 +398,7 @@
     "class": "Info Seeker",
     "active": {
       "name": "Griffon Intimidation",
-      "description": "Gilda scares off potential threats with her aggressive attitude! Before voting begins, Gilda can intimidate one pony, forcing them to have their vote publicly shown to everyone in the ceremony channel for before anyone else casts their vote! That pony wont be able to change their vote afterwards!",
+      "description": "To Survive the Purge, Ping Trixie in your conf with the phrase \"I beat Trixie in a Magic Duel\"",
       "activation": "None",
       "useTiming": "Before Voting Begins",
       "uses": 5,
