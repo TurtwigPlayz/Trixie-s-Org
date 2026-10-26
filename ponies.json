@@ -1422,7 +1422,7 @@
     "name": "The Mane-iac",
     "shortName": "The Mane-iac",
     "image": "assets/the-mane-iac.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#6e16c5",
     "class": "Curser / Challenge Attack",
     "active": {
@@ -1442,7 +1442,7 @@
       {
         "season": 3,
         "player": "Choerry",
-        "placement": "Still In"
+        "placement": "15th"
       }
     ]
   },
