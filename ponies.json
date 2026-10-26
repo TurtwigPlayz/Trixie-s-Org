@@ -1249,7 +1249,7 @@
     "name": "Daring Do",
     "shortName": "Daring Do",
     "image": "assets/daring-do.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#69b72a",
     "class": "Advantage Collector",
     "active": {
@@ -1269,7 +1269,7 @@
       {
         "season": 3,
         "player": "Ash",
-        "placement": "16th"
+        "placement": "17th"
       }
     ]
   },
