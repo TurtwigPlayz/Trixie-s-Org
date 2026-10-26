@@ -1191,7 +1191,7 @@
     "name": "Soarin",
     "shortName": "Soarin",
     "image": "assets/soarin.png",
-    "status": "Eliminated",
+    "status": "Active",
     "glow": "#2f69ee",
     "class": "Comebacker / Challenge Attack",
     "active": {
@@ -1211,7 +1211,7 @@
       {
         "season": 3,
         "player": "Turt",
-        "placement": "19th"
+        "placement": "Still In"
       }
     ]
   },
