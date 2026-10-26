@@ -1220,7 +1220,7 @@
     "name": "Fleetfoot",
     "shortName": "Fleetfoot",
     "image": "assets/fleetfoot.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#94f8ff",
     "class": "Challenge Attack",
     "active": {
@@ -1240,7 +1240,7 @@
       {
         "season": 3,
         "player": "Spectra",
-        "placement": "Still In"
+        "placement": "16th"
       }
     ]
   },
