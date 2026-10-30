@@ -1018,7 +1018,7 @@
     "name": "Apple Rose",
     "shortName": "Apple Rose",
     "image": "assets/apple-rose.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#F9E6F6",
     "class": "Anti-Elimination / Curser",
     "active": {
@@ -1038,7 +1038,7 @@
       {
         "season": 3,
         "player": "Classy",
-        "placement": "Still In"
+        "placement": "13th"
       }
     ]
   },
