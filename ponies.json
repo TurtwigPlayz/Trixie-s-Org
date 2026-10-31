@@ -1076,7 +1076,7 @@
     "name": "Flim",
     "shortName": "Flim",
     "image": "assets/flim.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#e92539",
     "class": "Challenge Attack / Level Booster",
     "active": {
@@ -1096,7 +1096,7 @@
       {
         "season": 3,
         "player": "Ryan",
-        "placement": "Still In"
+        "placement": "11th"
       }
     ]
   },
