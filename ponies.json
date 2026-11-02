@@ -482,7 +482,7 @@
     "name": "Babs Seed",
     "shortName": "Babs",
     "image": "assets/babs-seed.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#e53e57",
     "class": "All-Rounder",
     "active": {
@@ -501,7 +501,7 @@
       {
         "season": 3,
         "player": "Celeste",
-        "placement": "Still In"
+        "placement": "10th"
       }
     ]
   },
