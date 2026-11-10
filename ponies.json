@@ -1162,7 +1162,7 @@
     "name": "Spitfire",
     "shortName": "Spitfire",
     "image": "assets/spitfire.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#fbff1f",
     "class": "Challenge Attack",
     "active": {
