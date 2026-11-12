@@ -170,7 +170,7 @@
     "name": "Rarity",
     "shortName": "Rarity",
     "image": "assets/rarity.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#3c0391",
     "class": "Challenge Attack / Vote Defence",
     "active": {
@@ -199,7 +199,7 @@
       {
         "season": 3,
         "player": "Diora",
-        "placement": "Still In"
+        "placement": "7th"
       }
     ]
   },
