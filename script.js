@@ -233,31 +233,73 @@ function renderLeaderboard() {
 
       if (!completedRuns.length) return null;
 
-      const average = completedRuns.reduce((sum, run) => sum + run.value, 0) / completedRuns.length;
-      const bestRun = completedRuns.reduce((best, run) => run.value < best.value ? run : best);
+      const average =
+        completedRuns.reduce((sum, run) => sum + run.value, 0) /
+        completedRuns.length;
 
-      return { pony, completedRuns, average, best: bestRun.value, bestPlacement: bestRun.placement };
+      const bestRun = completedRuns.reduce((best, run) =>
+        run.value < best.value ? run : best
+      );
+
+      return {
+        pony,
+        completedRuns,
+        average,
+        best: bestRun.value,
+        bestPlacement: bestRun.placement
+      };
     })
     .filter(Boolean)
-    .sort((a, b) => a.average - b.average || a.best - b.best || a.pony.name.localeCompare(b.pony.name));
+    .sort(
+      (a, b) =>
+        a.average - b.average ||
+        a.best - b.best ||
+        a.pony.name.localeCompare(b.pony.name)
+    );
 
-  leaderboardBody.innerHTML = rankings.map((entry, index) => {
-    const image = safeAssetPath(entry.pony.image);
-    return `
-      <tr>
-        <td><span class="rank-badge">#${index + 1}</span></td>
-        <td>
-          <div class="pony-table-cell">
-            ${image ? `<img src="${escapeHTML(image)}" alt="" />` : ""}
-            <span>${escapeHTML(entry.pony.shortName)}</span>
-          </div>
-        </td>
-        <td>${entry.completedRuns.length}</td>
-        <td><strong>${formatAverage(entry.average)}</strong></td>
-        <td>${escapeHTML(entry.bestPlacement)}</td>
-      </tr>
-    `;
-  }).join("");
+  let currentRank = 0;
+  let previousAverage = null;
+
+  leaderboardBody.innerHTML = rankings
+    .map(entry => {
+      if (
+        previousAverage === null ||
+        Math.abs(entry.average - previousAverage) > 0.000001
+      ) {
+        currentRank++;
+        previousAverage = entry.average;
+      }
+
+      const image = safeAssetPath(entry.pony.image);
+
+      return `
+        <tr>
+          <td>
+            <span class="rank-badge">#${currentRank}</span>
+          </td>
+
+          <td>
+            <div class="pony-table-cell">
+              ${
+                image
+                  ? `<img src="${escapeHTML(image)}" alt="" />`
+                  : ""
+              }
+              <span>${escapeHTML(entry.pony.shortName)}</span>
+            </div>
+          </td>
+
+          <td>${entry.completedRuns.length}</td>
+
+          <td>
+            <strong>${formatAverage(entry.average)}</strong>
+          </td>
+
+          <td>${escapeHTML(entry.bestPlacement)}</td>
+        </tr>
+      `;
+    })
+    .join("");
 
   updateLeaderboardScroll();
 }
