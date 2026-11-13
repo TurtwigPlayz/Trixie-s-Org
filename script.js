@@ -257,16 +257,18 @@ function renderLeaderboard() {
         a.pony.name.localeCompare(b.pony.name)
     );
 
-  let currentRank = 0;
   let previousAverage = null;
+  let currentRank = 0;
 
   leaderboardBody.innerHTML = rankings
-    .map(entry => {
+    .map((entry, index) => {
+      // Traditional competition ranking:
+      // 1, 1, 3, 4, 5, 5, 7...
       if (
         previousAverage === null ||
         Math.abs(entry.average - previousAverage) > 0.000001
       ) {
-        currentRank++;
+        currentRank = index + 1;
         previousAverage = entry.average;
       }
 
