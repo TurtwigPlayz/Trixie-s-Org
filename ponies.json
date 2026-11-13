@@ -208,7 +208,7 @@
     "name": "Apple Bloom",
     "shortName": "Apple Bloom",
     "image": "assets/apple-bloom.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#db1446",
     "class": "Challenge Attack, Vote Defense",
     "active": {
@@ -237,7 +237,7 @@
       {
         "season": 3,
         "player": "Iceni",
-        "placement": "Still In"
+        "placement": "6th"
       }
     ]
   },
