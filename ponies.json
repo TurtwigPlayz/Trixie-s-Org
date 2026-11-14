@@ -103,7 +103,7 @@
     "name": "Cheerilee",
     "shortName": "Cheerilee",
     "image": "assets/Cheerilee.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "rgba(128, 31, 105, 0.82)",
     "class": "Curser",
     "active": {
@@ -127,7 +127,7 @@
       {
         "season": 3,
         "player": "Dawny",
-        "placement": "Still In"
+        "placement": "5th"
       }
     ]
   },
