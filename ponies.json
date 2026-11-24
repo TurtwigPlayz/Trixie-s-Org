@@ -845,7 +845,7 @@
     "name": "Princess Luna",
     "shortName": "Princess Luna",
     "image": "assets/princess-luna.webp",
-    "status": "Not In Season",
+    "status": "Future Season",
     "glow": "#001047",
     "class": "Info Seeker / Sub-Immunity",
     "active": {
