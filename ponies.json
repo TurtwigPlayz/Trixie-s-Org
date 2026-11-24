@@ -103,7 +103,7 @@
     "name": "Cheerilee",
     "shortName": "Cheerilee",
     "image": "assets/Cheerilee.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "rgba(128, 31, 105, 0.82)",
     "class": "Curser",
     "active": {
