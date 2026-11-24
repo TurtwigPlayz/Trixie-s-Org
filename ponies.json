@@ -246,7 +246,7 @@
     "name": "Discord",
     "shortName": "Discord",
     "image": "assets/discord.webp",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#714114",
     "class": "Curser",
     "active": {
