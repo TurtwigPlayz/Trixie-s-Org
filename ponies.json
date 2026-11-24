@@ -599,7 +599,7 @@
     "name": "Cheese Sandwich",
     "shortName": "Cheese Sandwich",
     "image": "assets/cheese-sandwich.webp",
-    "status": "Active",
+    "status": "Not In Season",
     "glow": "#faad42",
     "class": "All-Rounder",
     "active": {
@@ -618,7 +618,7 @@
       {
         "season": 3,
         "player": "Sock",
-        "placement": "Still In"
+        "placement": "1st"
       }
     ]
   },
