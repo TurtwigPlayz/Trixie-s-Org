@@ -1587,5 +1587,28 @@
       "description": "Maud Pie has a surprisingly good sense for danger! Whenever Maud Pie receives 3 or more votes at an Elimination Ceremony and survives, Boulder reveals the identity of 1 contestant who voted against her and every time Maud Pie survives a ceremony where she received 3 or more votes, she permanently gains a 5% Challenge Boost (stacking up to a maximum of 20%) Whenever Pinkie Pie is targeted by a challenge debuff, Maud Pie automatically absorbs 50% of it as free Rock Layers even without activating her active or Maud gains an immediate 10% permanent Challenge Boost if Pinkie gets eliminated.\n\nExtra : Maud Sense triggers automatically after vote tallies are finalized at the ceremony."
     },
     "seasons": []
+  },
+  {
+    "id": "lyra-heartstrings",
+    "name": "Lyra Heartstrings",
+    "shortName": "Lyra Heartstrings",
+    "image": "assets/lyra-heartstrings.png",
+    "status": "Future Season",
+    "glow": "#66f5e4",
+    "class": "Curser / Support",
+    "active": {
+      "name": "Flip the Script",
+      "description": "Lyra Heartstrings strums a discordant chord on her lyre, inverting the rhythm of a contestantms entire kit! Lyra selects 1 contestant to target for the entire episode reversing the effects of both their Active and Passive abilities (ex, turning Challenge Boosts into Challenge Debuffs, Vote Shields into Extra Penalty Votes, or healing/cleansing effects into damage/debuffs) Because certain abilities cannot be cleanly inverted, Lyra is privately shown the exact inverted effect of her targets kit by the host before confirming her activation! If the targets kit cannot be inverted, Lyra may pick a different target without wasting a use.",
+      "activation": "Private Confessional",
+      "useTiming": "Start of Episode / Before Challenge",
+      "uses": 3,
+      "reload": 4,
+      "extra": "Can be used offensively to sabotage an opponentt power play, or creatively on an ally to flip a negative drawback into a positive bonus!"
+    },
+    "passive": {
+      "name": "Lyre’s Loyalty",
+      "description": "Lyra Heartstrings whenever Bon Bon activates Secret Identity Switch, Lyra gains a complementary boost +20% Challenge Boost when Bon Bon chooses Candy Maker, or 1 Vote Shield when Bon Bon chooses Secret Agent. If Bon Bon is eliminated before Lyra, Lyra gains a permanent 25% Challenge Boost and recovers 1 Use of “Flip the Scirpt” active ability!\n\nExtra : Lyra’s own passive cannot be inverted by mirror effects"
+    },
+    "seasons": []
   }
 ]
