@@ -1018,7 +1018,7 @@
     "name": "Apple Rose",
     "shortName": "Apple Rose",
     "image": "assets/apple-rose.webp",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#F9E6F6",
     "class": "Anti-Elimination / Curser",
     "active": {
