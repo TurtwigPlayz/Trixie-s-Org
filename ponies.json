@@ -990,7 +990,7 @@
     "name": "Apple Parton",
     "shortName": "Apple Parton",
     "image": "assets/apple-parton.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#2ed1be",
     "class": "Vote Control",
     "active": {
