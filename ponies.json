@@ -1249,7 +1249,7 @@
     "name": "Daring Do",
     "shortName": "Daring Do",
     "image": "assets/daring-do.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#69b72a",
     "class": "Advantage Collector",
     "active": {
