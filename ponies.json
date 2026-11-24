@@ -538,7 +538,7 @@
     "name": "Applejack",
     "shortName": "Applejack",
     "image": "assets/applejack.webp",
-    "status": "Not In Season",
+    "status": "Future Season",
     "glow": "#f7a659",
     "class": "Curser / Vote Defense",
     "active": {
