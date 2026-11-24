@@ -1163,7 +1163,7 @@
     "name": "Spitfire",
     "shortName": "Spitfire",
     "image": "assets/spitfire.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#fbff1f",
     "class": "Challenge Attack",
     "active": {
