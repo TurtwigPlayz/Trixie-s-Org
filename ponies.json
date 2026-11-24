@@ -1220,7 +1220,7 @@
     "name": "Fleetfoot",
     "shortName": "Fleetfoot",
     "image": "assets/fleetfoot.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#94f8ff",
     "class": "Challenge Attack",
     "active": {
