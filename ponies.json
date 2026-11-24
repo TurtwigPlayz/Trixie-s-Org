@@ -1520,5 +1520,27 @@
       "description": "Sunset Shimmer’s past mistakes have forged an unbreakable resolve! The first time Sunset Shimmer is voted out or receives majority votes at an Elimination Ceremony, her magic flares automatically reducing her total received votes by 2!\n\nExtra : Triggers automatically once per season."
     },
     "seasons": []
+  },
+  {
+    "id": "bon-bon-sweetie-drops",
+    "name": "Bon Bon / Sweetie Drops",
+    "shortName": "Bon Bon",
+    "image": "assets/bon-bon-sweetie-drops.png",
+    "status": "Future Season",
+    "glow": "#fd6de5",
+    "class": "Challenge Booster",
+    "active": {
+      "name": "Secret Identity Switch",
+      "description": "At the start of each episode, Bon Bon chooses which identity to assume for that round :\n• Candy Maker :\nGrants Bon Bon a massive +100% Challenge Boost for the challenge, but she receives double votes cast against her at that episode’s Elimination Ceremony!\n• Secret Agent :\nBon Bon infiltrates a random alliance (determined by a host wheel spin) Upon successfully breaking in, she gains a Vote Duplicator for that episode’s Elimination Ceremony!\nExtra : Must be chosen in the Private Confessional at the start of the episode if no choice is made in time, her form is chosen randomly via a wheel spin!",
+      "activation": "Private Confessional",
+      "useTiming": "Start of Episode",
+      "uses": 99,
+      "reload": 0
+    },
+    "passive": {
+      "name": "S.M.I.L.E. Operative Bond",
+      "description": "If Lyra Heartstrings is eliminated, Bon Bon automatically earns Immunity for the next 3 episodes!\nMerge :\nWhenever Lyra Heartstrings wins individual Immunity, Bon Bon automatically wins Immunity alongside her for that round!\nBFF Synergy :\nWhile Lyra Heartstrings is still in the game, Bon Bon receives a constant +15% Challenge Boost if Lyra Heartstrings gets eliminated, Bon Bon earns a permanent 30% Challenge Boost for the remainder of the season!\n\nExtra : Immunity gained from Lyra’s elimination or merge win bypasses standard immunity limits and protects Bon Bon from all votes at those ceremonies"
+    },
+    "seasons": []
   }
 ]
