@@ -1134,7 +1134,7 @@
     "name": "Trenderhoof",
     "shortName": "Trenderhoof",
     "image": "assets/tenderhoof.webp",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#c18606",
     "class": "Vote Modifier",
     "active": {
