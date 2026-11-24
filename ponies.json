@@ -1564,5 +1564,28 @@
       "description": "Vinyl Scratch pumps up the atmosphere, managing the Music Boosted 🎶 Meter for herself and the cast!\n • Music Boosted 🎶 Status :\nFor every 1 🎶 on their meter, a player gains a +10% Challenge Boost. At 3 🎶, they become fully Music Boosted 🎶 gaining +35% Challenge Boost and total immunity to vote reading  abilities! Or honesty necklaces! Stays for one episode the meter goes back to 0\n• Harmonic Resonance :\nAll song based ponies (ex, :VinylScratch:, :OctaviaMelody:, :PinkiePie:, :LyraHeartstrings:, :AppleParton:, :SweetieBelle:) permanently maintain max Music Boosted 🎶 status for the entire season!\n• Bass Synergies :\nWhenever Vinyl Scratch or Octavia Melody targets a non song pony with a beneficial effect, that pony instantly receives +1 🎶 on their meter!\n• Acoustic Requiem :\nIf Octavia Melody gets eliminated, Vinyl Scratch goes into overdrive, retaining max Music Boosted 🎶 status while earning a permanent 50% Challenge Boost and 1 Vote Shield for the next 2 Elimination Ceremonies!\nExtra : Non-song ponies lose 1 🎶 on their meter if they don’t participate in a challenge"
     },
     "seasons": []
+  },
+  {
+    "id": "maud-pie",
+    "name": "Maud Pie",
+    "shortName": "Maud Pie",
+    "image": "assets/maud-pie.webp",
+    "status": "Future Season",
+    "glow": "#684c9e",
+    "class": "Challenge Defense / Support",
+    "active": {
+      "name": "Rock Collector",
+      "description": "Maud Pie absorbs the pressure of the competition, turning every attack into another rock for her collection! Before the challenge begins Maud can absorb all Challenge Debuffs targeting other contestants, redirecting them to herself\n• Rock Layers Conversion :\nRather than suffering their effects, Maud absorbs redirected debuffs, converting them into Rock Layers equal to the total debuff percentage absorbed (ex, a 30% debuff and a 20% debuff combine to 50%). During that same episode, Maud can spend her accumulated Rock Layers on the following effects (each effect can only be bought once per episode) :\n• 10% Absorbed (Pebble Toss) : Inflict a 10% Challenge Debuff on a contestant of her choice.\n• 25% Absorbed (Stone Shield) : Nullify 2 votes cast against Maud or an ally at the upcoming Elimination Ceremony.\n• 50% Absorbed (Boulder Crush) : Inflict a 50% Challenge Debuff on a contestant of her choice.\n• 100% Absorbed (Avalanche) : Grant Maud or an ally complete Immunity at the upcoming Elimination Ceremony.",
+      "activation": "Private Confessional",
+      "useTiming": "Before Challenge",
+      "uses": 4,
+      "reload": 3,
+      "extra": "All accumulated percentages expire at the end of the episode and cannot be carried over to future rounds!"
+    },
+    "passive": {
+      "name": "Maud Sense",
+      "description": "Maud Pie has a surprisingly good sense for danger! Whenever Maud Pie receives 3 or more votes at an Elimination Ceremony and survives, Boulder reveals the identity of 1 contestant who voted against her and every time Maud Pie survives a ceremony where she received 3 or more votes, she permanently gains a 5% Challenge Boost (stacking up to a maximum of 20%) Whenever Pinkie Pie is targeted by a challenge debuff, Maud Pie automatically absorbs 50% of it as free Rock Layers even without activating her active or Maud gains an immediate 10% permanent Challenge Boost if Pinkie gets eliminated.\n\nExtra : Maud Sense triggers automatically after vote tallies are finalized at the ceremony."
+    },
+    "seasons": []
   }
 ]
