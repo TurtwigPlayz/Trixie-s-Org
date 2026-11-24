@@ -1278,7 +1278,7 @@
     "name": "Dr. Caballeron",
     "shortName": "Dr. Caballeron",
     "image": "assets/dr-caballeron.webp",
-    "status": "Active",
+    "status": "Not In Season",
     "glow": "#756e5c",
     "class": "Curser/Advantage Collector",
     "active": {
@@ -1298,7 +1298,7 @@
       {
         "season": 3,
         "player": "Goldenz",
-        "placement": "Still In"
+        "placement": "3rd"
       }
     ]
   },
