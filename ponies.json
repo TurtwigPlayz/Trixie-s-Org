@@ -1105,7 +1105,7 @@
     "name": "Flam",
     "shortName": "Flam",
     "image": "assets/flam.png",
-    "status": "Active",
+    "status": "Not In Season",
     "glow": "#e92539",
     "class": "Challenge Attack / Level Booster",
     "active": {
@@ -1124,7 +1124,7 @@
       {
         "season": 3,
         "player": "Space",
-        "placement": "Still In"
+        "placement": "2nd"
       }
     ]
   },
