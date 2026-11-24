@@ -1047,7 +1047,7 @@
     "name": "Braeburn",
     "shortName": "Braeburn",
     "image": "assets/braeburn.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#8a630f",
     "class": "Challenge Attack",
     "active": {
