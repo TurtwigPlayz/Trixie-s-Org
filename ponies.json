@@ -816,7 +816,7 @@
     "name": "Diamond Tiara",
     "shortName": "Diamond Tiara",
     "image": "assets/diamond-tiara.png",
-    "status": "Not In Season",
+    "status": "Future Season",
     "glow": "#e6a7ff",
     "class": "Curser / Advantage Seeker",
     "active": {
