@@ -1076,7 +1076,7 @@
     "name": "Flim",
     "shortName": "Flim",
     "image": "assets/flim.png",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#e92539",
     "class": "Challenge Attack / Level Booster",
     "active": {
