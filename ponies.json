@@ -1542,5 +1542,27 @@
       "description": "If Lyra Heartstrings is eliminated, Bon Bon automatically earns Immunity for the next 3 episodes!\nMerge :\nWhenever Lyra Heartstrings wins individual Immunity, Bon Bon automatically wins Immunity alongside her for that round!\nBFF Synergy :\nWhile Lyra Heartstrings is still in the game, Bon Bon receives a constant +15% Challenge Boost if Lyra Heartstrings gets eliminated, Bon Bon earns a permanent 30% Challenge Boost for the remainder of the season!\n\nExtra : Immunity gained from Lyra’s elimination or merge win bypasses standard immunity limits and protects Bon Bon from all votes at those ceremonies"
     },
     "seasons": []
+  },
+  {
+    "id": "vinyl-scratch",
+    "name": "Vinyl Scratch",
+    "shortName": "Vinyl Scratch",
+    "image": "assets/vinyl-scratch.webp",
+    "status": "Future Season",
+    "glow": "#152bcb",
+    "class": "Challenge Attack / Support",
+    "active": {
+      "name": "VIP Party Blast",
+      "description": "Vinyl Scratch sets up a huge party! She forces 2 contestants of her choice to join VC and listen to songs of her choice for the rest of the challenge. If either contestant exits VC early, they are instantly disqualified from the challenge and receive +1 extra vote against them at the next Elimination Ceremony!",
+      "activation": "Anywhere",
+      "useTiming": "Before Challenge",
+      "uses": 5,
+      "reload": 2
+    },
+    "passive": {
+      "name": "DJ-PON 3",
+      "description": "Vinyl Scratch pumps up the atmosphere, managing the Music Boosted 🎶 Meter for herself and the cast!\n • Music Boosted 🎶 Status :\nFor every 1 🎶 on their meter, a player gains a +10% Challenge Boost. At 3 🎶, they become fully Music Boosted 🎶 gaining +35% Challenge Boost and total immunity to vote reading  abilities! Or honesty necklaces! Stays for one episode the meter goes back to 0\n• Harmonic Resonance :\nAll song based ponies (ex, :VinylScratch:, :OctaviaMelody:, :PinkiePie:, :LyraHeartstrings:, :AppleParton:, :SweetieBelle:) permanently maintain max Music Boosted 🎶 status for the entire season!\n• Bass Synergies :\nWhenever Vinyl Scratch or Octavia Melody targets a non song pony with a beneficial effect, that pony instantly receives +1 🎶 on their meter!\n• Acoustic Requiem :\nIf Octavia Melody gets eliminated, Vinyl Scratch goes into overdrive, retaining max Music Boosted 🎶 status while earning a permanent 50% Challenge Boost and 1 Vote Shield for the next 2 Elimination Ceremonies!\nExtra : Non-song ponies lose 1 🎶 on their meter if they don’t participate in a challenge"
+    },
+    "seasons": []
   }
 ]
