@@ -751,20 +751,20 @@
     "name": "Scootaloo",
     "shortName": "Scootaloo",
     "image": "assets/scootaloo.png",
-    "status": "Not In Season",
+    "status": "Future Season",
     "glow": "#ff8648",
     "class": "Challenge Booster/Vote Defense",
     "active": {
       "name": "Scooter Dash",
-      "description": "Scootaloo speeds past the competition! She grants herself complete immunity from all Challenge Debuffs for the episode. She absorbs all blocked debuffs, converting each into a 20% Challenge Boost for herself AND reflecting a 10% Debuff back onto the original attacker(s)!",
+      "description": "Scootaloo revs her scooter to shift the pace of the race! Depending on the stage of the game, Scooter Dash shifts gears :\n• Pre-Merge (Team Rally) :\nScootaloo can choose to either boost her entire team's challenge score by +30%, OR inflict a -30% Challenge Debuff on the opposing team!\n• Merge (Solo Breakaway) :\nScootaloo speeds up and gains a +45% Challenge Boost for herself only! If she places in the Top 3 of the challenge, she can increase the active cooldown (Reload) of 1 contestant's Active Ability by 2 episodes!",
       "activation": "Challenge Area",
-      "useTiming": "Before Challenge Begins",
+      "useTiming": "Anytime During Challenge",
       "uses": 5,
       "reload": 3
     },
     "passive": {
       "name": "Wing Flutter",
-      "description": "Scootaloo flutters her wings frantically to blow away incoming danger! Every vote cast against Scootaloo at an Elimination Ceremony has a 35% chance to blow away and disappear! If any vote blows away, Scootaloo gains a permanent 10% Challenge Boost for the next round"
+      "description": "Scootaloo flutters her wings frantically to blow away incoming danger! Every vote cast against Scootaloo at an Elimination Ceremony has a 35% chance to blow away and disappear! If any vote blows away, ALSO if an ex-teammate tried to vote for her in merge their chances of their vote being nullified is 50%. Scootaloo gains a permanent +10% Challenge Boost (stacking up to +30%)\n\nExtra : Votes that blow away are completely nullified and do not count toward her total"
     },
     "seasons": [
       {
