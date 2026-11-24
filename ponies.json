@@ -1452,7 +1452,7 @@
     "name": "King Sombra",
     "shortName": "King Sombra",
     "image": "assets/king-sombra.webp",
-    "status": "Eliminated",
+    "status": "Not In Season",
     "glow": "#ab070f",
     "class": "Curser",
     "active": {
