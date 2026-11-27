@@ -1743,7 +1743,7 @@
     "name": "Derpy Hooves",
     "shortName": "Derpy Hooves",
     "image": "assets/derpy-hooves.webp",
-    "status": "Active",
+    "status": "Future Season",
     "glow": "#e4f372",
     "class": "Game Modifier",
     "active": {
@@ -1758,13 +1758,7 @@
       "name": "I Just Don't Know What Went Wrong!",
       "description": "Derpy Hooves permanently has a -30% Challenge Debuff due to her clumsiness whenever Derpy finishes in the bottom 3 of a challenge, she spins the advantage wheel for her current game stage/level. If Derpy finishes dead last, she also reduces Oops, Wrong Button!’s Reload by -1 episode.\nExtra : Derpy must actually participate/attempt the challenge to trigger her passive effects"
     },
-    "seasons": [
-      {
-        "season": 4,
-        "player": "Sophia",
-        "placement": "Still In"
-      }
-    ]
+    "seasons": []
   },
   {
     "id": "suri-polomare",
