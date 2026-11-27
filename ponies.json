@@ -1608,7 +1608,13 @@
       "name": "Maud Sense",
       "description": "Maud Pie has a surprisingly good sense for danger! Whenever Maud Pie receives 3 or more votes at an Elimination Ceremony and survives, Boulder reveals the identity of 1 contestant who voted against her and every time Maud Pie survives a ceremony where she received 3 or more votes, she permanently gains a 5% Challenge Boost (stacking up to a maximum of 20%) Whenever Pinkie Pie is targeted by a challenge debuff, Maud Pie automatically absorbs 50% of it as free Rock Layers even without activating her active or Maud gains an immediate 10% permanent Challenge Boost if Pinkie gets eliminated.\n\nExtra : Maud Sense triggers automatically after vote tallies are finalized at the ceremony."
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 4,
+        "player": "Explosivo",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "lyra-heartstrings",
