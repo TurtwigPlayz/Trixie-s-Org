@@ -751,7 +751,7 @@
     "name": "Scootaloo",
     "shortName": "Scootaloo",
     "image": "assets/scootaloo.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#ff8648",
     "class": "Challenge Booster/Vote Defense",
     "active": {
@@ -776,6 +776,11 @@
         "season": 2,
         "player": "Raven",
         "placement": "11th"
+      },
+      {
+        "season": 4,
+        "player": "Iceni",
+        "placement": "Still In"
       }
     ]
   },
