@@ -1699,5 +1699,27 @@
       "description": "Whoever places over Suri Polomare in the challenge, she gains a +10% boost but whoever places below her she’ll gain a +5% from each. If a contestant whose challenge boost or ability Suri copied/stole is voted out at the next Elimination Ceremony, Suri starts the following episode with 15% Challenge Boost"
     },
     "seasons": []
+  },
+  {
+    "id": "cranky-doodle",
+    "name": "Cranky Doodle",
+    "shortName": "Cranky Doodle",
+    "image": "assets/cranky-doodle.webp",
+    "status": "Future Season",
+    "glow": "#8c644a",
+    "class": "Vote Defense / Info Seeker",
+    "active": {
+      "name": "Tour around the World",
+      "description": "Cranky Doodle gains experience over the season, when he uses this ability, he gains x vote shields, equal to the amount of MVPS he has won throughout the season!",
+      "activation": "Private Confessional",
+      "useTiming": "During Voting Phase",
+      "uses": 3,
+      "reload": 2
+    },
+    "passive": {
+      "name": "Our Memories",
+      "description": "With his cherished memories, Cranky Doodle is immediately notified if anyone in an alliance with him votes for him! Cranky also cannot cast a vote against Matilda, and whenever Matilda donates score to him or supports him in a Comeback Challenge, Cranky immediately converts 10% of his donated/boosted score into 1 Extra Vote for the upcoming ceremony (if eligible)\nExtra: The alliance must have been made before that episode."
+    },
+    "seasons": []
   }
 ]
