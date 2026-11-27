@@ -1531,7 +1531,7 @@
     "name": "Bon Bon / Sweetie Drops",
     "shortName": "Bon Bon",
     "image": "assets/bon-bon-sweetie-drops.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#fd6de5",
     "class": "Challenge Booster",
     "active": {
@@ -1546,7 +1546,13 @@
       "name": "S.M.I.L.E. Operative Bond",
       "description": "If Lyra Heartstrings is eliminated, Bon Bon automatically earns Immunity for the next 3 episodes!\nMerge :\nWhenever Lyra Heartstrings wins individual Immunity, Bon Bon automatically wins Immunity alongside her for that round!\nBFF Synergy :\nWhile Lyra Heartstrings is still in the game, Bon Bon receives a constant +15% Challenge Boost if Lyra Heartstrings gets eliminated, Bon Bon earns a permanent 30% Challenge Boost for the remainder of the season!\n\nExtra : Immunity gained from Lyra’s elimination or merge win bypasses standard immunity limits and protects Bon Bon from all votes at those ceremonies"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 4,
+        "player": "Dawnny",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "vinyl-scratch",
