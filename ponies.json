@@ -1706,7 +1706,7 @@
     "name": "Suri Polomare",
     "shortName": "Suri Polomare",
     "image": "assets/suri-polomare.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#91dbee",
     "class": "Challenge Booster",
     "active": {
@@ -1721,7 +1721,13 @@
       "name": "Cutthroat Craft",
       "description": "Whoever places over Suri Polomare in the challenge, she gains a +10% boost but whoever places below her she’ll gain a +5% from each. If a contestant whose challenge boost or ability Suri copied/stole is voted out at the next Elimination Ceremony, Suri starts the following episode with 15% Challenge Boost"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 4,
+        "player": "Yul",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "cranky-doodle",
