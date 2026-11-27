@@ -1614,7 +1614,13 @@
       "name": "Lyre’s Loyalty",
       "description": "Lyra Heartstrings whenever Bon Bon activates Secret Identity Switch, Lyra gains a complementary boost +20% Challenge Boost when Bon Bon chooses Candy Maker, or 1 Vote Shield when Bon Bon chooses Secret Agent. If Bon Bon is eliminated before Lyra, Lyra gains a permanent 25% Challenge Boost and recovers 1 Use of “Flip the Scirpt” active ability!\n\nExtra : Lyra’s own passive cannot be inverted by mirror effects"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 4,
+        "player": "Classy",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "octavia-melody",
