@@ -208,7 +208,7 @@
     "name": "Apple Bloom",
     "shortName": "Apple Bloom",
     "image": "assets/apple-bloom.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#db1446",
     "class": "Challenge Attack, Vote Defense",
     "active": {
