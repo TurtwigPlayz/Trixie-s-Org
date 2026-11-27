@@ -1338,7 +1338,7 @@
     "name": "Coco Pommel",
     "shortName": "Coco Pommel",
     "image": "assets/coco-pommel.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#56f0e6",
     "class": "All-Rounder",
     "active": {
@@ -1359,6 +1359,11 @@
         "season": 3,
         "player": "Colette",
         "placement": "25th"
+      },
+      {
+        "season": 4,
+        "player": "Borna",
+        "placement": "Still In"
       }
     ]
   },
