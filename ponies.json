@@ -850,7 +850,7 @@
     "name": "Princess Luna",
     "shortName": "Princess Luna",
     "image": "assets/princess-luna.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#001047",
     "class": "Info Seeker / Sub-Immunity",
     "active": {
@@ -870,6 +870,11 @@
         "season": 1,
         "player": "Justin",
         "placement": "5th"
+      },
+      {
+        "season": 4,
+        "player": "Saka",
+        "placement": "Still In"
       }
     ]
   },
