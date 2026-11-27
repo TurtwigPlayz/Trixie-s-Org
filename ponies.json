@@ -1559,7 +1559,7 @@
     "name": "Vinyl Scratch",
     "shortName": "Vinyl Scratch",
     "image": "assets/vinyl-scratch.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#152bcb",
     "class": "Challenge Attack / Support",
     "active": {
@@ -1574,13 +1574,7 @@
       "name": "DJ-PON 3",
       "description": "Vinyl Scratch pumps up the atmosphere, managing the Music Boosted 🎶 Meter for herself and the cast!\n • Music Boosted 🎶 Status :\nFor every 1 🎶 on their meter, a player gains a +10% Challenge Boost. At 3 🎶, they become fully Music Boosted 🎶 gaining +35% Challenge Boost and total immunity to vote reading  abilities! Or honesty necklaces! Stays for one episode the meter goes back to 0\n• Harmonic Resonance :\nAll song based ponies (ex, :VinylScratch:, :OctaviaMelody:, :PinkiePie:, :LyraHeartstrings:, :AppleParton:, :SweetieBelle:) permanently maintain max Music Boosted 🎶 status for the entire season!\n• Bass Synergies :\nWhenever Vinyl Scratch or Octavia Melody targets a non song pony with a beneficial effect, that pony instantly receives +1 🎶 on their meter!\n• Acoustic Requiem :\nIf Octavia Melody gets eliminated, Vinyl Scratch goes into overdrive, retaining max Music Boosted 🎶 status while earning a permanent 50% Challenge Boost and 1 Vote Shield for the next 2 Elimination Ceremonies!\nExtra : Non-song ponies lose 1 🎶 on their meter if they don’t participate in a challenge"
     },
-    "seasons": [
-      {
-        "season": 4,
-        "player": "Turt",
-        "placement": "Still In"
-      }
-    ]
+    "seasons": []
   },
   {
     "id": "maud-pie",
