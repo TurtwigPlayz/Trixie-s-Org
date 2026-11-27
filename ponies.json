@@ -1527,7 +1527,13 @@
       "name": "Royal Decoy & Intuition",
       "description": "Alicorn Big Mac’s royal magic grants him total awareness of hidden treasures around the island! Alicorn Big Mac receives a private notification the moment the Immunity Idol reaction is hidden in the game (reveals that it was hidden, but not its exact location) Whenever an Idol is hidden, Alicorn Big Mac can hide 3 Fake Idols across the board if another contestant finds one of his Fake Idols, they are hit with a massive 70% Challenge Debuff on the very next challenge!"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 4,
+        "player": "Noa",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "sunset-shimmer",
