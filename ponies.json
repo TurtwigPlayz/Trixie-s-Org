@@ -1514,7 +1514,7 @@
     "name": "Sunset Shimmer",
     "shortName": "Sunset Shimmer",
     "image": "assets/sunset-shimmer.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#ad052f",
     "class": "Info Seeker / Vote Defense",
     "active": {
@@ -1529,7 +1529,13 @@
       "name": "Empathetical Second Chance",
       "description": "Sunset Shimmer’s past mistakes have forged an unbreakable resolve! The first time Sunset Shimmer is voted out or receives majority votes at an Elimination Ceremony, her magic flares automatically reducing her total received votes by 2!\n\nExtra : Triggers automatically once per season."
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 4,
+        "player": "Phantom",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "bon-bon-sweetie-drops",
