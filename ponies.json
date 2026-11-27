@@ -1756,7 +1756,7 @@
     "name": "Cranky Doodle",
     "shortName": "Cranky Doodle",
     "image": "assets/cranky-doodle.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#8c644a",
     "class": "Vote Defense / Info Seeker",
     "active": {
@@ -1771,6 +1771,12 @@
       "name": "Our Memories",
       "description": "With his cherished memories, Cranky Doodle is immediately notified if anyone in an alliance with him votes for him! Cranky also cannot cast a vote against Matilda, and whenever Matilda donates score to him or supports him in a Comeback Challenge, Cranky immediately converts 10% of his donated/boosted score into 1 Extra Vote for the upcoming ceremony (if eligible)\nExtra: The alliance must have been made before that episode."
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 4,
+        "player": "Tsuki",
+        "placement": "Still In"
+      }
+    ]
   }
 ]
