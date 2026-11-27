@@ -370,7 +370,7 @@
     "name": "Trixie Lulamoon",
     "shortName": "Trixie",
     "image": "assets/trixie-lulamoon.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#5b8bd2",
     "class": "All-Rounder",
     "active": {
@@ -390,6 +390,11 @@
         "season": 1,
         "player": "Simon",
         "placement": "4th"
+      },
+      {
+        "season": 4,
+        "player": "Cheese",
+        "placement": "Still In"
       }
     ]
   },
