@@ -1725,7 +1725,7 @@
     "name": "Matilda",
     "shortName": "Matilda",
     "image": "assets/matilda.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#34d3d5",
     "class": "Support",
     "active": {
@@ -1741,7 +1741,13 @@
       "name": "Reunited at Last",
       "description": "• Everlasting Bond :\nMatilda receives a permanent +15% Challenge Boost while Cranky Doodle remains in the competition, though she cannot cast a vote against him at Elimination Ceremonies.\n• Second Chance Support :\nWhenever a Comeback Challenge occurs while Matilda is still in the game, she may choose 1 eliminated contestant to support by competing alongside them adding 15% of Matilda’s challenge performance directly to that contestants score (increasing to 30% if she chooses Cranky Doodle)! If her chosen contestant successfully wins their way back into the game, Matilda receives complete Immunity at the next Elimination Ceremony!"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 4,
+        "player": "BigDan",
+        "placement": "Still in"
+      }
+    ]
   },
   {
     "id": "derpy-hooves",
