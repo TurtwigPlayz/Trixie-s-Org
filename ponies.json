@@ -70,7 +70,7 @@
     "name": "Sweetie Belle",
     "shortName": "Sweetie Belle",
     "image": "assets/Sweetie Belle.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "rgba(207, 137, 240, 0.82)",
     "class": "Curser",
     "active": {
@@ -95,6 +95,11 @@
         "season": 2,
         "player": "Squidy",
         "placement": "19th"
+      },
+      {
+        "season": 4,
+        "player": "Betterer",
+        "placement": "Still In"
       }
     ]
   },
