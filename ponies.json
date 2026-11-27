@@ -1655,5 +1655,27 @@
       "description": "• Everlasting Bond :\nMatilda receives a permanent +15% Challenge Boost while Cranky Doodle remains in the competition, though she cannot cast a vote against him at Elimination Ceremonies.\n• Second Chance Support :\nWhenever a Comeback Challenge occurs while Matilda is still in the game, she may choose 1 eliminated contestant to support by competing alongside them adding 15% of Matilda’s challenge performance directly to that contestants score (increasing to 30% if she chooses Cranky Doodle)! If her chosen contestant successfully wins their way back into the game, Matilda receives complete Immunity at the next Elimination Ceremony!"
     },
     "seasons": []
+  },
+  {
+    "id": "derpy-hooves",
+    "name": "Derpy Hooves",
+    "shortName": "Derpy Hooves",
+    "image": "assets/derpy-hooves.webp",
+    "status": "Active",
+    "glow": "#e4f372",
+    "class": "Game Modifier",
+    "active": {
+      "name": "Oops, Wrong Button!",
+      "description": "Derpy Hooves accidentally interferes with the competitions controls! She takes an additional -30% Challenge Debuff for the current episode, then spins a wheel to see which mechanic she accidentally breaks :\n• Broken Ballot Box : Every contestants regular vote counts as double at the upcoming Elimination Ceremony.\n• Misplaced Rulebook : All other contestants' Passive abilities are disabled for the remainder of the episode.\n• Wrong Delivery : All currently held advantages are randomly shuffled and redistributed among the contestants holding advantages.\n• Broken Stopwatch : All contestants' current Active Ability Reloads are immediately reduced to 0.\n• Muffin Emergency : The contestant who finishes last in the challenge receives Immunity alongside the actual challenge/Immunity winner.\n• Technical Difficulties : All meters (including Music Boosted) are reset to 0 for the episode (song ponies restore Harmonic Resonance on the following episode).",
+      "activation": "Private Confessional",
+      "useTiming": "Start of Episode",
+      "uses": 7,
+      "reload": 4
+    },
+    "passive": {
+      "name": "I Just Don't Know What Went Wrong!",
+      "description": "Derpy Hooves permanently has a -30% Challenge Debuff due to her clumsiness whenever Derpy finishes in the bottom 3 of a challenge, she spins the advantage wheel for her current game stage/level. If Derpy finishes dead last, she also reduces Oops, Wrong Button!’s Reload by -1 episode.\nExtra : Derpy must actually participate/attempt the challenge to trigger her passive effects"
+    },
+    "seasons": []
   }
 ]
