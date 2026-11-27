@@ -1661,7 +1661,7 @@
     "name": "Octavia Melody",
     "shortName": "Octavia Melody",
     "image": "assets/octavia-melody.webp",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#af1be4",
     "class": "Vote Modifier",
     "active": {
@@ -1676,7 +1676,13 @@
       "name": "Disciplined Defense",
       "description": "Octavia Melody protects her position with composed precision!\n• Calculated Retaliation :\nHer vote counts as double if she votes for a contestant who voted against her the last time she was up for elimination.\n• Classical & Bass :\nWhile Vinyl Scratch is still in the game, Octavia Melody gains a +25% challenge boost on the challenge following her use of Perfect Tune (and whenever Octavia targets a non-song pony with a beneficial effect, that pony gains +1 🎶 on their Music Boosted meter). If Vinyl Scratch is eliminated, Octavia permanently retains max 🎶 status and gains 1 Vote Shield for the next ceremonies"
     },
-    "seasons": []
+    "seasons": [
+      {
+        "season": 4,
+        "player": "Blaze",
+        "placement": "Still In"
+      }
+    ]
   },
   {
     "id": "matilda",
