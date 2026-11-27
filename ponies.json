@@ -1677,5 +1677,27 @@
       "description": "Derpy Hooves permanently has a -30% Challenge Debuff due to her clumsiness whenever Derpy finishes in the bottom 3 of a challenge, she spins the advantage wheel for her current game stage/level. If Derpy finishes dead last, she also reduces Oops, Wrong Button!’s Reload by -1 episode.\nExtra : Derpy must actually participate/attempt the challenge to trigger her passive effects"
     },
     "seasons": []
+  },
+  {
+    "id": "suri-polomare",
+    "name": "Suri Polomare",
+    "shortName": "Suri Polomare",
+    "image": "assets/suri-polomare.webp",
+    "status": "Future Season",
+    "glow": "#91dbee",
+    "class": "Challenge Booster",
+    "active": {
+      "name": "“Borrowing” Your Idea",
+      "description": "Suri Polomare takes someone else’s hard work and claims it as her own! She targets 1 contestant and imitates the effect of their most recently used Active Ability (or mirrors their current Challenge Boost percentage if they haven’t used an Active yet) EXECPT she does it 30% better for the rest of the episode leaving the original owner’s score or cooldown untouched!",
+      "activation": "Anywhere",
+      "useTiming": "Anytime During Challenge (Before Results Are Finalized)",
+      "uses": 4,
+      "reload": 3
+    },
+    "passive": {
+      "name": "Cutthroat Craft",
+      "description": "Whoever places over Suri Polomare in the challenge, she gains a +10% boost but whoever places below her she’ll gain a +5% from each. If a contestant whose challenge boost or ability Suri copied/stole is voted out at the next Elimination Ceremony, Suri starts the following episode with 15% Challenge Boost"
+    },
+    "seasons": []
   }
 ]
