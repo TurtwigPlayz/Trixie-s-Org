@@ -827,7 +827,7 @@
     "name": "Diamond Tiara",
     "shortName": "Diamond Tiara",
     "image": "assets/diamond-tiara.png",
-    "status": "Future Season",
+    "status": "Active",
     "glow": "#e6a7ff",
     "class": "Curser / Advantage Seeker",
     "active": {
@@ -847,6 +847,11 @@
         "season": 1,
         "player": "Vincent",
         "placement": "6th"
+      },
+      {
+        "season": 4,
+        "player": "Minty",
+        "placement": "Still In"
       }
     ]
   },
