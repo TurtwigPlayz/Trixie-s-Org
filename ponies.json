@@ -569,7 +569,7 @@
     "name": "Applejack",
     "shortName": "Applejack",
     "image": "assets/applejack.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#f7a659",
     "class": "Curser / Vote Defense",
     "active": {
@@ -598,7 +598,7 @@
       {
         "season": 4,
         "player": "Marc",
-        "placement": "Still in"
+        "placement": "21st"
       }
     ]
   },
