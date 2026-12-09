@@ -1536,7 +1536,7 @@
     "name": "Alicorn Big Macintosh",
     "shortName": "Alicorn Big Mac",
     "image": "assets/alicorn-big-macintosh.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#a81f41",
     "class": "Advantage Collector/ Curser",
     "active": {
@@ -1556,7 +1556,7 @@
       {
         "season": 4,
         "player": "Noa",
-        "placement": "Still In"
+        "placement": "19th"
       }
     ]
   },
