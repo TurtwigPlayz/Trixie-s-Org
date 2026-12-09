@@ -503,7 +503,7 @@
     "name": "Babs Seed",
     "shortName": "Babs",
     "image": "assets/babs-seed.png",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#e53e57",
     "class": "All-Rounder",
     "active": {
@@ -527,7 +527,7 @@
       {
         "season": 4,
         "player": "k0g52",
-        "placement": "Still in"
+        "placement": "20th"
       }
     ]
   },
