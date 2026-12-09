@@ -545,14 +545,20 @@ const heroSidekicks = [
   {
     name: "Slapshot",
     image: "assets/Slapshot.png",
-    weight: 60,
+    weight: 50,
     className: "slapshot"
   },
   {
     name: "Root Repair",
     image: "assets/RootRepair.png",
-    weight: 40,
+    weight: 35,
     className: "Root-Repair"
+  },
+    {
+    name: "Sae Less",
+    image: "assets/SaeLess.png",
+    weight: 15,
+    className: "Sae-Less"
   }
 ];
 
