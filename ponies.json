@@ -1764,7 +1764,7 @@
     "name": "Derpy Hooves",
     "shortName": "Derpy Hooves",
     "image": "assets/derpy-hooves.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#e4f372",
     "class": "Game Modifier",
     "active": {
@@ -1783,7 +1783,7 @@
       {
         "season": 4,
         "player": "Akumi",
-        "placement": "Still in"
+        "placement": "17th"
       }
     ]
   },
