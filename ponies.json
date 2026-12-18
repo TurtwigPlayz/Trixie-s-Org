@@ -1820,7 +1820,7 @@
     "name": "Cranky Doodle",
     "shortName": "Cranky Doodle",
     "image": "assets/cranky-doodle.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#8c644a",
     "class": "Vote Defense / Info Seeker",
     "active": {
@@ -1839,7 +1839,7 @@
       {
         "season": 4,
         "player": "Tsuki",
-        "placement": "Still In"
+        "placement": "16th"
       }
     ]
   }
