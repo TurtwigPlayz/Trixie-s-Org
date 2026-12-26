@@ -1649,7 +1649,7 @@
     "name": "Maud Pie",
     "shortName": "Maud Pie",
     "image": "assets/maud-pie.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#684c9e",
     "class": "Challenge Defense / Support",
     "active": {
@@ -1669,7 +1669,7 @@
       {
         "season": 4,
         "player": "Explosivo",
-        "placement": "Still In"
+        "placement": "15th"
       }
     ]
   },
