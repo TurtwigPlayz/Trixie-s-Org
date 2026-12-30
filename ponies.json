@@ -213,7 +213,7 @@
     "name": "Apple Bloom",
     "shortName": "Apple Bloom",
     "image": "assets/apple-bloom.webp",
-    "status": "Active",
+    "status": "Eliminated",
     "glow": "#db1446",
     "class": "Challenge Attack, Vote Defense",
     "active": {
@@ -247,7 +247,7 @@
       {
         "season": 4,
         "player": "Eggie",
-        "placement": "Still in"
+        "placement": "14th"
       }
     ]
   },
